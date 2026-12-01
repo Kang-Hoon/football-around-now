@@ -183,6 +183,59 @@ def scrape_kleague():
     return out
 
 
+ESPN_LEAGUES = [("eng.1", "E1"), ("eng.2", "E2"), ("eng.3", "E3"), ("eng.4", "E4")]
+ENG_DAYS = 200  # ESPN's scoreboard only answers one date per request
+
+
+def espn_day(slug, day):
+    url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={day:%Y%m%d}"
+    last = None
+    for _ in range(3):
+        try:
+            return json.loads(get(url)).get("events", [])
+        except Exception as e:  # transient network errors
+            last = e
+    raise RuntimeError(f"{slug} {day}: {last}")
+
+
+def scrape_england():
+    from concurrent.futures import ThreadPoolExecutor
+    from zoneinfo import ZoneInfo
+
+    london = ZoneInfo("Europe/London")
+    days = [TODAY + dt.timedelta(days=i) for i in range(-1, ENG_DAYS)]
+    jobs = [(slug, lg, d) for slug, lg in ESPN_LEAGUES for d in days]
+    with ThreadPoolExecutor(8) as ex:
+        results = list(ex.map(lambda j: (j[1], espn_day(j[0], j[2])), jobs))
+    seen, out = set(), []
+    for lg, events in results:
+        for e in events:
+            if e["id"] in seen:
+                continue
+            seen.add(e["id"])
+            comp = e["competitions"][0]
+            if comp.get("status", {}).get("type", {}).get("name") in ("STATUS_POSTPONED", "STATUS_CANCELED"):
+                continue
+            utc = dt.datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
+            local = utc.astimezone(london)
+            if local.date() < TODAY:
+                continue
+            side = {c["homeAway"]: c["team"]["displayName"] for c in comp["competitors"]}
+            vname = comp.get("venue", {}).get("fullName", "")
+            vid, tbd = "en:" + vname, False
+            if vid not in VENUES:
+                vid, tbd = TEAMS["en_home"].get(side["home"]), True
+                warn(f"unknown EN venue {vname!r} (home {side['home']}); using home ground")
+                if not vid:
+                    continue
+            out.append(dict(lg=lg, d=local.date().isoformat(), t=local.strftime("%H:%M"), h=side["home"], a=side["away"],
+                            v=vid, r=(comp.get("notes") or [{}])[0].get("headline") or "정규리그", vt=tbd,
+                            utc=utc.strftime("%Y-%m-%dT%H:%MZ")))
+    if not out:
+        raise RuntimeError("England: no fixtures parsed")
+    return out
+
+
 def main():
     previous = {}
     if OUT.exists():
@@ -190,7 +243,8 @@ def main():
             previous.setdefault(m["lg"], []).append(m)
 
     matches = []
-    for leagues, fn in [(("J1", "J2", "J3"), scrape_jleague), (("JFL",), scrape_jfl), (("K1", "K2"), scrape_kleague)]:
+    for leagues, fn in [(("J1", "J2", "J3"), scrape_jleague), (("JFL",), scrape_jfl), (("K1", "K2"), scrape_kleague),
+                       (("E1", "E2", "E3", "E4"), scrape_england)]:
         try:
             matches += fn()
         except Exception as e:  # keep yesterday's data for this source

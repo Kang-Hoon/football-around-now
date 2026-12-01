@@ -216,6 +216,650 @@
   "lng": 113.7254,
   "country": "CN"
  },
+ "en:AESSEAL New York Stadium": {
+  "name": "AESSEAL New York Stadium",
+  "city": "Rotherham",
+  "lat": 53.4279,
+  "lng": -1.362,
+  "country": "GB"
+ },
+ "en:Adams Park": {
+  "name": "Adams Park",
+  "city": "Wycombe",
+  "lat": 51.6306,
+  "lng": -0.8003,
+  "country": "GB"
+ },
+ "en:American Express Stadium": {
+  "name": "American Express Stadium",
+  "city": "Falmer",
+  "lat": 50.8616,
+  "lng": -0.0837,
+  "country": "GB"
+ },
+ "en:Anfield": {
+  "name": "Anfield",
+  "city": "Liverpool",
+  "lat": 53.43083,
+  "lng": -2.96083,
+  "country": "GB"
+ },
+ "en:Ashton Gate": {
+  "name": "Ashton Gate",
+  "city": "Bristol",
+  "lat": 51.44,
+  "lng": -2.62028,
+  "country": "GB"
+ },
+ "en:Bescot Stadium": {
+  "name": "Bescot Stadium",
+  "city": "Walsall",
+  "lat": 52.5655,
+  "lng": -1.9908,
+  "country": "GB"
+ },
+ "en:Bloomfield Road": {
+  "name": "Bloomfield Road",
+  "city": "Blackpool",
+  "lat": 53.8046,
+  "lng": -3.0482,
+  "country": "GB"
+ },
+ "en:Blundell Park": {
+  "name": "Blundell Park",
+  "city": "Grimsby",
+  "lat": 53.5703,
+  "lng": -0.0465,
+  "country": "GB"
+ },
+ "en:Boundary Park": {
+  "name": "Boundary Park",
+  "city": "Oldham",
+  "lat": 53.5553,
+  "lng": -2.1286,
+  "country": "GB"
+ },
+ "en:Bramall Lane": {
+  "name": "Bramall Lane",
+  "city": "Sheffield",
+  "lat": 53.37028,
+  "lng": -1.47083,
+  "country": "GB"
+ },
+ "en:Broadfield Stadium": {
+  "name": "Broadfield Stadium",
+  "city": "Crawley",
+  "lat": 51.0997,
+  "lng": -0.1946,
+  "country": "GB"
+ },
+ "en:Cardiff City Stadium": {
+  "name": "Cardiff City Stadium",
+  "city": "Cardiff",
+  "lat": 51.4728,
+  "lng": -3.203,
+  "country": "GB"
+ },
+ "en:Carrow Road": {
+  "name": "Carrow Road",
+  "city": "Norwich",
+  "lat": 52.6223,
+  "lng": 1.3092,
+  "country": "GB"
+ },
+ "en:Cledara Abbey Stadium": {
+  "name": "Cledara Abbey Stadium",
+  "city": "Cambridge",
+  "lat": 52.2121,
+  "lng": 0.1542,
+  "country": "GB"
+ },
+ "en:Coventry Building Society Arena": {
+  "name": "Coventry Building Society Arena",
+  "city": "Coventry",
+  "lat": 52.4481,
+  "lng": -1.4956,
+  "country": "GB"
+ },
+ "en:Craven Cottage": {
+  "name": "Craven Cottage",
+  "city": "London",
+  "lat": 51.475,
+  "lng": -0.22167,
+  "country": "GB"
+ },
+ "en:Crown Oil Arena": {
+  "name": "Crown Oil Arena",
+  "city": "Rochdale",
+  "lat": 53.6206,
+  "lng": -2.18,
+  "country": "GB"
+ },
+ "en:DW Stadium": {
+  "name": "DW Stadium",
+  "city": "Wigan",
+  "lat": 53.5478,
+  "lng": -2.6539,
+  "country": "GB"
+ },
+ "en:Deepdale": {
+  "name": "Deepdale",
+  "city": "Preston",
+  "lat": 53.77222,
+  "lng": -2.68806,
+  "country": "GB"
+ },
+ "en:Eco-Power Stadium": {
+  "name": "Eco-Power Stadium",
+  "city": "Doncaster",
+  "lat": 53.5099,
+  "lng": -1.1139,
+  "country": "GB"
+ },
+ "en:Edgeley Park": {
+  "name": "Edgeley Park",
+  "city": "Stockport",
+  "lat": 53.39972,
+  "lng": -2.16639,
+  "country": "GB"
+ },
+ "en:Elland Road": {
+  "name": "Elland Road",
+  "city": "Leeds",
+  "lat": 53.77778,
+  "lng": -1.57222,
+  "country": "GB"
+ },
+ "en:Emirates Stadium": {
+  "name": "Emirates Stadium",
+  "city": "London",
+  "lat": 51.555,
+  "lng": -0.10833,
+  "country": "GB"
+ },
+ "en:Etihad Stadium": {
+  "name": "Etihad Stadium",
+  "city": "Manchester",
+  "lat": 53.48314,
+  "lng": -2.20039,
+  "country": "GB"
+ },
+ "en:Ewood Park": {
+  "name": "Ewood Park",
+  "city": "Blackburn",
+  "lat": 53.7286,
+  "lng": -2.4893,
+  "country": "GB"
+ },
+ "en:Fratton Park": {
+  "name": "Fratton Park",
+  "city": "Portsmouth",
+  "lat": 50.7964,
+  "lng": -1.0639,
+  "country": "GB"
+ },
+ "en:Gaughan Group Stadium": {
+  "name": "Gaughan Group Stadium",
+  "city": "London",
+  "lat": 51.5601,
+  "lng": -0.0127,
+  "country": "GB"
+ },
+ "en:Gtech Community Stadium": {
+  "name": "Gtech Community Stadium",
+  "city": "Brentford",
+  "lat": 51.4908,
+  "lng": -0.2886,
+  "country": "GB"
+ },
+ "en:Highbury Stadium": {
+  "name": "Highbury Stadium",
+  "city": "Fleetwood",
+  "lat": 53.9165,
+  "lng": -3.0247,
+  "country": "GB"
+ },
+ "en:Hill Dickinson Stadium": {
+  "name": "Hill Dickinson Stadium",
+  "city": "Liverpool",
+  "lat": 53.4247,
+  "lng": -3.0006,
+  "country": "GB"
+ },
+ "en:Hillsborough": {
+  "name": "Hillsborough",
+  "city": "Sheffield",
+  "lat": 53.41139,
+  "lng": -1.50056,
+  "country": "GB"
+ },
+ "en:Home Park": {
+  "name": "Home Park",
+  "city": "Plymouth",
+  "lat": 50.3881,
+  "lng": -4.1508,
+  "country": "GB"
+ },
+ "en:JobServe Community Stadium": {
+  "name": "JobServe Community Stadium",
+  "city": "Colchester",
+  "lat": 51.9233,
+  "lng": 0.8978,
+  "country": "GB"
+ },
+ "en:John Smith's Stadium": {
+  "name": "John Smith's Stadium",
+  "city": "Huddersfield",
+  "lat": 53.6543,
+  "lng": -1.7684,
+  "country": "GB"
+ },
+ "en:Kenilworth Road": {
+  "name": "Kenilworth Road",
+  "city": "Luton",
+  "lat": 51.88417,
+  "lng": -0.43167,
+  "country": "GB"
+ },
+ "en:King Power Stadium": {
+  "name": "King Power Stadium",
+  "city": "Leicester",
+  "lat": 52.6204,
+  "lng": -1.1422,
+  "country": "GB"
+ },
+ "en:LNER Community Stadium": {
+  "name": "LNER Community Stadium",
+  "city": "York",
+  "lat": 53.9846,
+  "lng": -1.0533,
+  "country": "GB"
+ },
+ "en:LNER Stadium": {
+  "name": "LNER Stadium",
+  "city": "Lincoln",
+  "lat": 53.2183,
+  "lng": -0.5408,
+  "country": "GB"
+ },
+ "en:Lamex Stadium": {
+  "name": "Lamex Stadium",
+  "city": "Stevenage",
+  "lat": 51.8898,
+  "lng": -0.1936,
+  "country": "GB"
+ },
+ "en:London Road Stadium": {
+  "name": "London Road Stadium",
+  "city": "Peterborough",
+  "lat": 52.5647,
+  "lng": -0.2403,
+  "country": "GB"
+ },
+ "en:London Stadium": {
+  "name": "London Stadium",
+  "city": "London",
+  "lat": 51.5386,
+  "lng": -0.0166,
+  "country": "GB"
+ },
+ "en:MATRADE Loftus Road": {
+  "name": "MATRADE Loftus Road",
+  "city": "London",
+  "lat": 51.50917,
+  "lng": -0.23222,
+  "country": "GB"
+ },
+ "en:Madejski Stadium": {
+  "name": "Madejski Stadium",
+  "city": "Reading",
+  "lat": 51.4222,
+  "lng": -0.9828,
+  "country": "GB"
+ },
+ "en:Meadow Lane": {
+  "name": "Meadow Lane",
+  "city": "Nottingham",
+  "lat": 52.9425,
+  "lng": -1.13722,
+  "country": "GB"
+ },
+ "en:Memorial Stadium": {
+  "name": "Memorial Stadium",
+  "city": "Bristol",
+  "lat": 51.4862,
+  "lng": -2.5831,
+  "country": "GB"
+ },
+ "en:Molineux Stadium": {
+  "name": "Molineux Stadium",
+  "city": "Wolverhampton",
+  "lat": 52.59028,
+  "lng": -2.13028,
+  "country": "GB"
+ },
+ "en:Mornflake Stadium": {
+  "name": "Mornflake Stadium",
+  "city": "Crewe",
+  "lat": 53.0874,
+  "lng": -2.4357,
+  "country": "GB"
+ },
+ "en:Oakwell": {
+  "name": "Oakwell",
+  "city": "Barnsley",
+  "lat": 53.55222,
+  "lng": -1.4675,
+  "country": "GB"
+ },
+ "en:Old Trafford": {
+  "name": "Old Trafford",
+  "city": "Manchester",
+  "lat": 53.46306,
+  "lng": -2.29139,
+  "country": "GB"
+ },
+ "en:One Call Stadium": {
+  "name": "One Call Stadium",
+  "city": "Mansfield",
+  "lat": 53.1381,
+  "lng": -1.2007,
+  "country": "GB"
+ },
+ "en:Peninsula Stadium": {
+  "name": "Peninsula Stadium",
+  "city": "Salford",
+  "lat": 53.5137,
+  "lng": -2.2768,
+  "country": "GB"
+ },
+ "en:Pirelli Stadium": {
+  "name": "Pirelli Stadium",
+  "city": "Burton-upon-Trent",
+  "lat": 52.8219,
+  "lng": -1.6271,
+  "country": "GB"
+ },
+ "en:Portman Road": {
+  "name": "Portman Road",
+  "city": "Ipswich",
+  "lat": 52.055,
+  "lng": 1.14528,
+  "country": "GB"
+ },
+ "en:Prenton Park": {
+  "name": "Prenton Park",
+  "city": "Birkenhead",
+  "lat": 53.3734,
+  "lng": -3.0326,
+  "country": "GB"
+ },
+ "en:Pride Park": {
+  "name": "Pride Park",
+  "city": "Derby",
+  "lat": 52.91414,
+  "lng": -1.45844,
+  "country": "GB"
+ },
+ "en:Priestfield Stadium": {
+  "name": "Priestfield Stadium",
+  "city": "Gillingham",
+  "lat": 51.3843,
+  "lng": 0.5607,
+  "country": "GB"
+ },
+ "en:RELOC8 EM Community Stadium": {
+  "name": "RELOC8 EM Community Stadium",
+  "city": "Bromley",
+  "lat": 51.39,
+  "lng": 0.0204,
+  "country": "GB"
+ },
+ "en:Riverside Stadium": {
+  "name": "Riverside Stadium",
+  "city": "Middlesbrough",
+  "lat": 54.5783,
+  "lng": -1.217,
+  "country": "GB"
+ },
+ "en:Rodney Parade": {
+  "name": "Rodney Parade",
+  "city": "Newport",
+  "lat": 51.5884,
+  "lng": -2.9878,
+  "country": "GB"
+ },
+ "en:SMH Group Stadium": {
+  "name": "SMH Group Stadium",
+  "city": "Chesterfield",
+  "lat": 53.2536,
+  "lng": -1.4252,
+  "country": "GB"
+ },
+ "en:STōK Cae Ras": {
+  "name": "STōK Cae Ras",
+  "city": "Wrexham",
+  "lat": 53.052,
+  "lng": -3.0035,
+  "country": "GB"
+ },
+ "en:Selhurst Park": {
+  "name": "Selhurst Park",
+  "city": "London",
+  "lat": 51.39833,
+  "lng": -0.08556,
+  "country": "GB"
+ },
+ "en:Sixfields Stadium": {
+  "name": "Sixfields Stadium",
+  "city": "Northampton",
+  "lat": 52.2353,
+  "lng": -0.9335,
+  "country": "GB"
+ },
+ "en:St James Park": {
+  "name": "St James Park",
+  "city": "Exeter",
+  "lat": 50.7307,
+  "lng": -3.5211,
+  "country": "GB"
+ },
+ "en:St. Andrew's Stadium": {
+  "name": "St. Andrew's Stadium",
+  "city": "Birmingham",
+  "lat": 52.4757,
+  "lng": -1.8682,
+  "country": "GB"
+ },
+ "en:St. James' Park": {
+  "name": "St. James' Park",
+  "city": "Newcastle-upon-Tyne",
+  "lat": 54.97556,
+  "lng": -1.62167,
+  "country": "GB"
+ },
+ "en:St. Mary's Stadium": {
+  "name": "St. Mary's Stadium",
+  "city": "Southampton",
+  "lat": 50.90583,
+  "lng": -1.39111,
+  "country": "GB"
+ },
+ "en:Stadium MK": {
+  "name": "Stadium MK",
+  "city": "Milton Keynes",
+  "lat": 52.0096,
+  "lng": -0.7334,
+  "country": "GB"
+ },
+ "en:Stadium of Light": {
+  "name": "Stadium of Light",
+  "city": "Sunderland",
+  "lat": 54.91443,
+  "lng": -1.38817,
+  "country": "GB"
+ },
+ "en:Stamford Bridge": {
+  "name": "Stamford Bridge",
+  "city": "London",
+  "lat": 51.48167,
+  "lng": -0.19111,
+  "country": "GB"
+ },
+ "en:Swansea.com Stadium": {
+  "name": "Swansea.com Stadium",
+  "city": "Swansea",
+  "lat": 51.6428,
+  "lng": -3.9351,
+  "country": "GB"
+ },
+ "en:The Cherry Red Records Stadium": {
+  "name": "The Cherry Red Records Stadium",
+  "city": "London",
+  "lat": 51.4314,
+  "lng": -0.1906,
+  "country": "GB"
+ },
+ "en:The City Ground": {
+  "name": "The City Ground",
+  "city": "Nottingham",
+  "lat": 52.94,
+  "lng": -1.1328,
+  "country": "GB"
+ },
+ "en:The Completely-Suzuki Stadium": {
+  "name": "The Completely-Suzuki Stadium",
+  "city": "Cheltenham",
+  "lat": 51.9061,
+  "lng": -2.0602,
+  "country": "GB"
+ },
+ "en:The County Ground": {
+  "name": "The County Ground",
+  "city": "Swindon",
+  "lat": 51.5645,
+  "lng": -1.7708,
+  "country": "GB"
+ },
+ "en:The Croud Meadow": {
+  "name": "The Croud Meadow",
+  "city": "Shrewsbury",
+  "lat": 52.6886,
+  "lng": -2.7495,
+  "country": "GB"
+ },
+ "en:The Den": {
+  "name": "The Den",
+  "city": "London",
+  "lat": 51.48583,
+  "lng": -0.05083,
+  "country": "GB"
+ },
+ "en:The Hawthorns": {
+  "name": "The Hawthorns",
+  "city": "West Bromwich",
+  "lat": 52.50917,
+  "lng": -1.96389,
+  "country": "GB"
+ },
+ "en:The Hive Stadium": {
+  "name": "The Hive Stadium",
+  "city": "Barnet",
+  "lat": 51.6034,
+  "lng": -0.2925,
+  "country": "GB"
+ },
+ "en:The Kassam Stadium": {
+  "name": "The Kassam Stadium",
+  "city": "Oxford",
+  "lat": 51.7164,
+  "lng": -1.2081,
+  "country": "GB"
+ },
+ "en:The MKM Stadium": {
+  "name": "The MKM Stadium",
+  "city": "Hull",
+  "lat": 53.7462,
+  "lng": -0.3675,
+  "country": "GB"
+ },
+ "en:The Valley": {
+  "name": "The Valley",
+  "city": "London",
+  "lat": 51.48639,
+  "lng": 0.03639,
+  "country": "GB"
+ },
+ "en:Tottenham Hotspur Stadium": {
+  "name": "Tottenham Hotspur Stadium",
+  "city": "London",
+  "lat": 51.6043,
+  "lng": -0.0664,
+  "country": "GB"
+ },
+ "en:Toughsheet Community Stadium": {
+  "name": "Toughsheet Community Stadium",
+  "city": "Bolton",
+  "lat": 53.5806,
+  "lng": -2.5357,
+  "country": "GB"
+ },
+ "en:Turf Moor": {
+  "name": "Turf Moor",
+  "city": "Burnley",
+  "lat": 53.789,
+  "lng": -2.2302,
+  "country": "GB"
+ },
+ "en:Vale Park": {
+  "name": "Vale Park",
+  "city": "Stoke-on-Trent",
+  "lat": 53.0497,
+  "lng": -2.1925,
+  "country": "GB"
+ },
+ "en:Valley Parade": {
+  "name": "Valley Parade",
+  "city": "Bradford",
+  "lat": 53.80417,
+  "lng": -1.75889,
+  "country": "GB"
+ },
+ "en:Vicarage Road": {
+  "name": "Vicarage Road",
+  "city": "Watford",
+  "lat": 51.64972,
+  "lng": -0.40139,
+  "country": "GB"
+ },
+ "en:Villa Park": {
+  "name": "Villa Park",
+  "city": "Birmingham",
+  "lat": 52.50917,
+  "lng": -1.88472,
+  "country": "GB"
+ },
+ "en:Vitality Stadium": {
+  "name": "Vitality Stadium",
+  "city": "Bournemouth",
+  "lat": 50.7352,
+  "lng": -1.8383,
+  "country": "GB"
+ },
+ "en:Wham Stadium": {
+  "name": "Wham Stadium",
+  "city": "Accrington",
+  "lat": 53.76528,
+  "lng": -2.37083,
+  "country": "GB"
+ },
+ "en:bet365 Stadium": {
+  "name": "bet365 Stadium",
+  "city": "Stoke-on-Trent",
+  "lat": 52.98833,
+  "lng": -2.17556,
+  "country": "GB"
+ },
  "jp:J-G堺ﾒｲﾝ": {
   "name": "J-GREEN 사카이 메인필드",
   "city": "오사카 사카이",

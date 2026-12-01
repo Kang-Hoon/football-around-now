@@ -1,2 +1,54 @@
 # football-around-now
-지금 당신 주변의 축구, Football Around Now (FAN)
+지금 당신 주변의 축구, **F**ootball **A**round **N**ow (FAN)
+
+내 위치에서 가까운 오늘의 축구 경기를 찾아 주는 웹페이지예요. 오늘 근처에 경기가 없으면, 앞으로 경기가 남아 있는 경기장 중 가장 가까운 곳의 다음 경기를 알려 줘요.
+
+- 사이트: https://kang-hoon.github.io/football-around-now/ (GitHub Pages 설정 후)
+- 위치: 브라우저 GPS, 도시 선택, 지도 클릭
+- 날짜·반경(30~200 km) 선택, 2주치 근처 경기 목록, 리그별 현황
+
+## 다루는 리그
+
+| 리그 | 데이터 출처 | 비고 |
+|---|---|---|
+| J1·J2·J3 | [J리그 데이터사이트](https://data.j-league.or.jp/SFMS01/) | 2026/27 추춘제 |
+| JFL (일본 4부) | [JFL 공식](https://www.jfl.or.jp/) | 날짜 미정 경기는 예정일 첫날로 표시 |
+| K리그1·K리그2 | [K리그 공식](https://www.kleague.com/) | 13개월 앞까지 조회 |
+| 중국 슈퍼리그·갑급리그 | 위키백과 (연고지) | 시즌 종료, 홈구장만 표시 |
+| K3·K4, 일본 지역리그(5부) | — | 공개 일정 데이터 없음 |
+
+## 구조
+
+```
+site/                 GitHub Pages로 배포되는 정적 사이트
+  index.html          페이지 (외부 라이브러리 없음)
+  fixtures.json       경기 일정 (매일 자동 갱신)
+  land.json           지도용 해안선 (Natural Earth 1:50m, world-atlas)
+data/
+  venues.json         경기장 이름·도시·좌표
+  teams.json          팀 약칭 → 한국어 이름, 기본 홈구장
+  offseason.json      시즌 종료 리그의 클럽과 홈구장
+scripts/
+  update_fixtures.py  일정 수집 스크립트 (파이썬 표준 라이브러리만 사용)
+.github/workflows/
+  update-and-deploy.yml  매일 05:17 KST 일정 갱신 + Pages 배포
+```
+
+## 직접 실행
+
+```bash
+python3 scripts/update_fixtures.py     # site/fixtures.json 갱신
+python3 -m http.server -d site 8000    # http://localhost:8000
+```
+
+수집 중 한 출처가 실패하면 그 리그는 이전 데이터를 유지하고, `fixtures.json`의 `warnings`에 기록해요. 처음 보는 경기장 약칭이 나오면 홈팀 홈구장으로 대신 표시하고 경고를 남기니, `data/venues.json`에 추가해 주세요.
+
+## GitHub Pages 켜기
+
+저장소 **Settings → Pages → Build and deployment → Source**를 **GitHub Actions**로 바꾸면 돼요. 그다음 Actions 탭에서 `Update fixtures and deploy`를 한 번 실행하세요.
+
+## 참고
+
+- 경기장 좌표는 대부분 위키백과 기준이고, 일부는 근사치예요.
+- 시간은 현지 시간(한국·일본 UTC+9)이에요.
+- 리그별 현황표의 설명 문구는 `site/index.html`의 `renderStatus()`에 직접 적혀 있어서, 시즌이 바뀌면 손으로 고쳐야 해요.

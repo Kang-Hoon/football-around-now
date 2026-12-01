@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="내 위치 근처에서 오늘 열리는 축구 경기를 찾아요. J리그·JFL·K리그.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e4a35'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23ffd23f' stroke-width='3'/%3E%3C/svg%3E">
+<title>오늘 근처 축구</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a fan deciding where to go tonight
+   IDEA a stadium matchday board: pitch green, chalk lines, floodlight yellow, scoreboard digits
+   PICTURE a map of East Asia with every ground as a chalk dot, you as a yellow pin, a line to the chosen match
+   COLOUR pitch green ground for the top band, chalk white ink, floodlight yellow accent, white page below
+   TYPE Barlow Condensed for times/distances, Noto Sans KR for everything Korean
+   LAYOUT laptop: controls + answer card left, map right; phone: title, map, controls, answer */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1512);--ink:light-dark(#0f1a16,#e9f1ec);--mute:light-dark(#5a6b63,#9db0a6);--line:light-dark(#dfe7e2,#22322b);--card:light-dark(#f4f8f5,#13211b);--pitch:#0e4a35;--pitch2:#0a3a29;--chalk:#f3f7f2;--flood:#ffd23f;--away:#ff7a59}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--pitch);color:var(--chalk);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(24px,4vw,48px))}
+.hero{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:stretch}}
+h1{font-size:clamp(34px,5vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px;font-weight:900}
+.sub{margin:0 0 20px;color:#cfe2d7;max-width:34em}
+.ctrl{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));margin-bottom:18px}
+.ctrl label{display:grid;gap:4px;font-size:13px;color:#cfe2d7}
+select,input[type=date],button{font:inherit;font-size:16px;border-radius:10px;border:1px solid #3c7a61;background:var(--pitch2);color:var(--chalk);padding:10px 12px;min-height:44px}
+button{cursor:pointer;font-weight:700}
+button:hover,select:hover,input:hover{border-color:var(--flood)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--flood);outline-offset:2px}
+.gps{background:var(--flood);color:#1b1500;border-color:var(--flood)}
+.msg{font-size:14px;color:#ffe48a;min-height:1.4em;margin:-6px 0 12px}
+.answer{background:var(--chalk);color:#0f1a16;border-radius:16px;padding:20px 22px}
+.answer h2{font-size:15px;font-weight:700;margin:0 0 10px;color:#3e5148}
+.big{display:flex;gap:16px;align-items:flex-start}
+.time{font:700 clamp(40px,6vw,58px)/.95 "Barlow Condensed",sans-serif;color:var(--pitch);white-space:nowrap}
+.date{font:700 18px/1.1 "Barlow Condensed",sans-serif;color:#3e5148;white-space:nowrap}
+.teams{font-size:19px;font-weight:700;line-height:1.3}
+.vs{color:#7a8c83;font-weight:500;margin:0 4px}
+.meta{font-size:14px;color:#4b5d55;margin-top:4px}
+.chip{display:inline-block;font:700 13px/1 "Noto Sans KR",sans-serif;padding:4px 7px;border-radius:6px;color:#fff;vertical-align:2px;margin-right:6px;white-space:nowrap}
+.km{font:700 22px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
+.note{font-size:14px;color:#4b5d55;margin:12px 0 0;padding-top:12px;border-top:1px dashed #c6d3cc}
+.fig{position:relative;min-height:360px;border-radius:16px;overflow:hidden;background:#0b3d2c;cursor:crosshair}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig .hint{position:absolute;left:12px;bottom:10px;font-size:13px;color:#cfe2d7;background:rgba(10,58,41,.85);padding:4px 8px;border-radius:6px;pointer-events:none}
+svg text{paint-order:stroke;stroke:#0b3d2c;stroke-width:4px}
+.list h2,.status h2{font-size:clamp(24px,3vw,32px);letter-spacing:-.02em;line-height:1.1;margin:0 0 6px}
+.lede{color:var(--mute);margin:0 0 18px}
+.day{margin:0 0 22px}
+.day h3{font:700 20px/1 "Barlow Condensed",sans-serif;margin:0 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:4.2em minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
+.row .t{font:700 24px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
+.row .v{font-size:14px;color:var(--mute)}
+.row .km{font-size:20px;color:var(--mute)}
+.row.today .t{color:#0e7a52}
+.empty{background:var(--card);border-radius:12px;padding:18px;color:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500}
+td.n{white-space:nowrap;font:700 18px/1.2 "Barlow Condensed",sans-serif}
+.on{color:#0e7a52;font-weight:700}
+.off{color:var(--mute)}
+.cols{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.cols{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+footer p{margin:0 0 6px;max-width:70em}
+@media(max-width:600px){.fig{min-height:300px}.big{flex-direction:column;gap:6px}.row{grid-template-columns:3.6em minmax(0,1fr) auto;gap:10px}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font:500 13px "Noto Sans KR",sans-serif}}
+@media(prefers-reduced-motion:no-preference){.route{stroke-dasharray:6 6;animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-12}}}
+</style>
+</head>
+<body>
+<section class="band top">
+  <div class="wrap hero">
+    <div>
+      <h1>오늘, 내 근처<br>축구 경기</h1>
+      <p class="sub">한국·일본·중국 리그 일정에서 내 위치와 가까운 경기를 찾아요. 오늘 경기가 없으면 가장 가까운 경기장의 다음 경기를 알려드려요.</p>
+      <div class="ctrl">
+        <label>위치<select id="city"></select></label>
+        <label>날짜<input type="date" id="day"></label>
+        <label>반경<select id="radius"><option value="30">30 km</option><option value="50" selected>50 km</option><option value="100">100 km</option><option value="200">200 km</option></select></label>
+        <label>&nbsp;<button type="button" class="gps" id="gps">내 위치 사용</button></label>
+      </div>
+      <p class="msg" id="msg"></p>
+      <div class="answer" id="answer" aria-live="polite"></div>
+    </div>
+    <div class="fig" id="map" role="img" aria-label="경기장 지도. 누르면 그 지점을 내 위치로 정합니다."><span class="hint">지도를 누르면 그곳을 내 위치로 정해요</span></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap cols">
+    <div class="list">
+      <h2>앞으로 2주, 근처 경기</h2>
+      <p class="lede" id="listLede"></p>
+      <div id="list"></div>
+    </div>
+    <div class="status">
+      <h2>리그별 현황</h2>
+      <p class="lede">12월에 경기가 있는 곳은 J리그와 K리그 일부뿐이에요.</p>
+      <div class="scroll"><table class="stack"><thead><tr><th>리그</th><th>상태</th><th>다음 경기</th></tr></thead><tbody id="status"></tbody></table></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <p id="asof"></p>
+    <p>출처: J리그 데이터사이트(data.j-league.or.jp), JFL 공식(jfl.or.jp), K리그 공식(kleague.com), 위키백과(중국 리그 연고지). 경기장 좌표는 위키백과 기준이고 일부는 근사치예요. 시간은 현지 시간(한국·일본 UTC+9)이에요.</p>
+    <p>K3·K4리그, 일본 5부(지역리그), 중국 슈퍼리그·갑급리그는 2026 시즌이 끝났고 다음 시즌 경기 일정이 아직 발표되지 않았어요. 일정이 미정인 JFL 경기는 예정일 중 첫날로 표시했어요.</p>
+  </div>
+</footer>
+
+<script>
+{
+const LG={J1:['J1리그','#d7282f'],J2:['J2리그','#1f6fd1'],J3:['J3리그','#0f8a5f'],JFL:['JFL','#7b4bc4'],K1:['K리그1','#0b2e6b'],K2:['K리그2','#2a8bb0'],CSL:['중국 슈퍼리그','#b8860b'],CL1:['중국 갑급리그','#8a6d3b']};
+const CITIES=[['서울',37.5665,126.978],['인천',37.4563,126.7052],['수원',37.2636,127.0286],['천안',36.8151,127.1139],['대전',36.3504,127.3845],['대구',35.8714,128.6014],['광주',35.1595,126.8526],['전주',35.8242,127.148],['부산',35.1796,129.0756],['울산',35.5384,129.3114],['강릉',37.7519,128.8761],['제주',33.4996,126.5312],['도쿄',35.6812,139.7671],['요코하마',35.4437,139.638],['사이타마',35.8617,139.6455],['센다이',38.2682,140.8694],['삿포로',43.0618,141.3545],['니가타',37.9161,139.0364],['나고야',35.1709,136.8815],['교토',35.0116,135.7681],['오사카',34.7025,135.4959],['고베',34.6901,135.1955],['히로시마',34.3853,132.4553],['후쿠오카',33.5902,130.4207],['구마모토',32.8031,130.7079],['오키나와 (나하)',26.2124,127.6809],['베이징',39.9042,116.4074],['상하이',31.2304,121.4737],['칭다오',36.0671,120.3826],['다롄',38.914,121.6147],['옌지',42.9048,129.5136]];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const WD='일월화수목금토';
+const fmtD=s=>{const d=new Date(s+'T12:00:00');return (d.getMonth()+1)+'월 '+d.getDate()+'일 ('+WD[d.getDay()]+')'};
+const addDays=(s,n)=>{const d=new Date(s+'T12:00:00');d.setDate(d.getDate()+n);return ymd(d)};
+const dist=(a,b,c,d)=>{const r=Math.PI/180,x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 12742*Math.asin(Math.sqrt(x))};
+const kmTxt=k=>k<10?k.toFixed(1)+' km':Math.round(k).toLocaleString()+' km';
+const chip=lg=>`<span class="chip" style="background:${LG[lg][1]}">${esc(LG[lg][0])}</span>`;
+
+let DATA=null,LAND=null,V={};
+const st={lat:37.5665,lng:126.978,place:'서울',day:ymd(new Date()),radius:50,focus:null};
+try{const s=JSON.parse(localStorage.getItem('nearfoot')||'{}');if(s.lat){st.lat=s.lat;st.lng=s.lng;st.place=s.place}if(s.radius)st.radius=s.radius}catch(e){}
+const save=()=>{try{localStorage.setItem('nearfoot',JSON.stringify({lat:st.lat,lng:st.lng,place:st.place,radius:st.radius}))}catch(e){}};
+
+$('city').innerHTML=CITIES.map((c,i)=>`<option value="${i}">${esc(c[0])}</option>`).join('')+'<option value="x" hidden>지도에서 고른 위치</option>';
+const syncCity=()=>{const i=CITIES.findIndex(c=>c[0]===st.place);$('city').value=i>=0?String(i):'x'};
+$('radius').value=String(st.radius);
+$('day').value=st.day;
+
+function compute(){
+  const withD=DATA.matches.map(m=>({...m,km:dist(st.lat,st.lng,V[m.v].lat,V[m.v].lng)}));
+  const today=withD.filter(m=>m.d===st.day).sort((a,b)=>a.km-b.km);
+  const near=today.filter(m=>m.km<=st.radius);
+  const future=withD.filter(m=>m.d>=st.day);
+  // nearest stadium that still has a match on/after the chosen day, and its first match
+  const byV={};for(const m of future){if(!byV[m.v]||m.d+m.t<byV[m.v].d+byV[m.v].t)byV[m.v]=m}
+  const nextNearest=Object.values(byV).sort((a,b)=>a.km-b.km)[0]||null;
+  // nearest ground of any kind (may be off-season)
+  const offV=new Set(DATA.offseason.map(o=>o.v));
+  let closestOff=null;
+  for(const o of DATA.offseason){if(byV[o.v])continue;const k=dist(st.lat,st.lng,V[o.v].lat,V[o.v].lng);if(!closestOff||k<closestOff.km)closestOff={...o,km:k}}
+  const end=addDays(st.day,13);
+  const soon=future.filter(m=>m.d<=end&&m.km<=st.radius).sort((a,b)=>(a.d+a.t).localeCompare(b.d+b.t));
+  return {today,near,nextNearest,closestOff,soon,end};
+}
+
+function matchBlock(m,showDate){
+  const v=V[m.v];
+  return `<div class="big"><div><div class="time">${esc(m.t||'미정')}</div>${showDate?`<div class="date">${esc(m.approx?m.approx+' 중':fmtD(m.d))}</div>`:''}</div>
+  <div><div>${chip(m.lg)}<span class="km">${kmTxt(m.km)}</span></div>
+  <div class="teams">${esc(m.h)}<span class="vs">vs</span>${esc(m.a)}</div>
+  <div class="meta">${esc(v.name)}${m.vt?' (경기장 미정, 홈구장 기준)':''} · ${esc(v.city)} · ${esc(m.r)}</div></div></div>`;
+}
+
+function render(){
+  if(!DATA)return;
+  const R=compute();
+  const isToday=st.day===ymd(new Date());
+  const dayWord=isToday?'오늘':fmtD(st.day);
+  let h='';
+  if(R.near.length){
+    st.focus=R.near[0];
+    h=`<h2>${esc(dayWord)} ${esc(st.place)} 반경 ${st.radius} km 안에서 ${R.near.length}경기</h2>`+matchBlock(R.near[0],false);
+    if(R.near.length>1)h+=`<p class="note">그 밖에: ${R.near.slice(1,4).map(m=>esc(m.t+' '+m.h+' vs '+m.a+' ('+kmTxt(m.km)+')')).join(' · ')}${R.near.length>4?' 외 '+(R.near.length-4)+'경기':''}</p>`;
+  }else if(R.nextNearest){
+    st.focus=R.nextNearest;
+    h=`<h2>${esc(dayWord)}은 반경 ${st.radius} km 안에 경기가 없어요. 가장 가까운 경기장의 다음 경기:</h2>`+matchBlock(R.nextNearest,true);
+    const notes=[];
+    if(R.today.length)notes.push(`${esc(dayWord)} 경기가 있는 가장 가까운 곳은 ${esc(V[R.today[0].v].name)} (${kmTxt(R.today[0].km)}, ${esc(R.today[0].t)} ${chip(R.today[0].lg)})이에요.`);
+    if(R.closestOff&&R.closestOff.km<R.nextNearest.km)notes.push(`더 가까운 ${esc(V[R.closestOff.v].name)} (${esc(R.closestOff.team)}, ${kmTxt(R.closestOff.km)})는 지금 경기가 없어요: ${esc(R.closestOff.note)}.`);
+    if(notes.length)h+=`<p class="note">${notes.join('<br>')}</p>`;
+  }else{
+    st.focus=null;
+    h=`<h2>선택한 날짜 이후 등록된 경기가 없어요</h2><p class="meta">J리그는 2027년 6월까지 일정이 나와 있어요. 날짜를 앞당겨 보세요.</p>`;
+  }
+  $('answer').innerHTML=h;
+
+  $('listLede').textContent=`${fmtD(st.day)}부터 ${fmtD(R.end)}까지, ${st.place} 반경 ${st.radius} km`;
+  if(!R.soon.length){
+    $('list').innerHTML=`<div class="empty">이 기간에는 반경 안에 경기가 없어요. 반경을 넓히거나 위치를 바꿔 보세요.${R.nextNearest?' 가장 가까운 다음 경기는 '+esc(fmtD(R.nextNearest.d))+' '+esc(V[R.nextNearest.v].name)+'에서 열려요.':''}</div>`;
+  }else{
+    const g={};for(const m of R.soon)(g[m.d]=g[m.d]||[]).push(m);
+    $('list').innerHTML=Object.entries(g).map(([d,ms])=>`<div class="day"><h3>${esc(fmtD(d))}${d===st.day?' · 선택한 날':''}</h3>${ms.map(m=>`<div class="row${d===st.day?' today':''}"><div class="t">${esc(m.t||'미정')}</div><div><div>${chip(m.lg)}<b>${esc(m.h)}</b><span class="vs">vs</span><b>${esc(m.a)}</b></div><div class="v">${esc(V[m.v].name)}${m.vt?' (경기장 미정)':''} · ${esc(V[m.v].city)}${m.approx?' · 예정일 '+esc(m.approx):''}</div></div><div class="km">${kmTxt(m.km)}</div></div>`).join('')}</div>`).join('');
+  }
+  renderStatus();
+  draw();
+}
+
+function renderStatus(){
+  const first=lg=>DATA.matches.filter(m=>m.lg===lg&&m.d>=st.day)[0];
+  const rows=[
+    ['J1','J1리그 (일본 1부)','2026/27 시즌 진행 중. 12월 19일 이후 휴식기, 2월 13일 재개'],
+    ['J2','J2리그 (일본 2부)','2026/27 시즌 진행 중. 겨울 휴식 후 2월 20일 재개'],
+    ['J3','J3리그 (일본 3부)','2026/27 시즌 진행 중. 겨울 휴식 후 2월 20일 재개'],
+    ['JFL','JFL (일본 4부)','2026/27 시즌 진행 중. 4~5월 일부 경기 날짜 미정'],
+    [null,'지역리그 (일본 5부)','2026 시즌 종료. 전국지역CL 결승라운드 11월 29일 종료'],
+    ['K1','K리그1','12월 5~6일 최종 38라운드. 승강 플레이오프 일정 미정'],
+    ['K2','K리그2','12월 2일 준플레이오프, 12월 5일 플레이오프 (장소 미정)'],
+    [null,'K3리그','2026 정규리그 11월 종료. 2027 일정 미발표'],
+    [null,'K4리그','2026 정규리그 11월 종료. 2027 일정 미발표'],
+    [null,'중국 슈퍼리그','11월 8일 종료 (우승 다롄 잉보). 2027 시즌 2월 21일 개막'],
+    [null,'중국 갑급리그','2026 시즌 종료. 2027 일정 미발표'],
+  ];
+  $('status').innerHTML=rows.map(([lg,n,note])=>{const m=lg&&first(lg);return `<tr><td data-l="리그"><b>${esc(n)}</b></td><td data-l="상태" class="${m?'on':'off'}">${esc(note)}</td><td data-l="다음 경기" class="n">${m?esc((m.d.slice(5).replace('-','/'))+(m.approx?'경':'')):'—'}</td></tr>`}).join('');
+}
+
+// ---------- map ----------
+const map=$('map');let proj=null;
+function bounds(){
+  const pts=[[st.lat,st.lng]];
+  if(st.focus)pts.push([V[st.focus.v].lat,V[st.focus.v].lng]);
+  let la0=Math.min(...pts.map(p=>p[0])),la1=Math.max(...pts.map(p=>p[0])),lo0=Math.min(...pts.map(p=>p[1])),lo1=Math.max(...pts.map(p=>p[1]));
+  const minSpan=Math.max(1.2,st.radius/111*2.6);
+  const cy=(la0+la1)/2,cx=(lo0+lo1)/2;
+  const sy=Math.max(la1-la0,minSpan)*1.35,sx=Math.max(lo1-lo0,minSpan)*1.35;
+  return [cy,cx,sy,sx];
+}
+function draw(){
+  if(!DATA||!LAND)return;
+  const W=map.clientWidth,H=map.clientHeight;if(!W||!H)return;
+  const [cy,cx,sy,sx]=bounds();const k=Math.cos(cy*Math.PI/180);
+  const sc=Math.min(W/(sx*k),H/sy);
+  const P=(lat,lng)=>[W/2+(lng-cx)*k*sc,H/2-(lat-cy)*sc];
+  proj={inv:(x,y)=>[cy-(y-H/2)/sc,cx+(x-W/2)/(k*sc)]};
+  const path=f=>f.geometry.coordinates.map(poly=>poly.map(r=>'M'+r.map(([lo,la])=>P(la,lo).map(n=>n.toFixed(1)).join(',')).join('L')+'Z').join('')).join('');
+  let s=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><defs><pattern id="mow" width="56" height="56" patternUnits="userSpaceOnUse"><rect width="28" height="56" fill="#0b3d2c"/><rect x="28" width="28" height="56" fill="#0d4231"/></pattern></defs><rect width="${W}" height="${H}" fill="url(#mow)"/>`;
+  s+=LAND.features.map(f=>`<path d="${path(f)}" fill="${['JP','KR','CN'].includes(f.properties.c)?'#1d6a4c':'#175a40'}" stroke="#7fb79c" stroke-width=".8" stroke-opacity=".6"/>`).join('');
+  const [ux,uy]=P(st.lat,st.lng);const rpx=st.radius/111*sc;
+  s+=`<circle cx="${ux}" cy="${uy}" r="${rpx}" fill="#ffd23f" fill-opacity=".08" stroke="#ffd23f" stroke-opacity=".7" stroke-dasharray="4 5"/>`;
+  const active=new Set(DATA.matches.filter(m=>m.d>=st.day).map(m=>m.v));
+  const todayV=new Set(DATA.matches.filter(m=>m.d===st.day).map(m=>m.v));
+  for(const v of DATA.venues){const [x,y]=P(v.lat,v.lng);if(x<-10||y<-10||x>W+10||y>H+10)continue;
+    s+=todayV.has(v.id)?`<circle cx="${x}" cy="${y}" r="5" fill="#ffd23f" stroke="#0b3d2c" stroke-width="1.5"/>`:active.has(v.id)?`<circle cx="${x}" cy="${y}" r="3.6" fill="#f3f7f2"/>`:`<circle cx="${x}" cy="${y}" r="3" fill="none" stroke="#9fc4b2" stroke-width="1.2"/>`}
+  if(st.focus){const v=V[st.focus.v];const [fx,fy]=P(v.lat,v.lng);
+    s+=`<line class="route" x1="${ux}" y1="${uy}" x2="${fx}" y2="${fy}" stroke="#ffd23f" stroke-width="2.5"/><circle cx="${fx}" cy="${fy}" r="9" fill="none" stroke="#ffd23f" stroke-width="2.5"/>`;
+    const anchor=fx>W*.6?'end':'start',dx=anchor==='end'?-14:14;
+    s+=`<text x="${fx+dx}" y="${fy+5}" text-anchor="${anchor}" fill="#fff" font-size="14" font-weight="700">${esc(v.name)}</text>`;}
+  s+=`<g transform="translate(${ux},${uy})"><path d="M0 0 C-9 -12 -11 -16 -11 -21 A11 11 0 1 1 11 -21 C11 -16 9 -12 0 0Z" fill="#ffd23f" stroke="#0b3d2c" stroke-width="1.5"/><circle cy="-21" r="4" fill="#0b3d2c"/></g>`;
+  s+=`<g font-size="13" fill="#e6f0ea" transform="translate(${W-12},20)" text-anchor="end"><text>● 노란 점: 선택한 날 경기</text><text y="18">● 흰 점: 이후 경기 있음</text><text y="36">○ 빈 점: 시즌 종료</text></g></svg>`;
+  map.querySelector('svg')?.remove();map.insertAdjacentHTML('afterbegin',s);
+}
+const ro=new ResizeObserver(draw);ro.observe(map);
+map.addEventListener('click',e=>{if(!proj)return;const r=map.getBoundingClientRect();const [la,lo]=proj.inv(e.clientX-r.left,e.clientY-r.top);st.lat=la;st.lng=lo;st.place='지도에서 고른 위치';syncCity();$('msg').textContent='';save();render()});
+
+$('city').addEventListener('change',e=>{const c=CITIES[+e.target.value];if(!c)return;st.lat=c[1];st.lng=c[2];st.place=c[0];$('msg').textContent='';save();render()});
+$('radius').addEventListener('change',e=>{st.radius=+e.target.value;save();render()});
+$('day').addEventListener('change',e=>{if(e.target.value){st.day=e.target.value;render()}});
+$('gps').addEventListener('click',()=>{
+  const fail=()=>{$('msg').textContent='위치를 가져오지 못했어요. 브라우저의 위치 권한을 확인하거나, 도시를 고르거나 지도를 눌러 주세요.'};
+  if(!navigator.geolocation)return fail();
+  $('msg').textContent='위치를 확인하는 중…';
+  const t=setTimeout(fail,8000);
+  try{navigator.geolocation.getCurrentPosition(p=>{clearTimeout(t);st.lat=p.coords.latitude;st.lng=p.coords.longitude;st.place='내 위치';syncCity();$('msg').textContent='';save();render()},()=>{clearTimeout(t);fail()},{timeout:7000,maximumAge:600000})}catch(e){clearTimeout(t);fail()}
+});
+
+syncCity();
+try{navigator.permissions?.query({name:'geolocation'}).then(p=>{if(p.state==='granted')$('gps').click()}).catch(()=>{})}catch(e){}
+$('answer').innerHTML='<h2>경기 일정을 불러오는 중…</h2>';
+Promise.all([fetch('fixtures.json').then(r=>r.json()),fetch('land.json').then(r=>r.json())]).then(([d,l])=>{
+  DATA=d;LAND=l;for(const v of d.venues)V[v.id]=v;
+  $('asof').textContent=`데이터 기준일 ${fmtD(d.asof)} · 앞으로 열릴 경기 ${d.matches.length.toLocaleString()}개 · 경기장 ${d.venues.length}곳`;
+  render();
+}).catch(()=>{$('answer').innerHTML='<h2>경기 일정을 불러오지 못했어요</h2><p class="meta">페이지를 새로고침해 주세요.</p>'});
+}
+</script>
+
+</body>
+</html>

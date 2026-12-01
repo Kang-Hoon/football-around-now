@@ -15,6 +15,8 @@
 | JFL (일본 4부) | [JFL 공식](https://www.jfl.or.jp/) | 날짜 미정 경기는 예정일 첫날로 표시 |
 | K리그1·K리그2 | [K리그 공식](https://www.kleague.com/) | 13개월 앞까지 조회 |
 | 프리미어리그·챔피언십·리그 원·리그 투 | ESPN scoreboard API | 200일 앞까지 하루 단위 조회, 현지 시간 + 한국 시간 표시 |
+| 스코틀랜드 프리미어십 | ESPN scoreboard API | 스플릿 이후 일정은 발표되면 자동 반영 |
+| 컴리 프리미어 (웨일스 1부) | [웨일스축구협회](https://faw.cymru/cymru-leagues/cymru-premier/fixtures-and-results/) | 경기장은 홈팀 홈구장 기준 |
 | 중국 슈퍼리그·갑급리그 | 위키백과 (연고지) | 시즌 종료, 홈구장만 표시 |
 | K3·K4, 일본 지역리그(5부) | — | 공개 일정 데이터 없음 |
 

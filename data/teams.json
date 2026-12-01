@@ -447,5 +447,85 @@
   "AFC Bournemouth": "en:Vitality Stadium",
   "Accrington Stanley": "en:Wham Stadium",
   "Stoke City": "en:bet365 Stadium"
+ },
+ "sc_home": {
+  "Falkirk": "sc:Falkirk Stadium",
+  "Dundee United": "sc:Tannadice Park",
+  "St Johnstone": "sc:McDiarmid Park",
+  "Aberdeen": "sc:Pittodrie Stadium",
+  "St Mirren": "sc:The SMISA Stadium",
+  "Heart of Midlothian": "sc:Tynecastle Park",
+  "Celtic": "sc:Celtic Park",
+  "Hibernian": "sc:Easter Road",
+  "Kilmarnock": "sc:The BBSP Stadium",
+  "Dundee": "sc:The Scot Foam Stadium at Dens Park",
+  "Motherwell": "sc:Fir Park",
+  "Rangers": "sc:Ibrox Stadium"
+ },
+ "wa": {
+  "airbus-uk-broughton-fc": {
+   "name": "Airbus UK Broughton",
+   "home": "wa:airbus-uk-broughton-fc"
+  },
+  "ammanford-afc": {
+   "name": "Ammanford",
+   "home": "wa:ammanford-afc"
+  },
+  "barry-town-united-afc": {
+   "name": "Barry Town United",
+   "home": "wa:barry-town-united-afc"
+  },
+  "briton-ferry-llansawel-fc": {
+   "name": "Briton Ferry Llansawel",
+   "home": "wa:briton-ferry-llansawel-fc"
+  },
+  "caernarfon-town-fc": {
+   "name": "Caernarfon Town",
+   "home": "wa:caernarfon-town-fc"
+  },
+  "cambrian-united-fc": {
+   "name": "Cambrian United",
+   "home": "wa:cambrian-united-fc"
+  },
+  "cardiff-met-fc": {
+   "name": "Cardiff Met",
+   "home": "wa:cardiff-met-fc"
+  },
+  "colwyn-bay-fc": {
+   "name": "Colwyn Bay",
+   "home": "wa:colwyn-bay-fc"
+  },
+  "connahs-quay-nomads-fc": {
+   "name": "Connah's Quay Nomads",
+   "home": "wa:connahs-quay-nomads-fc"
+  },
+  "flint-town-united-fc": {
+   "name": "Flint Town United",
+   "home": "wa:flint-town-united-fc"
+  },
+  "haverfordwest-county-afc": {
+   "name": "Haverfordwest County",
+   "home": "wa:haverfordwest-county-afc"
+  },
+  "holywell-town-fc": {
+   "name": "Holywell Town",
+   "home": "wa:holywell-town-fc"
+  },
+  "llandudno-fc": {
+   "name": "Llandudno",
+   "home": "wa:llandudno-fc"
+  },
+  "penybont-fc": {
+   "name": "Penybont",
+   "home": "wa:penybont-fc"
+  },
+  "the-new-saints-fc": {
+   "name": "The New Saints",
+   "home": "wa:the-new-saints-fc"
+  },
+  "trefelin-bgc": {
+   "name": "Trefelin BGC",
+   "home": "wa:trefelin-bgc"
+  }
  }
 }

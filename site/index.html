@@ -84,7 +84,8 @@ footer p{margin:0 0 6px;max-width:70em}
       <h1>오늘, 내 근처<br>축구 경기</h1>
       <p class="sub">한국·일본·중국·잉글랜드 리그 일정에서 내 위치와 가까운 경기를 찾아요. 오늘 경기가 없으면 가장 가까운 경기장의 다음 경기를 알려드려요.</p>
       <div class="ctrl">
-        <label>위치<select id="city"></select></label>
+        <label>국가<select id="country"></select></label>
+        <label>도시<select id="city"></select></label>
         <label>날짜<input type="date" id="day"></label>
         <label>반경<select id="radius"><option value="30">30 km</option><option value="50" selected>50 km</option><option value="100">100 km</option><option value="200">200 km</option></select></label>
         <label>&nbsp;<button type="button" class="gps" id="gps">내 위치 사용</button></label>
@@ -122,7 +123,13 @@ footer p{margin:0 0 6px;max-width:70em}
 <script>
 {
 const LG={J1:['J1리그','#d7282f'],J2:['J2리그','#1f6fd1'],J3:['J3리그','#0f8a5f'],JFL:['JFL','#7b4bc4'],K1:['K리그1','#0b2e6b'],K2:['K리그2','#2a8bb0'],CSL:['중국 슈퍼리그','#b8860b'],CL1:['중국 갑급리그','#8a6d3b'],E1:['프리미어리그','#3d195b'],E2:['챔피언십','#1d4e89'],E3:['리그 원','#c8102e'],E4:['리그 투','#00857c']};
-const CITIES=[['서울',37.5665,126.978],['인천',37.4563,126.7052],['수원',37.2636,127.0286],['천안',36.8151,127.1139],['대전',36.3504,127.3845],['대구',35.8714,128.6014],['광주',35.1595,126.8526],['전주',35.8242,127.148],['부산',35.1796,129.0756],['울산',35.5384,129.3114],['강릉',37.7519,128.8761],['제주',33.4996,126.5312],['도쿄',35.6812,139.7671],['요코하마',35.4437,139.638],['사이타마',35.8617,139.6455],['센다이',38.2682,140.8694],['삿포로',43.0618,141.3545],['니가타',37.9161,139.0364],['나고야',35.1709,136.8815],['교토',35.0116,135.7681],['오사카',34.7025,135.4959],['고베',34.6901,135.1955],['히로시마',34.3853,132.4553],['후쿠오카',33.5902,130.4207],['구마모토',32.8031,130.7079],['오키나와 (나하)',26.2124,127.6809],['베이징',39.9042,116.4074],['상하이',31.2304,121.4737],['칭다오',36.0671,120.3826],['다롄',38.914,121.6147],['옌지',42.9048,129.5136],['런던',51.5074,-0.1278],['맨체스터',53.4808,-2.2426],['리버풀',53.4084,-2.9916],['버밍엄',52.4862,-1.8904],['리즈',53.8008,-1.5491],['셰필드',53.3811,-1.4701],['뉴캐슬',54.9783,-1.6178],['노팅엄',52.9548,-1.1581],['브리스톨',51.4545,-2.5879],['사우샘프턴',50.9097,-1.4044],['카디프',51.4816,-3.1791]];
+const COUNTRIES=[['KR','한국'],['JP','일본'],['CN','중국'],['GB','영국']];
+const CITIES=[
+  ['서울',37.5665,126.978,'KR'],['인천',37.4563,126.7052,'KR'],['수원',37.2636,127.0286,'KR'],['천안',36.8151,127.1139,'KR'],['대전',36.3504,127.3845,'KR'],['대구',35.8714,128.6014,'KR'],['광주',35.1595,126.8526,'KR'],['전주',35.8242,127.148,'KR'],['부산',35.1796,129.0756,'KR'],['울산',35.5384,129.3114,'KR'],['강릉',37.7519,128.8761,'KR'],['제주',33.4996,126.5312,'KR'],
+  ['도쿄',35.6812,139.7671,'JP'],['요코하마',35.4437,139.638,'JP'],['사이타마',35.8617,139.6455,'JP'],['센다이',38.2682,140.8694,'JP'],['삿포로',43.0618,141.3545,'JP'],['니가타',37.9161,139.0364,'JP'],['나고야',35.1709,136.8815,'JP'],['교토',35.0116,135.7681,'JP'],['오사카',34.7025,135.4959,'JP'],['고베',34.6901,135.1955,'JP'],['히로시마',34.3853,132.4553,'JP'],['후쿠오카',33.5902,130.4207,'JP'],['구마모토',32.8031,130.7079,'JP'],['오키나와 (나하)',26.2124,127.6809,'JP'],
+  ['베이징',39.9042,116.4074,'CN'],['상하이',31.2304,121.4737,'CN'],['칭다오',36.0671,120.3826,'CN'],['다롄',38.914,121.6147,'CN'],['옌지',42.9048,129.5136,'CN'],
+  ['런던',51.5074,-0.1278,'GB'],['맨체스터',53.4808,-2.2426,'GB'],['리버풀',53.4084,-2.9916,'GB'],['버밍엄',52.4862,-1.8904,'GB'],['리즈',53.8008,-1.5491,'GB'],['셰필드',53.3811,-1.4701,'GB'],['뉴캐슬',54.9783,-1.6178,'GB'],['노팅엄',52.9548,-1.1581,'GB'],['브리스톨',51.4545,-2.5879,'GB'],['사우샘프턴',50.9097,-1.4044,'GB'],['카디프',51.4816,-3.1791,'GB']
+];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
@@ -139,8 +146,12 @@ const st={lat:37.5665,lng:126.978,place:'서울',day:ymd(new Date()),radius:50,f
 try{const s=JSON.parse(localStorage.getItem('nearfoot')||'{}');if(s.lat){st.lat=s.lat;st.lng=s.lng;st.place=s.place}if(s.radius)st.radius=s.radius}catch(e){}
 const save=()=>{try{localStorage.setItem('nearfoot',JSON.stringify({lat:st.lat,lng:st.lng,place:st.place,radius:st.radius}))}catch(e){}};
 
-$('city').innerHTML=CITIES.map((c,i)=>`<option value="${i}">${esc(c[0])}</option>`).join('')+'<option value="x" hidden>지도에서 고른 위치</option>';
-const syncCity=()=>{const i=CITIES.findIndex(c=>c[0]===st.place);$('city').value=i>=0?String(i):'x'};
+$('country').innerHTML=COUNTRIES.map(([c,n])=>`<option value="${c}">${esc(n)}</option>`).join('');
+const fillCities=cc=>{$('city').innerHTML=CITIES.map((c,i)=>c[3]===cc?`<option value="${i}">${esc(c[0])}</option>`:'').join('')+'<option value="x" hidden></option>'};
+const nearestCountry=()=>CITIES.reduce((b,c)=>{const k=dist(st.lat,st.lng,c[1],c[2]);return k<b[0]?[k,c[3]]:b},[1e9,'KR'])[1];
+const syncCity=()=>{const i=CITIES.findIndex(c=>c[0]===st.place);const cc=i>=0?CITIES[i][3]:nearestCountry();$('country').value=cc;fillCities(cc);
+  if(i>=0)$('city').value=String(i);else{const o=$('city').querySelector('option[value=x]');o.textContent=st.place;$('city').value='x'}};
+const setCity=i=>{const c=CITIES[i];if(!c)return;st.lat=c[1];st.lng=c[2];st.place=c[0];$('msg').textContent='';save();render()};
 $('radius').value=String(st.radius);
 $('day').value=st.day;
 
@@ -264,7 +275,8 @@ function draw(){
 const ro=new ResizeObserver(draw);ro.observe(map);
 map.addEventListener('click',e=>{if(!proj)return;const r=map.getBoundingClientRect();const [la,lo]=proj.inv(e.clientX-r.left,e.clientY-r.top);st.lat=la;st.lng=lo;st.place='지도에서 고른 위치';syncCity();$('msg').textContent='';save();render()});
 
-$('city').addEventListener('change',e=>{const c=CITIES[+e.target.value];if(!c)return;st.lat=c[1];st.lng=c[2];st.place=c[0];$('msg').textContent='';save();render()});
+$('country').addEventListener('change',e=>{fillCities(e.target.value);const i=CITIES.findIndex(c=>c[3]===e.target.value);$('city').value=String(i);setCity(i)});
+$('city').addEventListener('change',e=>{if(e.target.value!=='x')setCity(+e.target.value)});
 $('radius').addEventListener('change',e=>{st.radius=+e.target.value;save();render()});
 $('day').addEventListener('change',e=>{if(e.target.value){st.day=e.target.value;render()}});
 $('gps').addEventListener('click',()=>{

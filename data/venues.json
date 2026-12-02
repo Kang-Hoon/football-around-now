@@ -216,6 +216,398 @@
   "lng": 113.7254,
   "country": "CN"
  },
+ "de:Allianz Arena": {
+  "name": "Allianz Arena",
+  "city": "München",
+  "lat": 48.2188,
+  "lng": 11.6247,
+  "country": "DE"
+ },
+ "de:Audi Sportpark": {
+  "name": "Audi Sportpark",
+  "city": "Ingolstadt",
+  "lat": 48.7456,
+  "lng": 11.4856,
+  "country": "DE"
+ },
+ "de:Avnet Arena": {
+  "name": "Avnet Arena",
+  "city": "Magdeburg",
+  "lat": 52.125,
+  "lng": 11.6708,
+  "country": "DE"
+ },
+ "de:BBBank Wildpark": {
+  "name": "BBBank Wildpark",
+  "city": "Karlsruhe",
+  "lat": 49.02,
+  "lng": 8.4131,
+  "country": "DE"
+ },
+ "de:BRITA-Arena": {
+  "name": "BRITA-Arena",
+  "city": "Wiesbaden",
+  "lat": 50.0717,
+  "lng": 8.2583,
+  "country": "DE"
+ },
+ "de:BayArena": {
+  "name": "BayArena",
+  "city": "Leverkusen",
+  "lat": 51.0383,
+  "lng": 7.0022,
+  "country": "DE"
+ },
+ "de:Borussia-Park": {
+  "name": "Borussia-Park",
+  "city": "Mönchengladbach",
+  "lat": 51.1746,
+  "lng": 6.3855,
+  "country": "DE"
+ },
+ "de:Bremer Brücke": {
+  "name": "Bremer Brücke",
+  "city": "Osnabrück",
+  "lat": 52.28,
+  "lng": 8.0694,
+  "country": "DE"
+ },
+ "de:Carl-Benz-Stadion": {
+  "name": "Carl-Benz-Stadion",
+  "city": "Mannheim",
+  "lat": 49.4794,
+  "lng": 8.5022,
+  "country": "DE"
+ },
+ "de:Deutsche Bank Park": {
+  "name": "Deutsche Bank Park",
+  "city": "Frankfurt",
+  "lat": 50.0686,
+  "lng": 8.6455,
+  "country": "DE"
+ },
+ "de:Dietmar-Hopp-Stadion": {
+  "name": "Dietmar-Hopp-Stadion",
+  "city": "Sinsheim-Hoffenheim",
+  "lat": 49.288,
+  "lng": 8.846,
+  "country": "DE"
+ },
+ "de:Eintracht-Stadion": {
+  "name": "Eintracht-Stadion",
+  "city": "Braunschweig",
+  "lat": 52.29,
+  "lng": 10.5214,
+  "country": "DE"
+ },
+ "de:Europa-Park Stadion": {
+  "name": "Europa-Park Stadion",
+  "city": "Freiburg",
+  "lat": 48.0216,
+  "lng": 7.8297,
+  "country": "DE"
+ },
+ "de:Flyeralarm Arena": {
+  "name": "Flyeralarm Arena",
+  "city": "Würzburg",
+  "lat": 49.779,
+  "lng": 9.926,
+  "country": "DE"
+ },
+ "de:Fritz-Walter-Stadion": {
+  "name": "Fritz-Walter-Stadion",
+  "city": "Kaiserslautern",
+  "lat": 49.4345,
+  "lng": 7.7766,
+  "country": "DE"
+ },
+ "de:GAZi-Stadion auf der Waldau": {
+  "name": "GAZi-Stadion auf der Waldau",
+  "city": "Stuttgart",
+  "lat": 48.755,
+  "lng": 9.19,
+  "country": "DE"
+ },
+ "de:Heinz von Heiden Arena": {
+  "name": "Heinz von Heiden Arena",
+  "city": "Hannover",
+  "lat": 52.36,
+  "lng": 9.7312,
+  "country": "DE"
+ },
+ "de:Holstein-Stadion": {
+  "name": "Holstein-Stadion",
+  "city": "Kiel",
+  "lat": 54.3494,
+  "lng": 10.1239,
+  "country": "DE"
+ },
+ "de:Home Deluxe Arena": {
+  "name": "Home Deluxe Arena",
+  "city": "Paderborn",
+  "lat": 51.731,
+  "lng": 8.7108,
+  "country": "DE"
+ },
+ "de:Hänsch-Arena": {
+  "name": "Hänsch-Arena",
+  "city": "Meppen",
+  "lat": 52.6886,
+  "lng": 7.2978,
+  "country": "DE"
+ },
+ "de:Jahnstadion Regensburg": {
+  "name": "Jahnstadion Regensburg",
+  "city": "Regensburg",
+  "lat": 48.9906,
+  "lng": 12.1075,
+  "country": "DE"
+ },
+ "de:LEAG Energie Stadion": {
+  "name": "LEAG Energie Stadion",
+  "city": "Cottbus",
+  "lat": 51.7514,
+  "lng": 14.3456,
+  "country": "DE"
+ },
+ "de:Ludwigsparkstadion": {
+  "name": "Ludwigsparkstadion",
+  "city": "Saarbrücken",
+  "lat": 49.2481,
+  "lng": 6.9792,
+  "country": "DE"
+ },
+ "de:MEWA Arena": {
+  "name": "MEWA Arena",
+  "city": "Mainz",
+  "lat": 49.9839,
+  "lng": 8.2244,
+  "country": "DE"
+ },
+ "de:MHPArena": {
+  "name": "MHPArena",
+  "city": "Stuttgart",
+  "lat": 48.7923,
+  "lng": 9.232,
+  "country": "DE"
+ },
+ "de:Max-Morlock-Stadion": {
+  "name": "Max-Morlock-Stadion",
+  "city": "Nürnberg",
+  "lat": 49.4262,
+  "lng": 11.1258,
+  "country": "DE"
+ },
+ "de:Merck-Stadion am Böllenfalltor": {
+  "name": "Merck-Stadion am Böllenfalltor",
+  "city": "Darmstadt",
+  "lat": 49.8578,
+  "lng": 8.6725,
+  "country": "DE"
+ },
+ "de:Merkur Spiel-Arena": {
+  "name": "Merkur Spiel-Arena",
+  "city": "Düsseldorf",
+  "lat": 51.2614,
+  "lng": 6.7331,
+  "country": "DE"
+ },
+ "de:Millerntor-Stadion": {
+  "name": "Millerntor-Stadion",
+  "city": "Hamburg",
+  "lat": 53.5545,
+  "lng": 9.9676,
+  "country": "DE"
+ },
+ "de:Olympiastadion Berlin": {
+  "name": "Olympiastadion Berlin",
+  "city": "Berlin",
+  "lat": 52.5147,
+  "lng": 13.2395,
+  "country": "DE"
+ },
+ "de:Ostseestadion": {
+  "name": "Ostseestadion",
+  "city": "Rostock",
+  "lat": 54.0848,
+  "lng": 12.095,
+  "country": "DE"
+ },
+ "de:PreZero Arena": {
+  "name": "PreZero Arena",
+  "city": "Sinsheim",
+  "lat": 49.2381,
+  "lng": 8.8876,
+  "country": "DE"
+ },
+ "de:Preußenstadion": {
+  "name": "Preußenstadion",
+  "city": "Münster",
+  "lat": 51.9358,
+  "lng": 7.625,
+  "country": "DE"
+ },
+ "de:Red Bull Arena": {
+  "name": "Red Bull Arena",
+  "city": "Leipzig",
+  "lat": 51.3458,
+  "lng": 12.3483,
+  "country": "DE"
+ },
+ "de:RheinEnergieStadion": {
+  "name": "RheinEnergieStadion",
+  "city": "Köln",
+  "lat": 50.9335,
+  "lng": 6.875,
+  "country": "DE"
+ },
+ "de:Rudolf-Harbig-Stadion": {
+  "name": "Rudolf-Harbig-Stadion",
+  "city": "Dresden",
+  "lat": 51.0407,
+  "lng": 13.7478,
+  "country": "DE"
+ },
+ "de:Schauinsland-Reisen-Arena": {
+  "name": "Schauinsland-Reisen-Arena",
+  "city": "Duisburg",
+  "lat": 51.4045,
+  "lng": 6.7787,
+  "country": "DE"
+ },
+ "de:SchücoArena": {
+  "name": "SchücoArena",
+  "city": "Bielefeld",
+  "lat": 52.032,
+  "lng": 8.517,
+  "country": "DE"
+ },
+ "de:Signal Iduna Park": {
+  "name": "Signal Iduna Park",
+  "city": "Dortmund",
+  "lat": 51.4926,
+  "lng": 7.4519,
+  "country": "DE"
+ },
+ "de:Sportclub Arena": {
+  "name": "Sportclub Arena",
+  "city": "Verl",
+  "lat": 51.886,
+  "lng": 8.515,
+  "country": "DE"
+ },
+ "de:Sportpark Höhenberg": {
+  "name": "Sportpark Höhenberg",
+  "city": "Köln",
+  "lat": 50.945,
+  "lng": 7.028,
+  "country": "DE"
+ },
+ "de:Sportpark Ronhof": {
+  "name": "Sportpark Ronhof",
+  "city": "Fürth",
+  "lat": 49.4872,
+  "lng": 10.9989,
+  "country": "DE"
+ },
+ "de:Stadion An der Alten Försterei": {
+  "name": "Stadion An der Alten Försterei",
+  "city": "Berlin",
+  "lat": 52.4573,
+  "lng": 13.5681,
+  "country": "DE"
+ },
+ "de:Stadion an der Hafenstraße": {
+  "name": "Stadion an der Hafenstraße",
+  "city": "Essen",
+  "lat": 51.4867,
+  "lng": 6.9764,
+  "country": "DE"
+ },
+ "de:Südstadion": {
+  "name": "Südstadion",
+  "city": "Köln",
+  "lat": 50.9114,
+  "lng": 6.9433,
+  "country": "DE"
+ },
+ "de:Tivoli": {
+  "name": "Tivoli",
+  "city": "Aachen",
+  "lat": 50.7934,
+  "lng": 6.0967,
+  "country": "DE"
+ },
+ "de:Ursapharm-Arena an der Kaiserlinde": {
+  "name": "Ursapharm-Arena an der Kaiserlinde",
+  "city": "Spiesen-Elversberg",
+  "lat": 49.3158,
+  "lng": 7.1286,
+  "country": "DE"
+ },
+ "de:Veltins-Arena": {
+  "name": "Veltins-Arena",
+  "city": "Gelsenkirchen",
+  "lat": 51.5546,
+  "lng": 7.0676,
+  "country": "DE"
+ },
+ "de:Voith-Arena": {
+  "name": "Voith-Arena",
+  "city": "Heidenheim",
+  "lat": 48.6686,
+  "lng": 10.1394,
+  "country": "DE"
+ },
+ "de:Volksparkstadion": {
+  "name": "Volksparkstadion",
+  "city": "Hamburg",
+  "lat": 53.5872,
+  "lng": 9.8986,
+  "country": "DE"
+ },
+ "de:Volkswagen Arena": {
+  "name": "Volkswagen Arena",
+  "city": "Wolfsburg",
+  "lat": 52.4327,
+  "lng": 10.8039,
+  "country": "DE"
+ },
+ "de:Vonovia Ruhrstadion": {
+  "name": "Vonovia Ruhrstadion",
+  "city": "Bochum",
+  "lat": 51.49,
+  "lng": 7.2367,
+  "country": "DE"
+ },
+ "de:WIRmachenDRUCK Arena": {
+  "name": "WIRmachenDRUCK Arena",
+  "city": "Aspach",
+  "lat": 48.999,
+  "lng": 9.409,
+  "country": "DE"
+ },
+ "de:WWK Arena": {
+  "name": "WWK Arena",
+  "city": "Augsburg",
+  "lat": 48.3233,
+  "lng": 10.8862,
+  "country": "DE"
+ },
+ "de:Weserstadion": {
+  "name": "Weserstadion",
+  "city": "Bremen",
+  "lat": 53.0665,
+  "lng": 8.8376,
+  "country": "DE"
+ },
+ "de:Wilhelm-Langrehr-Stadion": {
+  "name": "Wilhelm-Langrehr-Stadion",
+  "city": "Garbsen",
+  "lat": 52.425,
+  "lng": 9.625,
+  "country": "DE"
+ },
  "en:AESSEAL New York Stadium": {
   "name": "AESSEAL New York Stadium",
   "city": "Rotherham",

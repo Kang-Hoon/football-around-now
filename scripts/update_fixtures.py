@@ -266,6 +266,34 @@ def scrape_wales():
     return out
 
 
+def scrape_germany():
+    """Bundesliga, 2. Bundesliga, 3. Liga from OpenLigaDB. Venue = home club's ground (data rarely has one)."""
+    from zoneinfo import ZoneInfo
+
+    berlin = ZoneInfo("Europe/Berlin")
+    out = []
+    for code, lg in [("bl1", "DE1"), ("bl2", "DE2"), ("bl3", "DE3")]:
+        matches = json.loads(get(f"https://api.openligadb.de/getmatchdata/{code}/{season_year(TODAY)}"))
+        if not matches:
+            raise RuntimeError(f"{code}: empty season")
+        for m in matches:
+            if m.get("matchIsFinished"):
+                continue
+            utc = dt.datetime.fromisoformat(m["matchDateTimeUTC"].replace("Z", "+00:00"))
+            local = utc.astimezone(berlin)
+            if local.date() < TODAY:
+                continue
+            vid = TEAMS["de_home"].get(str(m["team1"]["teamId"]))
+            if not vid:
+                warn(f"unknown German club {m['team1']['teamName']!r} (id {m['team1']['teamId']})")
+                continue
+            rnd = re.match(r"(\d+)\.", m["group"]["groupName"] or "")
+            out.append(dict(lg=lg, d=local.date().isoformat(), t=local.strftime("%H:%M"), h=m["team1"]["teamName"],
+                            a=m["team2"]["teamName"], v=vid, r=f"{rnd[1]}라운드" if rnd else (m["group"]["groupName"] or ""),
+                            vt=False, utc=utc.strftime("%Y-%m-%dT%H:%MZ")))
+    return out
+
+
 def main():
     previous = {}
     if OUT.exists():
@@ -275,7 +303,8 @@ def main():
     matches = []
     for leagues, fn in [(("J1", "J2", "J3"), scrape_jleague), (("JFL",), scrape_jfl), (("K1", "K2"), scrape_kleague),
                        (("E1", "E2", "E3", "E4", "SC1"), scrape_espn),
-                       (("WA1",), scrape_wales)]:
+                       (("WA1",), scrape_wales),
+                       (("DE1", "DE2", "DE3"), scrape_germany)]:
         try:
             matches += fn()
         except Exception as e:  # keep yesterday's data for this source

@@ -17,6 +17,7 @@
 | 프리미어리그·챔피언십·리그 원·리그 투 | ESPN scoreboard API | 200일 앞까지 하루 단위 조회, 현지 시간 + 한국 시간 표시 |
 | 스코틀랜드 프리미어십 | ESPN scoreboard API | 스플릿 이후 일정은 발표되면 자동 반영 |
 | 컴리 프리미어 (웨일스 1부) | [웨일스축구협회](https://faw.cymru/cymru-leagues/cymru-premier/fixtures-and-results/) | 경기장은 홈팀 홈구장 기준 |
+| 분데스리가·2. 분데스리가·3. 리가 | [OpenLigaDB](https://www.openligadb.de/) | 경기장은 홈팀 홈구장 기준 |
 | 중국 슈퍼리그·갑급리그 | 위키백과 (연고지) | 시즌 종료, 홈구장만 표시 |
 | K3·K4, 일본 지역리그(5부) | — | 공개 일정 데이터 없음 |
 
@@ -26,7 +27,7 @@
 site/                 GitHub Pages로 배포되는 정적 사이트
   index.html          페이지 (외부 라이브러리 없음)
   fixtures.json       경기 일정 (매일 자동 갱신)
-  land.json           지도용 해안선 (동아시아·영국, Natural Earth 1:50m, world-atlas)
+  land.json           지도용 해안선 (동아시아·서유럽, Natural Earth 1:50m, world-atlas)
 data/
   venues.json         경기장 이름·도시·좌표
   teams.json          팀 약칭 → 한국어 이름, 기본 홈구장

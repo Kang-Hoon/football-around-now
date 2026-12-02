@@ -336,7 +336,12 @@ def main():
             for lg in leagues:
                 matches += [m for m in previous.get(lg, []) if m["d"] >= TODAY.isoformat()]
 
-    matches.sort(key=lambda m: (m["d"], m["t"] or "99", m["lg"]))
+    # Japan/Korea feeds give local time only (UTC+9, no DST): add UTC so the page can convert to the viewer's zone
+    for m in matches:
+        if "utc" not in m and m["lg"][0] in "JK" and re.fullmatch(r"\d{2}:\d{2}", m["t"] or ""):
+            local = dt.datetime.fromisoformat(f"{m['d']}T{m['t']}").replace(tzinfo=KST)
+            m["utc"] = local.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    matches.sort(key=lambda m: (m.get("utc") or m["d"] + "T99", m["lg"]))
     used = {m["v"] for m in matches} | {o["v"] for o in OFFSEASON}
     venues = [{"id": k, **VENUES[k]} for k in sorted(used) if k in VENUES]
     out = {"asof": TODAY.isoformat(), "venues": venues, "matches": matches, "offseason": OFFSEASON, "warnings": warnings}

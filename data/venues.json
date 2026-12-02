@@ -263,6 +263,223 @@
   "country": "AE",
   "tz": "Asia/Dubai"
  },
+ "be2:Backline Arena": {
+  "name": "Backline Arena",
+  "city": "Gent",
+  "lat": 51.06,
+  "lng": 3.77,
+  "country": "BE"
+ },
+ "be2:Belfius Basecamp": {
+  "name": "Belfius Basecamp",
+  "city": "Knokke-Heist (Westkapelle)",
+  "lat": 51.318,
+  "lng": 3.295,
+  "country": "BE"
+ },
+ "be2:Daknamstadion": {
+  "name": "Daknamstadion",
+  "city": "Lokeren",
+  "lat": 51.114,
+  "lng": 3.984,
+  "country": "BE"
+ },
+ "be2:Dakota Arena": {
+  "name": "Dakota Arena",
+  "city": "Tubize",
+  "lat": 50.693,
+  "lng": 4.205,
+  "country": "BE"
+ },
+ "be2:Herman Vanderpoortenstadion": {
+  "name": "Herman Vanderpoortenstadion",
+  "city": "Lier",
+  "lat": 51.134,
+  "lng": 4.58,
+  "country": "BE"
+ },
+ "be2:Kehrwegstadion": {
+  "name": "Kehrwegstadion",
+  "city": "Eupen",
+  "lat": 50.625,
+  "lng": 6.04,
+  "country": "BE"
+ },
+ "be2:Olympisch Stadion (Antwerp)": {
+  "name": "Olympisch Stadion (Antwerp)",
+  "city": "Antwerpen",
+  "lat": 51.1867,
+  "lng": 4.3875,
+  "country": "BE"
+ },
+ "be2:Stade Robert Urbain": {
+  "name": "Stade Robert Urbain",
+  "city": "Boussu",
+  "lat": 50.433,
+  "lng": 3.792,
+  "country": "BE"
+ },
+ "be2:Stade Rue de la Tonne": {
+  "name": "Stade Rue de la Tonne",
+  "city": "Ans (Liège)",
+  "lat": 50.66,
+  "lng": 5.515,
+  "country": "BE"
+ },
+ "be2:Stade Yvan Georges": {
+  "name": "Stade Yvan Georges",
+  "city": "Virton",
+  "lat": 49.568,
+  "lng": 5.531,
+  "country": "BE"
+ },
+ "be2:Stade du Pairay": {
+  "name": "Stade du Pairay",
+  "city": "Seraing",
+  "lat": 50.594,
+  "lng": 5.51,
+  "country": "BE"
+ },
+ "be2:Stadion De Leunen": {
+  "name": "Stadion De Leunen",
+  "city": "Genk",
+  "lat": 51.0,
+  "lng": 5.53,
+  "country": "BE"
+ },
+ "be2:Stedelijk Sportstadion": {
+  "name": "Stedelijk Sportstadion",
+  "city": "Hasselt",
+  "lat": 50.933,
+  "lng": 5.346,
+  "country": "BE"
+ },
+ "be2:Van Roy Denderpark": {
+  "name": "Van Roy Denderpark",
+  "city": "Denderleeuw",
+  "lat": 50.889,
+  "lng": 4.074,
+  "country": "BE"
+ },
+ "be:AFAS Stadion": {
+  "name": "AFAS Stadion",
+  "city": "Mechelen",
+  "lat": 51.0373,
+  "lng": 4.4864,
+  "country": "BE"
+ },
+ "be:Bosuilstadion": {
+  "name": "Bosuilstadion",
+  "city": "Antwerpen",
+  "lat": 51.2324,
+  "lng": 4.4724,
+  "country": "BE"
+ },
+ "be:Cegeka Arena": {
+  "name": "Cegeka Arena",
+  "city": "Genk",
+  "lat": 51.005,
+  "lng": 5.533,
+  "country": "BE"
+ },
+ "be:Daio Wasabi Stayen Stadium": {
+  "name": "Daio Wasabi Stayen Stadium",
+  "city": "Sint-Truiden",
+  "lat": 50.8139,
+  "lng": 5.1671,
+  "country": "BE"
+ },
+ "be:Easi Arena": {
+  "name": "Easi Arena",
+  "city": "La Louvière",
+  "lat": 50.474,
+  "lng": 4.189,
+  "country": "BE"
+ },
+ "be:Elindus Arena": {
+  "name": "Elindus Arena",
+  "city": "Waregem",
+  "lat": 50.887,
+  "lng": 3.432,
+  "country": "BE"
+ },
+ "be:Freethielstadion": {
+  "name": "Freethielstadion",
+  "city": "Beveren",
+  "lat": 51.217,
+  "lng": 4.256,
+  "country": "BE"
+ },
+ "be:Ghelamco Arena": {
+  "name": "Ghelamco Arena",
+  "city": "Gent",
+  "lat": 51.0161,
+  "lng": 3.7342,
+  "country": "BE"
+ },
+ "be:Guldensporenstadion": {
+  "name": "Guldensporenstadion",
+  "city": "Kortrijk",
+  "lat": 50.8137,
+  "lng": 3.2565,
+  "country": "BE"
+ },
+ "be:Het Kuipje": {
+  "name": "Het Kuipje",
+  "city": "Westerlo",
+  "lat": 51.088,
+  "lng": 4.917,
+  "country": "BE"
+ },
+ "be:Jan Breydel Stadium": {
+  "name": "Jan Breydel Stadium",
+  "city": "Brugge",
+  "lat": 51.1933,
+  "lng": 3.1806,
+  "country": "BE"
+ },
+ "be:King Power at Den Dreef Stadion": {
+  "name": "King Power at Den Dreef Stadion",
+  "city": "Leuven",
+  "lat": 50.865,
+  "lng": 4.689,
+  "country": "BE"
+ },
+ "be:Lotto Park": {
+  "name": "Lotto Park",
+  "city": "Brussel",
+  "lat": 50.8343,
+  "lng": 4.2983,
+  "country": "BE"
+ },
+ "be:Soeverein Stadion": {
+  "name": "Soeverein Stadion",
+  "city": "Lommel",
+  "lat": 51.228,
+  "lng": 5.307,
+  "country": "BE"
+ },
+ "be:Stade Joseph Marien": {
+  "name": "Stade Joseph Marien",
+  "city": "Brussel (Saint-Gilles)",
+  "lat": 50.817,
+  "lng": 4.329,
+  "country": "BE"
+ },
+ "be:Stade Maurice Dufrasne": {
+  "name": "Stade Maurice Dufrasne",
+  "city": "Liège",
+  "lat": 50.61,
+  "lng": 5.543,
+  "country": "BE"
+ },
+ "be:Stade du Pays de Charleroi": {
+  "name": "Stade du Pays de Charleroi",
+  "city": "Charleroi",
+  "lat": 50.414,
+  "lng": 4.453,
+  "country": "BE"
+ },
  "cn:cl10": {
   "name": "창춘 야타이 홈구장",
   "city": "창춘",
@@ -4428,6 +4645,272 @@
   "lat": 55.9392,
   "lng": -3.2322,
   "country": "SC"
+ },
+ "tr2:17 Eylül Stadyumu": {
+  "name": "17 Eylül Stadyumu",
+  "city": "Bandırma",
+  "lat": 40.346,
+  "lng": 27.966,
+  "country": "TR"
+ },
+ "tr2:Aktepe Stadyumu": {
+  "name": "Aktepe Stadyumu",
+  "city": "Ankara",
+  "lat": 39.989,
+  "lng": 32.867,
+  "country": "TR"
+ },
+ "tr2:Atatürk Olimpiyat Stadyumu": {
+  "name": "Atatürk Olimpiyat Stadyumu",
+  "city": "İstanbul",
+  "lat": 41.0744,
+  "lng": 28.7656,
+  "country": "TR"
+ },
+ "tr2:Batman Stadyumu": {
+  "name": "Batman Stadyumu",
+  "city": "Batman",
+  "lat": 37.878,
+  "lng": 41.124,
+  "country": "TR"
+ },
+ "tr2:Bodrum İlçe Stadyumu": {
+  "name": "Bodrum İlçe Stadyumu",
+  "city": "Bodrum",
+  "lat": 37.042,
+  "lng": 27.431,
+  "country": "TR"
+ },
+ "tr2:Bolu Atatürk Stadyumu": {
+  "name": "Bolu Atatürk Stadyumu",
+  "city": "Bolu",
+  "lat": 40.735,
+  "lng": 31.605,
+  "country": "TR"
+ },
+ "tr2:Corendon Airlines Park": {
+  "name": "Corendon Airlines Park",
+  "city": "Antalya",
+  "lat": 36.889,
+  "lng": 30.664,
+  "country": "TR"
+ },
+ "tr2:Esenler Stadyumu": {
+  "name": "Esenler Stadyumu",
+  "city": "İstanbul",
+  "lat": 41.045,
+  "lng": 28.88,
+  "country": "TR"
+ },
+ "tr2:Iğdır Şehir Stadyumu": {
+  "name": "Iğdır Şehir Stadyumu",
+  "city": "Iğdır",
+  "lat": 39.92,
+  "lng": 44.045,
+  "country": "TR"
+ },
+ "tr2:Manisa 19 Mayıs Stadyumu": {
+  "name": "Manisa 19 Mayıs Stadyumu",
+  "city": "Manisa",
+  "lat": 38.617,
+  "lng": 27.412,
+  "country": "TR"
+ },
+ "tr2:Mardin Stadyumu": {
+  "name": "Mardin Stadyumu",
+  "city": "Mardin",
+  "lat": 37.32,
+  "lng": 40.73,
+  "country": "TR"
+ },
+ "tr2:Muğla Atatürk Stadyumu": {
+  "name": "Muğla Atatürk Stadyumu",
+  "city": "Muğla",
+  "lat": 37.215,
+  "lng": 28.364,
+  "country": "TR"
+ },
+ "tr2:Necmi Kadıoğlu Stadyumu": {
+  "name": "Necmi Kadıoğlu Stadyumu",
+  "city": "İstanbul",
+  "lat": 41.028,
+  "lng": 28.674,
+  "country": "TR"
+ },
+ "tr2:Pendik Stadyumu": {
+  "name": "Pendik Stadyumu",
+  "city": "İstanbul",
+  "lat": 40.88,
+  "lng": 29.24,
+  "country": "TR"
+ },
+ "tr2:RHG Enertürk Enerji Stadyumu": {
+  "name": "RHG Enertürk Enerji Stadyumu",
+  "city": "Kayseri",
+  "lat": 38.757,
+  "lng": 35.453,
+  "country": "TR"
+ },
+ "tr2:Timsah Arena": {
+  "name": "Timsah Arena",
+  "city": "Bursa",
+  "lat": 40.237,
+  "lng": 28.984,
+  "country": "TR"
+ },
+ "tr2:Van Atatürk Stadyumu": {
+  "name": "Van Atatürk Stadyumu",
+  "city": "Van",
+  "lat": 38.497,
+  "lng": 43.392,
+  "country": "TR"
+ },
+ "tr2:Yeni 4 Eylül Stadyumu": {
+  "name": "Yeni 4 Eylül Stadyumu",
+  "city": "Sivas",
+  "lat": 39.74,
+  "lng": 36.994,
+  "country": "TR"
+ },
+ "tr2:Yusuf Ziya Öniş Stadyumu": {
+  "name": "Yusuf Ziya Öniş Stadyumu",
+  "city": "İstanbul",
+  "lat": 41.162,
+  "lng": 29.048,
+  "country": "TR"
+ },
+ "tr2:Ümraniye Şehir Stadyumu": {
+  "name": "Ümraniye Şehir Stadyumu",
+  "city": "İstanbul",
+  "lat": 41.026,
+  "lng": 29.118,
+  "country": "TR"
+ },
+ "tr:Basaksehir Fatih Terim Stadium": {
+  "name": "Basaksehir Fatih Terim Stadium",
+  "city": "İstanbul",
+  "lat": 41.1022,
+  "lng": 28.8076,
+  "country": "TR"
+ },
+ "tr:Diyarbakir Stadyumu": {
+  "name": "Diyarbakir Stadyumu",
+  "city": "Diyarbakır",
+  "lat": 37.896,
+  "lng": 40.201,
+  "country": "TR"
+ },
+ "tr:Eryaman Stadium": {
+  "name": "Eryaman Stadium",
+  "city": "Ankara",
+  "lat": 39.9729,
+  "lng": 32.6315,
+  "country": "TR"
+ },
+ "tr:Erzurum Kazim Karabekir": {
+  "name": "Erzurum Kazim Karabekir",
+  "city": "Erzurum",
+  "lat": 39.907,
+  "lng": 41.264,
+  "country": "TR"
+ },
+ "tr:Esenyurt Necmi Kadioglu Stadi": {
+  "name": "Esenyurt Necmi Kadioglu Stadi",
+  "city": "İstanbul",
+  "lat": 41.028,
+  "lng": 28.674,
+  "country": "TR"
+ },
+ "tr:Estadio Caykur Didi": {
+  "name": "Estadio Caykur Didi",
+  "city": "Rize",
+  "lat": 41.035,
+  "lng": 40.489,
+  "country": "TR"
+ },
+ "tr:Gaziantep Stadium": {
+  "name": "Gaziantep Stadium",
+  "city": "Gaziantep",
+  "lat": 37.028,
+  "lng": 37.37,
+  "country": "TR"
+ },
+ "tr:Göztepe Gürsel Aksel Stadi": {
+  "name": "Göztepe Gürsel Aksel Stadi",
+  "city": "İzmir",
+  "lat": 38.396,
+  "lng": 27.085,
+  "country": "TR"
+ },
+ "tr:Kirbiyik Holding Stadyumu": {
+  "name": "Kirbiyik Holding Stadyumu",
+  "city": "Alanya",
+  "lat": 36.564,
+  "lng": 32.03,
+  "country": "TR"
+ },
+ "tr:Medas Konya Büyüksehir Stadyumu": {
+  "name": "Medas Konya Büyüksehir Stadyumu",
+  "city": "Konya",
+  "lat": 37.944,
+  "lng": 32.506,
+  "country": "TR"
+ },
+ "tr:Papara Park": {
+  "name": "Papara Park",
+  "city": "Trabzon",
+  "lat": 40.998,
+  "lng": 39.66,
+  "country": "TR"
+ },
+ "tr:RAMS Park": {
+  "name": "RAMS Park",
+  "city": "İstanbul",
+  "lat": 41.1031,
+  "lng": 28.9906,
+  "country": "TR"
+ },
+ "tr:Recep Tayyip Erdogan Stadium": {
+  "name": "Recep Tayyip Erdogan Stadium",
+  "city": "İstanbul",
+  "lat": 41.044,
+  "lng": 28.963,
+  "country": "TR"
+ },
+ "tr:Samsun 19 Mayis Stadium": {
+  "name": "Samsun 19 Mayis Stadium",
+  "city": "Samsun",
+  "lat": 41.208,
+  "lng": 36.444,
+  "country": "TR"
+ },
+ "tr:Vodafone Park": {
+  "name": "Vodafone Park",
+  "city": "İstanbul",
+  "lat": 41.0393,
+  "lng": 28.9946,
+  "country": "TR"
+ },
+ "tr:Yildiz Entegre Kocaeli Stadyumu": {
+  "name": "Yildiz Entegre Kocaeli Stadyumu",
+  "city": "Kocaeli",
+  "lat": 40.784,
+  "lng": 29.983,
+  "country": "TR"
+ },
+ "tr:Çorum Sehir Stadyumu": {
+  "name": "Çorum Sehir Stadyumu",
+  "city": "Çorum",
+  "lat": 40.557,
+  "lng": 34.961,
+  "country": "TR"
+ },
+ "tr:Şükrü Saracoğlu Stadium": {
+  "name": "Şükrü Saracoğlu Stadium",
+  "city": "İstanbul",
+  "lat": 40.9876,
+  "lng": 29.0368,
+  "country": "TR"
  },
  "wa:airbus-uk-broughton-fc": {
   "name": "The Airfield",

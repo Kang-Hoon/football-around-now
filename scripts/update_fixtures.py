@@ -183,10 +183,10 @@ def scrape_kleague():
     return out
 
 
-ESPN_LEAGUES = [("eng.1", "E1"), ("eng.2", "E2"), ("eng.3", "E3"), ("eng.4", "E4"), ("sco.1", "SC1"), ("fra.1", "FR1"), ("fra.2", "FR2"), ("esp.1", "ES1"), ("esp.2", "ES2"), ("ita.1", "IT1"), ("ita.2", "IT2"), ("ned.1", "NL1"), ("ned.2", "NL2"),
+ESPN_LEAGUES = [("eng.1", "E1"), ("eng.2", "E2"), ("eng.3", "E3"), ("eng.4", "E4"), ("sco.1", "SC1"), ("fra.1", "FR1"), ("fra.2", "FR2"), ("esp.1", "ES1"), ("esp.2", "ES2"), ("ita.1", "IT1"), ("ita.2", "IT2"), ("ned.1", "NL1"), ("ned.2", "NL2"), ("bel.1", "BE1"), ("tur.1", "TR1"),
                 ("afc.champions", "ACLE"), ("afc.cup", "ACL2")]
-ESPN_VENUES = {"SC1": ("sc:", "sc_home"), "FR1": ("fr:", "fr_home"), "FR2": ("fr:", "fr_home"), "ES1": ("es:", "es_home"), "ES2": ("es:", "es_home"), "IT1": ("it:", "it_home"), "IT2": ("it:", "it_home"), "NL1": ("nl:", "nl_home"), "NL2": ("nl:", "nl_home")}  # default: ("en:", "en_home")
-ESPN_TZ = {"FR1": "Europe/Paris", "FR2": "Europe/Paris", "ES1": "Europe/Madrid", "ES2": "Europe/Madrid", "IT1": "Europe/Rome", "IT2": "Europe/Rome", "NL1": "Europe/Amsterdam", "NL2": "Europe/Amsterdam"}  # default Europe/London; AFC uses each venue's tz
+ESPN_VENUES = {"SC1": ("sc:", "sc_home"), "FR1": ("fr:", "fr_home"), "FR2": ("fr:", "fr_home"), "ES1": ("es:", "es_home"), "ES2": ("es:", "es_home"), "IT1": ("it:", "it_home"), "IT2": ("it:", "it_home"), "NL1": ("nl:", "nl_home"), "NL2": ("nl:", "nl_home"), "BE1": ("be:", "be_home"), "TR1": ("tr:", "tr_home")}  # default: ("en:", "en_home")
+ESPN_TZ = {"FR1": "Europe/Paris", "FR2": "Europe/Paris", "ES1": "Europe/Madrid", "ES2": "Europe/Madrid", "IT1": "Europe/Rome", "IT2": "Europe/Rome", "NL1": "Europe/Amsterdam", "NL2": "Europe/Amsterdam", "BE1": "Europe/Brussels", "TR1": "Europe/Istanbul"}  # default Europe/London; AFC uses each venue's tz
 ESPN_ROUND = {"ACLE": "리그 스테이지", "ACL2": "조별리그"}
 ENG_DAYS = 200  # ESPN's scoreboard only answers one date per request
 
@@ -354,6 +354,90 @@ def scrape_seriec():
     return out
 
 
+def scrape_belgium2():
+    """Challenger Pro League (Belgium, tier 2). proleague.be only publishes the current matchday in its page data,
+    so each run adds that matchday and keeps future matches already collected on earlier days."""
+    from zoneinfo import ZoneInfo
+
+    brussels = ZoneInfo("Europe/Brussels")
+    s = get("https://www.proleague.be/cpl-kalender")
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', s, re.S)
+    if not m:
+        raise RuntimeError("Challenger Pro League: no page data")
+    found = []
+
+    def walk(o):
+        if isinstance(o, dict):
+            if {"homeTeam", "awayTeam", "date"} <= set(o):
+                found.append(o)
+                return
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    walk(json.loads(m.group(1)))
+    if not found:
+        raise RuntimeError("Challenger Pro League: no matches in page data")
+    out = []
+    for g in found:
+        home, away = g["homeTeam"]["name"], g["awayTeam"]["name"]
+        vname = (g.get("venue") or {}).get("name", "")
+        vid = TEAMS["be2_venue"].get(vname) or TEAMS["be2_home"].get(home)
+        if not vid:
+            warn(f"unknown Challenger Pro League venue {vname!r} (home {home!r})")
+            continue
+        rec = dict(lg="BE2", d=g["date"], t="", h=home, a=away, v=vid, r=f"{g['gameweek']['week']}라운드", vt=False)
+        if g.get("time"):
+            utc = dt.datetime.fromisoformat(g["time"].replace("Z", "+00:00"))
+            local = utc.astimezone(brussels)
+            rec.update(d=local.date().isoformat(), t=local.strftime("%H:%M"), utc=utc.strftime("%Y-%m-%dT%H:%MZ"))
+        if rec["d"] >= TODAY.isoformat():
+            out.append(rec)
+    if OUT.exists():  # keep matches from earlier matchdays that are still to come
+        seen = {(r["h"], r["a"]) for r in out}
+        for r in json.loads(OUT.read_text(encoding="utf-8")).get("matches", []):
+            if r["lg"] == "BE2" and r["d"] >= TODAY.isoformat() and (r["h"], r["a"]) not in seen:
+                out.append(r)
+    return out
+
+
+def scrape_turkey2():
+    """TFF 1. Lig (Turkey, tier 2) from tff.org's weekly fixture pages (dates for every week, times when set)."""
+    from zoneinfo import ZoneInfo
+
+    istanbul = ZoneInfo("Europe/Istanbul")
+    out, rows_seen = [], 0
+    for week in range(1, 39):
+        req = urllib.request.Request(f"https://www.tff.org/Default.aspx?pageID=142&hafta={week}", headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            s = r.read().decode("cp1254", "replace")
+        for row in re.split(r'dtlHaftaninMaclari_ctl\d+_lblTarih">', s)[1:]:
+            def cell(key):
+                m = re.search(rf'_{key}"[^>]*>(.*?)</span>', row, re.S)
+                return strip(m.group(1)) if m else ""
+            dm = re.match(r"\s*(\d\d)\.(\d\d)\.(\d{4})", row)
+            if not dm:
+                continue
+            rows_seen += 1
+            date = f"{dm[3]}-{dm[2]}-{dm[1]}"
+            if date < TODAY.isoformat():
+                continue
+            home, away, t = TEAMS["tr2"].get(cell("Label4")), TEAMS["tr2"].get(cell("Label1")), cell("lblSaat")
+            if not home or not away:
+                warn(f"unknown 1. Lig club in {cell('Label4')!r} - {cell('Label1')!r}")
+                continue
+            rec = dict(lg="TR2", d=date, t=t if re.fullmatch(r"\d\d:\d\d", t) else "", h=home["name"], a=away["name"],
+                       v=home["home"], r=f"{week}라운드", vt=False)
+            if rec["t"]:
+                local = dt.datetime.fromisoformat(f"{date}T{rec['t']}").replace(tzinfo=istanbul)
+                rec["utc"] = local.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+            out.append(rec)
+    if rows_seen == 0:
+        raise RuntimeError("1. Lig: no rows parsed")
+    return out
+
+
 def scrape_rfef():
     """Primera Federación (Spain, tier 3) from the official RFEF calendars (data/rfef_2026.json).
     Dates are each round's nominal Sunday; RFEF announces kickoff times week by week."""
@@ -380,12 +464,14 @@ def main():
 
     matches = []
     for leagues, fn in [(("J1", "J2", "J3"), scrape_jleague), (("JFL",), scrape_jfl), (("K1", "K2"), scrape_kleague),
-                       (("E1", "E2", "E3", "E4", "SC1", "FR1", "FR2", "ES1", "ES2", "IT1", "IT2", "NL1", "NL2", "ACLE", "ACL2"), scrape_espn),
+                       (("E1", "E2", "E3", "E4", "SC1", "FR1", "FR2", "ES1", "ES2", "IT1", "IT2", "NL1", "NL2", "BE1", "TR1", "ACLE", "ACL2"), scrape_espn),
                        (("WA1",), scrape_wales),
                        (("DE1", "DE2", "DE3"), scrape_germany),
                        (("FR3",), scrape_ligue3),
                        (("ES3",), scrape_rfef),
-                       (("IT3",), scrape_seriec)]:
+                       (("IT3",), scrape_seriec),
+                       (("BE2",), scrape_belgium2),
+                       (("TR2",), scrape_turkey2)]:
         try:
             matches += fn()
         except Exception as e:  # keep yesterday's data for this source

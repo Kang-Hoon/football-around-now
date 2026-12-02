@@ -874,5 +874,163 @@
   "Jong Ajax": "nl:Sportpark De Toekomst",
   "FC Den Bosch": "nl:Stadion De Vliert",
   "Almere City": "nl:Yanmar Stadion"
+ },
+ "be_home": {
+  "KV Mechelen": "be:AFAS Stadion",
+  "Antwerp": "be:Bosuilstadion",
+  "Racing Genk": "be:Cegeka Arena",
+  "Sint-Truidense": "be:Daio Wasabi Stayen Stadium",
+  "RAAL La Louvière": "be:Easi Arena",
+  "Zulte-Waregem": "be:Elindus Arena",
+  "Waasland-Beveren": "be:Freethielstadion",
+  "KAA Gent": "be:Ghelamco Arena",
+  "KV Kortrijk": "be:Guldensporenstadion",
+  "KVC Westerlo": "be:Het Kuipje",
+  "Cercle Brugge KSV": "be:Jan Breydel Stadium",
+  "Club Brugge": "be:Jan Breydel Stadium",
+  "OH Leuven": "be:King Power at Den Dreef Stadion",
+  "Anderlecht": "be:Lotto Park",
+  "Lommel SK": "be:Soeverein Stadion",
+  "Union St.-Gilloise": "be:Stade Joseph Marien",
+  "Standard Liege": "be:Stade Maurice Dufrasne",
+  "Royal Charleroi SC": "be:Stade du Pays de Charleroi"
+ },
+ "be2_venue": {
+  "Backline Arena": "be2:Backline Arena",
+  "Stade Rue de la Tonne": "be2:Stade Rue de la Tonne",
+  "Herman Vanderpoortenstadion": "be2:Herman Vanderpoortenstadion",
+  "Stadion De Leunen": "be2:Stadion De Leunen",
+  "Kehrwegstadion": "be2:Kehrwegstadion",
+  "Dakota Arena": "be2:Dakota Arena",
+  "Olympisch Stadion (Antwerp)": "be2:Olympisch Stadion (Antwerp)",
+  "Stade Robert Urbain": "be2:Stade Robert Urbain",
+  "Stade Yvan Georges": "be2:Stade Yvan Georges",
+  "Belfius Basecamp": "be2:Belfius Basecamp",
+  "Stedelijk Sportstadion": "be2:Stedelijk Sportstadion",
+  "Stade du Pairay": "be2:Stade du Pairay",
+  "Daknamstadion": "be2:Daknamstadion",
+  "Van Roy Denderpark": "be2:Van Roy Denderpark"
+ },
+ "be2_home": {
+  "Jong KAA Gent": "be2:Backline Arena",
+  "RFC Liège": "be2:Stade Rue de la Tonne",
+  "K. Lierse S.K.": "be2:Herman Vanderpoortenstadion",
+  "Jong Genk": "be2:Stadion De Leunen",
+  "KAS Eupen": "be2:Kehrwegstadion",
+  "RSCA Futures": "be2:Dakota Arena",
+  "K. Beerschot VA": "be2:Olympisch Stadion (Antwerp)",
+  "Royal Francs Borains": "be2:Stade Robert Urbain",
+  "Royal Excelsior Virton": "be2:Stade Yvan Georges",
+  "Club NXT": "be2:Belfius Basecamp",
+  "Sporting Hasselt": "be2:Stedelijk Sportstadion",
+  "RFC Seraing": "be2:Stade du Pairay",
+  "KSC Lokeren": "be2:Daknamstadion",
+  "FCV Dender EH": "be2:Van Roy Denderpark"
+ },
+ "tr_home": {
+  "Istanbul Basaksehir": "tr:Basaksehir Fatih Terim Stadium",
+  "Amed SFK": "tr:Diyarbakir Stadyumu",
+  "Genclerbirligi": "tr:Eryaman Stadium",
+  "Erzurum BB": "tr:Erzurum Kazim Karabekir",
+  "Eyupspor": "tr:Esenyurt Necmi Kadioglu Stadi",
+  "Caykur Rizespor": "tr:Estadio Caykur Didi",
+  "Gaziantep FK": "tr:Gaziantep Stadium",
+  "Goztepe": "tr:Göztepe Gürsel Aksel Stadi",
+  "Alanyaspor": "tr:Kirbiyik Holding Stadyumu",
+  "Konyaspor": "tr:Medas Konya Büyüksehir Stadyumu",
+  "Trabzonspor": "tr:Papara Park",
+  "Galatasaray": "tr:RAMS Park",
+  "Kasimpasa": "tr:Recep Tayyip Erdogan Stadium",
+  "Samsunspor": "tr:Samsun 19 Mayis Stadium",
+  "Besiktas": "tr:Vodafone Park",
+  "Kocaelispor": "tr:Yildiz Entegre Kocaeli Stadyumu",
+  "Çorum FK": "tr:Çorum Sehir Stadyumu",
+  "Fenerbahce": "tr:Şükrü Saracoğlu Stadium"
+ },
+ "tr2": {
+  "ALAGÖZ HOLDİNG IĞDIR FUTBOL KULÜBÜ": {
+   "name": "Iğdır FK",
+   "home": "tr2:Iğdır Şehir Stadyumu"
+  },
+  "ANTALYASPOR A.Ş.": {
+   "name": "Antalyaspor",
+   "home": "tr2:Corendon Airlines Park"
+  },
+  "ARTI DEĞER VAN SPOR FUTBOL KULÜBÜ": {
+   "name": "Vanspor",
+   "home": "tr2:Van Atatürk Stadyumu"
+  },
+  "VAN SPOR FUTBOL KULÜBÜ": {
+   "name": "Vanspor",
+   "home": "tr2:Van Atatürk Stadyumu"
+  },
+  "BANDIRMA SPOR": {
+   "name": "Bandırmaspor",
+   "home": "tr2:17 Eylül Stadyumu"
+  },
+  "BATMAN PETROL SPOR A.Ş.": {
+   "name": "Batman Petrolspor",
+   "home": "tr2:Batman Stadyumu"
+  },
+  "BODRUM FK": {
+   "name": "Bodrum FK",
+   "home": "tr2:Bodrum İlçe Stadyumu"
+  },
+  "BOLUSPOR": {
+   "name": "Boluspor",
+   "home": "tr2:Bolu Atatürk Stadyumu"
+  },
+  "BURSASPOR": {
+   "name": "Bursaspor",
+   "home": "tr2:Timsah Arena"
+  },
+  "EKENLER BETON SİVASSPOR": {
+   "name": "Sivasspor",
+   "home": "tr2:Yeni 4 Eylül Stadyumu"
+  },
+  "EMİNEVİM ÜMRANİYESPOR": {
+   "name": "Ümraniyespor",
+   "home": "tr2:Ümraniye Şehir Stadyumu"
+  },
+  "KEÇTAŞ ANKARA KEÇİÖRENGÜCÜ": {
+   "name": "Ankara Keçiörengücü",
+   "home": "tr2:Aktepe Stadyumu"
+  },
+  "MANİSA FUTBOL KULÜBÜ": {
+   "name": "Manisa FK",
+   "home": "tr2:Manisa 19 Mayıs Stadyumu"
+  },
+  "MARDİN 1969 SPOR": {
+   "name": "Mardin 1969 Spor",
+   "home": "tr2:Mardin Stadyumu"
+  },
+  "METRO HOLDİNG KAYSERİSPOR": {
+   "name": "Kayserispor",
+   "home": "tr2:RHG Enertürk Enerji Stadyumu"
+  },
+  "MISIRLICOMTR FATİH KARAGÜMRÜK A.Ş.": {
+   "name": "Fatih Karagümrük",
+   "home": "tr2:Atatürk Olimpiyat Stadyumu"
+  },
+  "MUĞLASPOR KULÜBÜ": {
+   "name": "Muğlaspor",
+   "home": "tr2:Muğla Atatürk Stadyumu"
+  },
+  "ORFA YAPI PENDİKSPOR FUTBOL A.Ş.": {
+   "name": "Pendikspor",
+   "home": "tr2:Pendik Stadyumu"
+  },
+  "SMS GRUP SARIYER": {
+   "name": "Sarıyer",
+   "home": "tr2:Yusuf Ziya Öniş Stadyumu"
+  },
+  "TURKA ESENLER EROKSPOR": {
+   "name": "Esenler Erokspor",
+   "home": "tr2:Esenler Stadyumu"
+  },
+  "İSTANBULSPOR A.Ş.": {
+   "name": "İstanbulspor",
+   "home": "tr2:Necmi Kadıoğlu Stadyumu"
+  }
  }
 }

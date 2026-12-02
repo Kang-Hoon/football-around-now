@@ -183,10 +183,10 @@ def scrape_kleague():
     return out
 
 
-ESPN_LEAGUES = [("eng.1", "E1"), ("eng.2", "E2"), ("eng.3", "E3"), ("eng.4", "E4"), ("sco.1", "SC1"), ("fra.1", "FR1"), ("fra.2", "FR2"),
+ESPN_LEAGUES = [("eng.1", "E1"), ("eng.2", "E2"), ("eng.3", "E3"), ("eng.4", "E4"), ("sco.1", "SC1"), ("fra.1", "FR1"), ("fra.2", "FR2"), ("esp.1", "ES1"), ("esp.2", "ES2"),
                 ("afc.champions", "ACLE"), ("afc.cup", "ACL2")]
-ESPN_VENUES = {"SC1": ("sc:", "sc_home"), "FR1": ("fr:", "fr_home"), "FR2": ("fr:", "fr_home")}  # default: ("en:", "en_home")
-ESPN_TZ = {"FR1": "Europe/Paris", "FR2": "Europe/Paris"}  # default Europe/London; AFC uses each venue's tz
+ESPN_VENUES = {"SC1": ("sc:", "sc_home"), "FR1": ("fr:", "fr_home"), "FR2": ("fr:", "fr_home"), "ES1": ("es:", "es_home"), "ES2": ("es:", "es_home")}  # default: ("en:", "en_home")
+ESPN_TZ = {"FR1": "Europe/Paris", "FR2": "Europe/Paris", "ES1": "Europe/Madrid", "ES2": "Europe/Madrid"}  # default Europe/London; AFC uses each venue's tz
 ESPN_ROUND = {"ACLE": "리그 스테이지", "ACL2": "조별리그"}
 ENG_DAYS = 200  # ESPN's scoreboard only answers one date per request
 
@@ -308,6 +308,15 @@ def scrape_germany():
     return out
 
 
+def scrape_rfef():
+    """Primera Federación (Spain, tier 3) from the official RFEF calendars (data/rfef_2026.json).
+    Dates are each round's nominal Sunday; RFEF announces kickoff times week by week."""
+    data = json.loads((DATA / "rfef_2026.json").read_text(encoding="utf-8"))
+    return [dict(lg="ES3", d=m["date"], t="", h=m["home"], a=m["away"], v=m["venue"], r=f"그룹 {m['group']} · {m['round']}라운드",
+                 vt=False, approx=f"{int(m['date'][5:7])}월 {int(m['date'][8:])}일 주말")
+            for m in data["matches"] if m["date"] >= TODAY.isoformat()]
+
+
 def scrape_ligue3():
     """Ligue 3 from the official FFF calendar (data/ligue3_2026.json): round dates only, kickoff times TBD.
     The FFF site blocks automated access, so this file is refreshed by hand when a new calendar is published."""
@@ -325,10 +334,11 @@ def main():
 
     matches = []
     for leagues, fn in [(("J1", "J2", "J3"), scrape_jleague), (("JFL",), scrape_jfl), (("K1", "K2"), scrape_kleague),
-                       (("E1", "E2", "E3", "E4", "SC1", "FR1", "FR2", "ACLE", "ACL2"), scrape_espn),
+                       (("E1", "E2", "E3", "E4", "SC1", "FR1", "FR2", "ES1", "ES2", "ACLE", "ACL2"), scrape_espn),
                        (("WA1",), scrape_wales),
                        (("DE1", "DE2", "DE3"), scrape_germany),
-                       (("FR3",), scrape_ligue3)]:
+                       (("FR3",), scrape_ligue3),
+                       (("ES3",), scrape_rfef)]:
         try:
             matches += fn()
         except Exception as e:  # keep yesterday's data for this source

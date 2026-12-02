@@ -1518,6 +1518,576 @@
   "lng": -2.17556,
   "country": "GB"
  },
+ "es3:A Malata": {
+  "name": "A Malata",
+  "city": "Ferrol",
+  "lat": 43.493,
+  "lng": -8.238,
+  "country": "ES"
+ },
+ "es3:Alfredo Di Stéfano": {
+  "name": "Alfredo Di Stéfano",
+  "city": "Madrid",
+  "lat": 40.4742,
+  "lng": -3.6131,
+  "country": "ES"
+ },
+ "es3:Anduva": {
+  "name": "Anduva",
+  "city": "Miranda de Ebro",
+  "lat": 42.679,
+  "lng": -2.938,
+  "country": "ES"
+ },
+ "es3:Anxo Carro": {
+  "name": "Anxo Carro",
+  "city": "Lugo",
+  "lat": 43.005,
+  "lng": -7.564,
+  "country": "ES"
+ },
+ "es3:Campo de Gobela": {
+  "name": "Campo de Gobela",
+  "city": "Getxo",
+  "lat": 43.342,
+  "lng": -3.009,
+  "country": "ES"
+ },
+ "es3:Can Misses": {
+  "name": "Can Misses",
+  "city": "Ibiza",
+  "lat": 38.915,
+  "lng": 1.42,
+  "country": "ES"
+ },
+ "es3:Cartagonova": {
+  "name": "Cartagonova",
+  "city": "Cartagena",
+  "lat": 37.609,
+  "lng": -0.995,
+  "country": "ES"
+ },
+ "es3:Centro Deportivo Alcalá de Henares": {
+  "name": "Centro Deportivo Alcalá de Henares",
+  "city": "Alcalá de Henares",
+  "lat": 40.495,
+  "lng": -3.36,
+  "country": "ES"
+ },
+ "es3:Cerro del Espino": {
+  "name": "Cerro del Espino",
+  "city": "Majadahonda",
+  "lat": 40.457,
+  "lng": -3.882,
+  "country": "ES"
+ },
+ "es3:Cidade Deportiva de Abegondo": {
+  "name": "Cidade Deportiva de Abegondo",
+  "city": "Abegondo",
+  "lat": 43.219,
+  "lng": -8.292,
+  "country": "ES"
+ },
+ "es3:Ciudad Deportiva del Villarreal": {
+  "name": "Ciudad Deportiva del Villarreal",
+  "city": "Villarreal",
+  "lat": 39.947,
+  "lng": -0.117,
+  "country": "ES"
+ },
+ "es3:El Alcoraz": {
+  "name": "El Alcoraz",
+  "city": "Huesca",
+  "lat": 42.131,
+  "lng": -0.422,
+  "country": "ES"
+ },
+ "es3:El Maulí": {
+  "name": "El Maulí",
+  "city": "Antequera",
+  "lat": 37.017,
+  "lng": -4.56,
+  "country": "ES"
+ },
+ "es3:El Pozuelo": {
+  "name": "El Pozuelo",
+  "city": "Torremolinos",
+  "lat": 36.623,
+  "lng": -4.505,
+  "country": "ES"
+ },
+ "es3:El Rubial": {
+  "name": "El Rubial",
+  "city": "Águilas",
+  "lat": 37.408,
+  "lng": -1.58,
+  "country": "ES"
+ },
+ "es3:El Toralín": {
+  "name": "El Toralín",
+  "city": "Ponferrada",
+  "lat": 42.555,
+  "lng": -6.593,
+  "country": "ES"
+ },
+ "es3:Enrique Roca": {
+  "name": "Enrique Roca",
+  "city": "Murcia",
+  "lat": 37.95,
+  "lng": -1.148,
+  "country": "ES"
+ },
+ "es3:Estadio Romano": {
+  "name": "Estadio Romano",
+  "city": "Mérida",
+  "lat": 38.922,
+  "lng": -6.343,
+  "country": "ES"
+ },
+ "es3:Francisco de la Hera": {
+  "name": "Francisco de la Hera",
+  "city": "Almendralejo",
+  "lat": 38.681,
+  "lng": -6.415,
+  "country": "ES"
+ },
+ "es3:Ibercaja Estadio": {
+  "name": "Ibercaja Estadio",
+  "city": "Zaragoza",
+  "lat": 41.636,
+  "lng": -0.902,
+  "country": "ES"
+ },
+ "es3:Instalaciones de Lezama": {
+  "name": "Instalaciones de Lezama",
+  "city": "Lezama",
+  "lat": 43.269,
+  "lng": -2.834,
+  "country": "ES"
+ },
+ "es3:José Rico Pérez": {
+  "name": "José Rico Pérez",
+  "city": "Alicante",
+  "lat": 38.357,
+  "lng": -0.496,
+  "country": "ES"
+ },
+ "es3:La Isla": {
+  "name": "La Isla",
+  "city": "Coria",
+  "lat": 39.987,
+  "lng": -6.538,
+  "country": "ES"
+ },
+ "es3:La Victoria": {
+  "name": "La Victoria",
+  "city": "Jaén",
+  "lat": 37.782,
+  "lng": -3.797,
+  "country": "ES"
+ },
+ "es3:Las Gaunas": {
+  "name": "Las Gaunas",
+  "city": "Logroño",
+  "lat": 42.457,
+  "lng": -2.457,
+  "country": "ES"
+ },
+ "es3:Lasesarre": {
+  "name": "Lasesarre",
+  "city": "Barakaldo",
+  "lat": 43.296,
+  "lng": -2.99,
+  "country": "ES"
+ },
+ "es3:Narcís Sala": {
+  "name": "Narcís Sala",
+  "city": "Barcelona",
+  "lat": 41.437,
+  "lng": 2.189,
+  "country": "ES"
+ },
+ "es3:Nou Estadi Costa Daurada": {
+  "name": "Nou Estadi Costa Daurada",
+  "city": "Tarragona",
+  "lat": 41.115,
+  "lng": 1.241,
+  "country": "ES"
+ },
+ "es3:Nou Sardenya": {
+  "name": "Nou Sardenya",
+  "city": "Barcelona",
+  "lat": 41.408,
+  "lng": 2.163,
+  "country": "ES"
+ },
+ "es3:Nuevo Mirador": {
+  "name": "Nuevo Mirador",
+  "city": "Algeciras",
+  "lat": 36.145,
+  "lng": -5.456,
+  "country": "ES"
+ },
+ "es3:O Couto": {
+  "name": "O Couto",
+  "city": "Ourense",
+  "lat": 42.344,
+  "lng": -7.871,
+  "country": "ES"
+ },
+ "es3:Pasarón": {
+  "name": "Pasarón",
+  "city": "Pontevedra",
+  "lat": 42.427,
+  "lng": -8.639,
+  "country": "ES"
+ },
+ "es3:Pinilla": {
+  "name": "Pinilla",
+  "city": "Teruel",
+  "lat": 40.353,
+  "lng": -1.103,
+  "country": "ES"
+ },
+ "es3:Príncipe Felipe": {
+  "name": "Príncipe Felipe",
+  "city": "Cáceres",
+  "lat": 39.462,
+  "lng": -6.394,
+  "country": "ES"
+ },
+ "es3:Reina Sofía": {
+  "name": "Reina Sofía",
+  "city": "Salamanca",
+  "lat": 40.968,
+  "lng": -5.64,
+  "country": "ES"
+ },
+ "es3:Reino de León": {
+  "name": "Reino de León",
+  "city": "León",
+  "lat": 42.59,
+  "lng": -5.585,
+  "country": "ES"
+ },
+ "es3:Román Suárez Puerta": {
+  "name": "Román Suárez Puerta",
+  "city": "Avilés",
+  "lat": 43.548,
+  "lng": -5.933,
+  "country": "ES"
+ },
+ "es3:Ruta de la Plata": {
+  "name": "Ruta de la Plata",
+  "city": "Zamora",
+  "lat": 41.515,
+  "lng": -5.747,
+  "country": "ES"
+ },
+ "es3:Santo Domingo": {
+  "name": "Santo Domingo",
+  "city": "Alcorcón",
+  "lat": 40.349,
+  "lng": -3.836,
+  "country": "ES"
+ },
+ "es3:Stadium Gal": {
+  "name": "Stadium Gal",
+  "city": "Irun",
+  "lat": 43.339,
+  "lng": -1.785,
+  "country": "ES"
+ },
+ "es:Balaidos": {
+  "name": "Balaidos",
+  "city": "Vigo",
+  "lat": 42.2119,
+  "lng": -8.7398,
+  "country": "ES"
+ },
+ "es:Carlos Belmonte": {
+  "name": "Carlos Belmonte",
+  "city": "Albacete",
+  "lat": 38.9903,
+  "lng": -1.8554,
+  "country": "ES"
+ },
+ "es:El Sadar": {
+  "name": "El Sadar",
+  "city": "Pamplona",
+  "lat": 42.7966,
+  "lng": -1.637,
+  "country": "ES"
+ },
+ "es:El Sardineros": {
+  "name": "El Sardineros",
+  "city": "Santander",
+  "lat": 43.4762,
+  "lng": -3.7934,
+  "country": "ES"
+ },
+ "es:Estadi Ciutat de València": {
+  "name": "Estadi Ciutat de València",
+  "city": "Valencia",
+  "lat": 39.4947,
+  "lng": -0.3644,
+  "country": "ES"
+ },
+ "es:Estadi Mallorca Son Moix": {
+  "name": "Estadi Mallorca Son Moix",
+  "city": "Palma",
+  "lat": 39.59,
+  "lng": 2.6301,
+  "country": "ES"
+ },
+ "es:Estadi Montilivi": {
+  "name": "Estadi Montilivi",
+  "city": "Girona",
+  "lat": 41.9614,
+  "lng": 2.8288,
+  "country": "ES"
+ },
+ "es:Estadi Municipal de la Nova Creu Alta": {
+  "name": "Estadi Municipal de la Nova Creu Alta",
+  "city": "Sabadell",
+  "lat": 41.556,
+  "lng": 2.096,
+  "country": "ES"
+ },
+ "es:Estadi de la FAF d'Encamp": {
+  "name": "Estadi de la FAF d'Encamp",
+  "city": "Encamp (Andorra)",
+  "lat": 42.535,
+  "lng": 1.58,
+  "country": "ES",
+  "tz": "Europe/Andorra"
+ },
+ "es:Estadio Alfonso Murube": {
+  "name": "Estadio Alfonso Murube",
+  "city": "Ceuta",
+  "lat": 35.889,
+  "lng": -5.316,
+  "country": "ES"
+ },
+ "es:Estadio Carlos Tartiere": {
+  "name": "Estadio Carlos Tartiere",
+  "city": "Oviedo",
+  "lat": 43.3608,
+  "lng": -5.8697,
+  "country": "ES"
+ },
+ "es:Estadio Coliseum": {
+  "name": "Estadio Coliseum",
+  "city": "Getafe",
+  "lat": 40.3256,
+  "lng": -3.7147,
+  "country": "ES"
+ },
+ "es:Estadio El Molinón-Enrique Castro \"Quini\"": {
+  "name": "Estadio El Molinón-Enrique Castro \"Quini\"",
+  "city": "Gijón",
+  "lat": 43.5361,
+  "lng": -5.6372,
+  "country": "ES"
+ },
+ "es:Estadio Gran Canaria": {
+  "name": "Estadio Gran Canaria",
+  "city": "Las Palmas de Gran Canaria",
+  "lat": 28.1003,
+  "lng": -15.4567,
+  "country": "ES",
+  "tz": "Atlantic/Canary"
+ },
+ "es:Estadio Heliodoro Rodríguez López": {
+  "name": "Estadio Heliodoro Rodríguez López",
+  "city": "Santa Cruz de Tenerife",
+  "lat": 28.4631,
+  "lng": -16.2614,
+  "country": "ES",
+  "tz": "Atlantic/Canary"
+ },
+ "es:Estadio José Zorrilla": {
+  "name": "Estadio José Zorrilla",
+  "city": "Valladolid",
+  "lat": 41.6445,
+  "lng": -4.7612,
+  "country": "ES"
+ },
+ "es:Estadio La Cartuja": {
+  "name": "Estadio La Cartuja",
+  "city": "Sevilla",
+  "lat": 37.4163,
+  "lng": -6.0042,
+  "country": "ES"
+ },
+ "es:Estadio Martínez Valero": {
+  "name": "Estadio Martínez Valero",
+  "city": "Elche",
+  "lat": 38.2671,
+  "lng": -0.6633,
+  "country": "ES"
+ },
+ "es:Estadio Municipal Nuevo El Arcángel": {
+  "name": "Estadio Municipal Nuevo El Arcángel",
+  "city": "Córdoba",
+  "lat": 37.8726,
+  "lng": -4.7656,
+  "country": "ES"
+ },
+ "es:Estadio Municipal Nuevo Pepico Amat": {
+  "name": "Estadio Municipal Nuevo Pepico Amat",
+  "city": "Elda",
+  "lat": 38.479,
+  "lng": -0.792,
+  "country": "ES"
+ },
+ "es:Estadio Municipal de Butarque": {
+  "name": "Estadio Municipal de Butarque",
+  "city": "Leganés",
+  "lat": 40.3404,
+  "lng": -3.7605,
+  "country": "ES"
+ },
+ "es:Estadio Municipal de El Plantío": {
+  "name": "Estadio Municipal de El Plantío",
+  "city": "Burgos",
+  "lat": 42.3344,
+  "lng": -3.682,
+  "country": "ES"
+ },
+ "es:Estadio de Vallecas": {
+  "name": "Estadio de Vallecas",
+  "city": "Madrid",
+  "lat": 40.3919,
+  "lng": -3.6588,
+  "country": "ES"
+ },
+ "es:Estadio de la Cerámica": {
+  "name": "Estadio de la Cerámica",
+  "city": "Villarreal",
+  "lat": 39.9441,
+  "lng": -0.1035,
+  "country": "ES"
+ },
+ "es:Instalaciones de Zubieta": {
+  "name": "Instalaciones de Zubieta",
+  "city": "Lasarte-Oria",
+  "lat": 43.2685,
+  "lng": -2.046,
+  "country": "ES"
+ },
+ "es:Ipurua": {
+  "name": "Ipurua",
+  "city": "Eibar",
+  "lat": 43.1817,
+  "lng": -2.4757,
+  "country": "ES"
+ },
+ "es:La Rosaleda": {
+  "name": "La Rosaleda",
+  "city": "Málaga",
+  "lat": 36.7342,
+  "lng": -4.4266,
+  "country": "ES"
+ },
+ "es:Mendizorrotza": {
+  "name": "Mendizorrotza",
+  "city": "Vitoria-Gasteiz",
+  "lat": 42.8372,
+  "lng": -2.688,
+  "country": "ES"
+ },
+ "es:Mestalla Stadium": {
+  "name": "Mestalla Stadium",
+  "city": "Valencia",
+  "lat": 39.4746,
+  "lng": -0.3583,
+  "country": "ES"
+ },
+ "es:Nou Estadi Castalia": {
+  "name": "Nou Estadi Castalia",
+  "city": "Castellón de la Plana",
+  "lat": 39.9947,
+  "lng": -0.0451,
+  "country": "ES"
+ },
+ "es:Nuevo Estadio de Los Cármenes": {
+  "name": "Nuevo Estadio de Los Cármenes",
+  "city": "Granada",
+  "lat": 37.153,
+  "lng": -3.5958,
+  "country": "ES"
+ },
+ "es:Nuevo Mirandilla": {
+  "name": "Nuevo Mirandilla",
+  "city": "Cádiz",
+  "lat": 36.5027,
+  "lng": -6.2731,
+  "country": "ES"
+ },
+ "es:Power Horse Stadium": {
+  "name": "Power Horse Stadium",
+  "city": "Almería",
+  "lat": 36.84,
+  "lng": -2.435,
+  "country": "ES"
+ },
+ "es:RCDE Stadium": {
+  "name": "RCDE Stadium",
+  "city": "Cornellà de Llobregat",
+  "lat": 41.3478,
+  "lng": 2.0757,
+  "country": "ES"
+ },
+ "es:Ramón Sánchez Pizjuán Stadium": {
+  "name": "Ramón Sánchez Pizjuán Stadium",
+  "city": "Sevilla",
+  "lat": 37.384,
+  "lng": -5.9705,
+  "country": "ES"
+ },
+ "es:Reale Arena": {
+  "name": "Reale Arena",
+  "city": "San Sebastián",
+  "lat": 43.3014,
+  "lng": -1.9736,
+  "country": "ES"
+ },
+ "es:Riazor": {
+  "name": "Riazor",
+  "city": "A Coruña",
+  "lat": 43.3687,
+  "lng": -8.4174,
+  "country": "ES"
+ },
+ "es:Riyadh Air Metropolitano": {
+  "name": "Riyadh Air Metropolitano",
+  "city": "Madrid",
+  "lat": 40.4362,
+  "lng": -3.5995,
+  "country": "ES"
+ },
+ "es:San Mamés": {
+  "name": "San Mamés",
+  "city": "Bilbao",
+  "lat": 43.2641,
+  "lng": -2.9494,
+  "country": "ES"
+ },
+ "es:Santiago Bernabéu": {
+  "name": "Santiago Bernabéu",
+  "city": "Madrid",
+  "lat": 40.4531,
+  "lng": -3.6883,
+  "country": "ES"
+ },
+ "es:Spotify Camp Nou": {
+  "name": "Spotify Camp Nou",
+  "city": "Barcelona",
+  "lat": 41.3809,
+  "lng": 2.1228,
+  "country": "ES"
+ },
  "fr3:Stade Armand-Cesari": {
   "name": "Stade Armand-Cesari",
   "city": "Furiani",

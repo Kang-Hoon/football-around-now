@@ -1,0 +1,6089 @@
+{
+ "source": [
+  "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_I.pdf",
+  "https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_II.pdf"
+ ],
+ "note": "Official RFEF calendars (nominal Sunday of each round; kickoff times are announced weekly)",
+ "matches": [
+  {
+   "group": 1,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "Arenas Club",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "Barakaldo CF",
+   "away": "CyD Leonesa",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "CP Cacereño",
+   "away": "CD Mirandés",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "AD Mérida",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "UD Ourense",
+   "away": "SD Ponferradina",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "Real Avilés Industrial",
+   "away": "Pontevedra CF",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "Real Unión Club",
+   "away": "CD Coria",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "UD Logroñés",
+   "away": "CD Extremadura",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "Unionistas de Salamanca CF",
+   "away": "CD Lugo",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "Zamora CF",
+   "away": "Athletic Club B",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "Athletic Club B",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "CD Coria",
+   "away": "Barakaldo CF",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "CyD Leonesa",
+   "away": "AD Mérida",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "RC Deportivo Fabril",
+   "away": "CP Cacereño",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "CD Extremadura",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "CD Mirandés",
+   "away": "UD Ourense",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "Pontevedra CF",
+   "away": "Arenas Club",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "SD Ponferradina",
+   "away": "CD Lugo",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "Unionistas de Salamanca CF",
+   "away": "Real Unión Club",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "Zamora CF",
+   "away": "UD Logroñés",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "Arenas Club",
+   "away": "Zamora CF",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "Barakaldo CF",
+   "away": "CD Extremadura",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "CP Cacereño",
+   "away": "CyD Leonesa",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "RC Deportivo Fabril",
+   "away": "SD Ponferradina",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "Racing Club Ferrol",
+   "away": "Real Unión Club",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "CD Lugo",
+   "away": "CD Coria",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "AD Mérida",
+   "away": "CD Mirandés",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "UD Ourense",
+   "away": "UD Logroñés",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "Pontevedra CF",
+   "away": "Athletic Club B",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "Real Avilés Industrial",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "Athletic Club B",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "CD Coria",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "CP Cacereño",
+   "away": "Arenas Club",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "CD Extremadura",
+   "away": "CyD Leonesa",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "Racing Club Ferrol",
+   "away": "Barakaldo CF",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "Real Unión Club",
+   "away": "CD Mirandés",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "SD Ponferradina",
+   "away": "AD Mérida",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "UD Logroñés",
+   "away": "Pontevedra CF",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "Unionistas de Salamanca CF",
+   "away": "UD Ourense",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "Zamora CF",
+   "away": "CD Lugo",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "Arenas Club",
+   "away": "Athletic Club B",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "Barakaldo CF",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "CyD Leonesa",
+   "away": "CD Coria",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "RC Deportivo Fabril",
+   "away": "Real Unión Club",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "CD Extremadura",
+   "away": "Zamora CF",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "CD Lugo",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "AD Mérida",
+   "away": "UD Logroñés",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "CD Mirandés",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "UD Ourense",
+   "away": "CP Cacereño",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "Pontevedra CF",
+   "away": "SD Ponferradina",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "Athletic Club B",
+   "away": "CD Extremadura",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "Barakaldo CF",
+   "away": "Arenas Club",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "Racing Club Ferrol",
+   "away": "Pontevedra CF",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "AD Mérida",
+   "away": "CP Cacereño",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "Real Avilés Industrial",
+   "away": "CD Lugo",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "Real Unión Club",
+   "away": "UD Ourense",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "SD Ponferradina",
+   "away": "CD Mirandés",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "UD Logroñés",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "Unionistas de Salamanca CF",
+   "away": "CyD Leonesa",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "Zamora CF",
+   "away": "CD Coria",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "Athletic Club B",
+   "away": "Real Unión Club",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "CD Coria",
+   "away": "CD Extremadura",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "CP Cacereño",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "CyD Leonesa",
+   "away": "Arenas Club",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "RC Deportivo Fabril",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "CD Lugo",
+   "away": "UD Logroñés",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "CD Mirandés",
+   "away": "Zamora CF",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "UD Ourense",
+   "away": "Barakaldo CF",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "Pontevedra CF",
+   "away": "AD Mérida",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "SD Ponferradina",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "Arenas Club",
+   "away": "AD Mérida",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "Barakaldo CF",
+   "away": "CD Mirandés",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "CD Coria",
+   "away": "Athletic Club B",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "CD Extremadura",
+   "away": "Real Unión Club",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "Racing Club Ferrol",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "CD Lugo",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "Pontevedra CF",
+   "away": "CP Cacereño",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "Real Avilés Industrial",
+   "away": "UD Ourense",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "UD Logroñés",
+   "away": "CyD Leonesa",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "Zamora CF",
+   "away": "SD Ponferradina",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "Arenas Club",
+   "away": "UD Ourense",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "CP Cacereño",
+   "away": "Zamora CF",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "CyD Leonesa",
+   "away": "Pontevedra CF",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "RC Deportivo Fabril",
+   "away": "CD Extremadura",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "AD Mérida",
+   "away": "CD Coria",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "CD Mirandés",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "Real Avilés Industrial",
+   "away": "UD Logroñés",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "Real Unión Club",
+   "away": "CD Lugo",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "SD Ponferradina",
+   "away": "Barakaldo CF",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "Unionistas de Salamanca CF",
+   "away": "Athletic Club B",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "Athletic Club B",
+   "away": "CP Cacereño",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "Barakaldo CF",
+   "away": "Pontevedra CF",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "CD Coria",
+   "away": "Arenas Club",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "CD Extremadura",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "Racing Club Ferrol",
+   "away": "SD Ponferradina",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "CD Lugo",
+   "away": "AD Mérida",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "UD Ourense",
+   "away": "CyD Leonesa",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "Real Unión Club",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "UD Logroñés",
+   "away": "CD Mirandés",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "Zamora CF",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "Arenas Club",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "Barakaldo CF",
+   "away": "Real Unión Club",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "CP Cacereño",
+   "away": "CD Lugo",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "CyD Leonesa",
+   "away": "SD Ponferradina",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "Racing Club Ferrol",
+   "away": "UD Logroñés",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "AD Mérida",
+   "away": "Athletic Club B",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "CD Mirandés",
+   "away": "CD Coria",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "Pontevedra CF",
+   "away": "UD Ourense",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "Real Avilés Industrial",
+   "away": "CD Extremadura",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "Unionistas de Salamanca CF",
+   "away": "Zamora CF",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "Athletic Club B",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "CD Coria",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "RC Deportivo Fabril",
+   "away": "Barakaldo CF",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "CD Extremadura",
+   "away": "Pontevedra CF",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "CD Lugo",
+   "away": "CD Mirandés",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "UD Ourense",
+   "away": "AD Mérida",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "Real Unión Club",
+   "away": "CyD Leonesa",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "SD Ponferradina",
+   "away": "CP Cacereño",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "UD Logroñés",
+   "away": "Arenas Club",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "Zamora CF",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "Arenas Club",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "Barakaldo CF",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "CP Cacereño",
+   "away": "UD Logroñés",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "CyD Leonesa",
+   "away": "Zamora CF",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "RC Deportivo Fabril",
+   "away": "CD Coria",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "AD Mérida",
+   "away": "Real Unión Club",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "CD Mirandés",
+   "away": "Athletic Club B",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "UD Ourense",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "Pontevedra CF",
+   "away": "CD Lugo",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "SD Ponferradina",
+   "away": "CD Extremadura",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "Athletic Club B",
+   "away": "CyD Leonesa",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "CD Coria",
+   "away": "SD Ponferradina",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "CD Extremadura",
+   "away": "CP Cacereño",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "Racing Club Ferrol",
+   "away": "AD Mérida",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "CD Lugo",
+   "away": "UD Ourense",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "Real Avilés Industrial",
+   "away": "CD Mirandés",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "Real Unión Club",
+   "away": "Arenas Club",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "UD Logroñés",
+   "away": "Barakaldo CF",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "Unionistas de Salamanca CF",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "Zamora CF",
+   "away": "Pontevedra CF",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "Arenas Club",
+   "away": "CD Lugo",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "Barakaldo CF",
+   "away": "Athletic Club B",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "CP Cacereño",
+   "away": "Real Unión Club",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "CyD Leonesa",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "RC Deportivo Fabril",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "AD Mérida",
+   "away": "Zamora CF",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "CD Mirandés",
+   "away": "CD Extremadura",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "UD Ourense",
+   "away": "CD Coria",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "Pontevedra CF",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "SD Ponferradina",
+   "away": "UD Logroñés",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "Athletic Club B",
+   "away": "UD Ourense",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "CD Coria",
+   "away": "UD Logroñés",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "CD Extremadura",
+   "away": "Arenas Club",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "Racing Club Ferrol",
+   "away": "CP Cacereño",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "CD Lugo",
+   "away": "CyD Leonesa",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "CD Mirandés",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "Real Avilés Industrial",
+   "away": "AD Mérida",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "Real Unión Club",
+   "away": "Pontevedra CF",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "Unionistas de Salamanca CF",
+   "away": "SD Ponferradina",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "Zamora CF",
+   "away": "Barakaldo CF",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "Arenas Club",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "CP Cacereño",
+   "away": "CD Coria",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "CyD Leonesa",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "Racing Club Ferrol",
+   "away": "Zamora CF",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "CD Lugo",
+   "away": "Barakaldo CF",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "AD Mérida",
+   "away": "CD Extremadura",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "UD Ourense",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "Pontevedra CF",
+   "away": "CD Mirandés",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "SD Ponferradina",
+   "away": "Athletic Club B",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "UD Logroñés",
+   "away": "Real Unión Club",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "Athletic Club B",
+   "away": "CD Lugo",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "Barakaldo CF",
+   "away": "AD Mérida",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "CD Coria",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "RC Deportivo Fabril",
+   "away": "Pontevedra CF",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "CD Extremadura",
+   "away": "UD Ourense",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "CD Mirandés",
+   "away": "CyD Leonesa",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "Real Avilés Industrial",
+   "away": "CP Cacereño",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "SD Ponferradina",
+   "away": "Arenas Club",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "Unionistas de Salamanca CF",
+   "away": "UD Logroñés",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "Zamora CF",
+   "away": "Real Unión Club",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "Arenas Club",
+   "away": "CD Mirandés",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "CP Cacereño",
+   "away": "Barakaldo CF",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "CyD Leonesa",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "Racing Club Ferrol",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "CD Lugo",
+   "away": "CD Extremadura",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "AD Mérida",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "UD Ourense",
+   "away": "Zamora CF",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "Pontevedra CF",
+   "away": "CD Coria",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "Real Unión Club",
+   "away": "SD Ponferradina",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "UD Logroñés",
+   "away": "Athletic Club B",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "Athletic Club B",
+   "away": "Arenas Club",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "Barakaldo CF",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "CD Coria",
+   "away": "CD Lugo",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "RC Deportivo Fabril",
+   "away": "AD Mérida",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "CD Extremadura",
+   "away": "UD Logroñés",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "Pontevedra CF",
+   "away": "CyD Leonesa",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "Real Avilés Industrial",
+   "away": "Real Unión Club",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "SD Ponferradina",
+   "away": "UD Ourense",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "Unionistas de Salamanca CF",
+   "away": "CD Mirandés",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "Zamora CF",
+   "away": "CP Cacereño",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "Arenas Club",
+   "away": "CD Coria",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "CP Cacereño",
+   "away": "Athletic Club B",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "CyD Leonesa",
+   "away": "Barakaldo CF",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "Racing Club Ferrol",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "CD Lugo",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "AD Mérida",
+   "away": "Pontevedra CF",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "CD Mirandés",
+   "away": "SD Ponferradina",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "UD Ourense",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "Real Unión Club",
+   "away": "CD Extremadura",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "UD Logroñés",
+   "away": "Zamora CF",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "Athletic Club B",
+   "away": "AD Mérida",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "CD Coria",
+   "away": "CyD Leonesa",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "RC Deportivo Fabril",
+   "away": "Arenas Club",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "CD Extremadura",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "UD Ourense",
+   "away": "Real Unión Club",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "Pontevedra CF",
+   "away": "Barakaldo CF",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "SD Ponferradina",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "UD Logroñés",
+   "away": "CD Lugo",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "Unionistas de Salamanca CF",
+   "away": "CP Cacereño",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "Zamora CF",
+   "away": "CD Mirandés",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 23,
+   "date": "2027-02-06",
+   "home": "Athletic Club B",
+   "away": "CD Coria",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 23,
+   "date": "2027-02-06",
+   "home": "Barakaldo CF",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 23,
+   "date": "2027-02-06",
+   "home": "CP Cacereño",
+   "away": "Pontevedra CF",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 23,
+   "date": "2027-02-06",
+   "home": "CyD Leonesa",
+   "away": "CD Extremadura",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 23,
+   "date": "2027-02-06",
+   "home": "Racing Club Ferrol",
+   "away": "UD Ourense",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 23,
+   "date": "2027-02-06",
+   "home": "CD Lugo",
+   "away": "Zamora CF",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 23,
+   "date": "2027-02-06",
+   "home": "AD Mérida",
+   "away": "SD Ponferradina",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 23,
+   "date": "2027-02-06",
+   "home": "CD Mirandés",
+   "away": "UD Logroñés",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 23,
+   "date": "2027-02-06",
+   "home": "Real Avilés Industrial",
+   "away": "Arenas Club",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 23,
+   "date": "2027-02-06",
+   "home": "Real Unión Club",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "Arenas Club",
+   "away": "CyD Leonesa",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "CD Coria",
+   "away": "Real Unión Club",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "RC Deportivo Fabril",
+   "away": "Athletic Club B",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "CD Extremadura",
+   "away": "Barakaldo CF",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "CD Mirandés",
+   "away": "CP Cacereño",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "UD Ourense",
+   "away": "CD Lugo",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "Pontevedra CF",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "SD Ponferradina",
+   "away": "Zamora CF",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "UD Logroñés",
+   "away": "AD Mérida",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "Unionistas de Salamanca CF",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "Athletic Club B",
+   "away": "CD Mirandés",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "Barakaldo CF",
+   "away": "UD Logroñés",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "CP Cacereño",
+   "away": "SD Ponferradina",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "CyD Leonesa",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "Racing Club Ferrol",
+   "away": "Arenas Club",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "CD Lugo",
+   "away": "Pontevedra CF",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "AD Mérida",
+   "away": "UD Ourense",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "Real Avilés Industrial",
+   "away": "CD Coria",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "Real Unión Club",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "Zamora CF",
+   "away": "CD Extremadura",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "Arenas Club",
+   "away": "Real Unión Club",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "CP Cacereño",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "RC Deportivo Fabril",
+   "away": "CD Lugo",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "CD Extremadura",
+   "away": "CD Coria",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "CD Mirandés",
+   "away": "AD Mérida",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "UD Ourense",
+   "away": "Athletic Club B",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "SD Ponferradina",
+   "away": "Pontevedra CF",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "UD Logroñés",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "Unionistas de Salamanca CF",
+   "away": "Barakaldo CF",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "Zamora CF",
+   "away": "CyD Leonesa",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "Athletic Club B",
+   "away": "SD Ponferradina",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "Barakaldo CF",
+   "away": "UD Ourense",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "CD Coria",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "CyD Leonesa",
+   "away": "UD Logroñés",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "Racing Club Ferrol",
+   "away": "CD Mirandés",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "CD Lugo",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "AD Mérida",
+   "away": "Arenas Club",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "Pontevedra CF",
+   "away": "CD Extremadura",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "Real Avilés Industrial",
+   "away": "Zamora CF",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "Real Unión Club",
+   "away": "CP Cacereño",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "Arenas Club",
+   "away": "Barakaldo CF",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "CD Coria",
+   "away": "CP Cacereño",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "CyD Leonesa",
+   "away": "CD Lugo",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "RC Deportivo Fabril",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "CD Extremadura",
+   "away": "SD Ponferradina",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "CD Mirandés",
+   "away": "Pontevedra CF",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "UD Ourense",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "Real Unión Club",
+   "away": "Athletic Club B",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "UD Logroñés",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "Zamora CF",
+   "away": "AD Mérida",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "Arenas Club",
+   "away": "CD Extremadura",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "Barakaldo CF",
+   "away": "Zamora CF",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "CP Cacereño",
+   "away": "UD Ourense",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "Racing Club Ferrol",
+   "away": "Athletic Club B",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "AD Mérida",
+   "away": "CD Lugo",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "CD Mirandés",
+   "away": "Real Unión Club",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "Pontevedra CF",
+   "away": "UD Logroñés",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "Real Avilés Industrial",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "SD Ponferradina",
+   "away": "CyD Leonesa",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "Unionistas de Salamanca CF",
+   "away": "CD Coria",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "Athletic Club B",
+   "away": "Pontevedra CF",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "CD Coria",
+   "away": "Zamora CF",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "RC Deportivo Fabril",
+   "away": "CyD Leonesa",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "CD Extremadura",
+   "away": "AD Mérida",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "CD Lugo",
+   "away": "SD Ponferradina",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "UD Ourense",
+   "away": "CD Mirandés",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "Real Avilés Industrial",
+   "away": "Barakaldo CF",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "Real Unión Club",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "UD Logroñés",
+   "away": "CP Cacereño",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "Unionistas de Salamanca CF",
+   "away": "Arenas Club",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "Athletic Club B",
+   "away": "UD Logroñés",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "Barakaldo CF",
+   "away": "CD Coria",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "CP Cacereño",
+   "away": "CD Extremadura",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "CyD Leonesa",
+   "away": "UD Ourense",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "Racing Club Ferrol",
+   "away": "CD Lugo",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "AD Mérida",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "CD Mirandés",
+   "away": "Arenas Club",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "Pontevedra CF",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "SD Ponferradina",
+   "away": "Real Unión Club",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "Zamora CF",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "Arenas Club",
+   "away": "CP Cacereño",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "CD Coria",
+   "away": "AD Mérida",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "RC Deportivo Fabril",
+   "away": "Zamora CF",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "CD Extremadura",
+   "away": "CD Mirandés",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "CD Lugo",
+   "away": "Athletic Club B",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "UD Ourense",
+   "away": "Pontevedra CF",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "Real Avilés Industrial",
+   "away": "CyD Leonesa",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "Real Unión Club",
+   "away": "Barakaldo CF",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "UD Logroñés",
+   "away": "SD Ponferradina",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "Unionistas de Salamanca CF",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "Athletic Club B",
+   "away": "Barakaldo CF",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "CP Cacereño",
+   "away": "AD Mérida",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "CyD Leonesa",
+   "away": "Real Unión Club",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "CD Extremadura",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "Racing Club Ferrol",
+   "away": "CD Coria",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "CD Mirandés",
+   "away": "CD Lugo",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "Pontevedra CF",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "SD Ponferradina",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "UD Logroñés",
+   "away": "UD Ourense",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "Zamora CF",
+   "away": "Arenas Club",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "Arenas Club",
+   "away": "UD Logroñés",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "Barakaldo CF",
+   "away": "SD Ponferradina",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "CD Coria",
+   "away": "Pontevedra CF",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "CyD Leonesa",
+   "away": "CD Mirandés",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "RC Deportivo Fabril",
+   "away": "UD Ourense",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "CD Lugo",
+   "away": "CP Cacereño",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "AD Mérida",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "Real Avilés Industrial",
+   "away": "Athletic Club B",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "Real Unión Club",
+   "away": "Zamora CF",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "Unionistas de Salamanca CF",
+   "away": "CD Extremadura",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "Athletic Club B",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "CP Cacereño",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "Racing Club Ferrol",
+   "away": "CD Extremadura",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "CD Lugo",
+   "away": "Real Unión Club",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "AD Mérida",
+   "away": "CyD Leonesa",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "CD Mirandés",
+   "away": "Barakaldo CF",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "UD Ourense",
+   "away": "Arenas Club",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "Pontevedra CF",
+   "away": "Zamora CF",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "SD Ponferradina",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "UD Logroñés",
+   "away": "CD Coria",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "Arenas Club",
+   "away": "SD Ponferradina",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "Barakaldo CF",
+   "away": "CD Lugo",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "CD Coria",
+   "away": "CD Mirandés",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "CyD Leonesa",
+   "away": "CP Cacereño",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "RC Deportivo Fabril",
+   "away": "UD Logroñés",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "CD Extremadura",
+   "away": "Athletic Club B",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "Real Avilés Industrial",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "Real Unión Club",
+   "away": "AD Mérida",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "Unionistas de Salamanca CF",
+   "away": "Pontevedra CF",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "Zamora CF",
+   "away": "UD Ourense",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 1,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "Athletic Club B",
+   "away": "Zamora CF",
+   "venue": "es3:Instalaciones de Lezama"
+  },
+  {
+   "group": 1,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "CP Cacereño",
+   "away": "RC Deportivo Fabril",
+   "venue": "es3:Príncipe Felipe"
+  },
+  {
+   "group": 1,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "Racing Club Ferrol",
+   "away": "CyD Leonesa",
+   "venue": "es3:A Malata"
+  },
+  {
+   "group": 1,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "CD Lugo",
+   "away": "Arenas Club",
+   "venue": "es3:Anxo Carro"
+  },
+  {
+   "group": 1,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "AD Mérida",
+   "away": "Barakaldo CF",
+   "venue": "es3:Estadio Romano"
+  },
+  {
+   "group": 1,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "CD Mirandés",
+   "away": "Real Avilés Industrial",
+   "venue": "es3:Anduva"
+  },
+  {
+   "group": 1,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "UD Ourense",
+   "away": "CD Extremadura",
+   "venue": "es3:O Couto"
+  },
+  {
+   "group": 1,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "Pontevedra CF",
+   "away": "Real Unión Club",
+   "venue": "es3:Pasarón"
+  },
+  {
+   "group": 1,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "SD Ponferradina",
+   "away": "CD Coria",
+   "venue": "es3:El Toralín"
+  },
+  {
+   "group": 1,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "UD Logroñés",
+   "away": "Unionistas de Salamanca CF",
+   "venue": "es3:Las Gaunas"
+  },
+  {
+   "group": 1,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "Arenas Club",
+   "away": "Pontevedra CF",
+   "venue": "es3:Campo de Gobela"
+  },
+  {
+   "group": 1,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "Barakaldo CF",
+   "away": "CP Cacereño",
+   "venue": "es3:Lasesarre"
+  },
+  {
+   "group": 1,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "CD Coria",
+   "away": "UD Ourense",
+   "venue": "es3:La Isla"
+  },
+  {
+   "group": 1,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "CyD Leonesa",
+   "away": "Athletic Club B",
+   "venue": "es3:Reino de León"
+  },
+  {
+   "group": 1,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "RC Deportivo Fabril",
+   "away": "CD Mirandés",
+   "venue": "es3:Cidade Deportiva de Abegondo"
+  },
+  {
+   "group": 1,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "CD Extremadura",
+   "away": "CD Lugo",
+   "venue": "es3:Francisco de la Hera"
+  },
+  {
+   "group": 1,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "Real Avilés Industrial",
+   "away": "SD Ponferradina",
+   "venue": "es3:Román Suárez Puerta"
+  },
+  {
+   "group": 1,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "Real Unión Club",
+   "away": "UD Logroñés",
+   "venue": "es3:Stadium Gal"
+  },
+  {
+   "group": 1,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "Unionistas de Salamanca CF",
+   "away": "AD Mérida",
+   "venue": "es3:Reina Sofía"
+  },
+  {
+   "group": 1,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "Zamora CF",
+   "away": "Racing Club Ferrol",
+   "venue": "es3:Ruta de la Plata"
+  },
+  {
+   "group": 2,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "Águilas FC",
+   "away": "AD Alcorcón",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "Algeciras CF",
+   "away": "FC Cartagena",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "Atlético Madrileño",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "Antequera CF",
+   "away": "UD Ibiza",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "CE Europa",
+   "away": "Real Jaén CF",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "Hércules de Alicante CF",
+   "away": "Real Murcia CF",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "SD Huesca",
+   "away": "UE Sant Andreu",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "CF Rayo Majadahonda",
+   "away": "Villarreal CF B",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "Gimnàstic de Tarragona",
+   "away": "Real Zaragoza",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 1,
+   "date": "2026-08-30",
+   "home": "CD Teruel",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "AD Alcorcón",
+   "away": "CE Europa",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "FC Cartagena",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "Hércules de Alicante CF",
+   "away": "Atlético Madrileño",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "UD Ibiza",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "Real Jaén CF",
+   "away": "SD Huesca",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "Real Murcia CF",
+   "away": "CD Teruel",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "Real Madrid Castilla",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "UE Sant Andreu",
+   "away": "Águilas FC",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "Villarreal CF B",
+   "away": "Algeciras CF",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 2,
+   "date": "2026-09-06",
+   "home": "Real Zaragoza",
+   "away": "Antequera CF",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "Águilas FC",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "Atlético Madrileño",
+   "away": "Real Murcia CF",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "Antequera CF",
+   "away": "AD Alcorcón",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "CE Europa",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "SD Huesca",
+   "away": "Villarreal CF B",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "UD Ibiza",
+   "away": "UE Sant Andreu",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "Juventud de Torremolinos CF",
+   "away": "Real Zaragoza",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "CF Rayo Majadahonda",
+   "away": "FC Cartagena",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "Gimnàstic de Tarragona",
+   "away": "Algeciras CF",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 3,
+   "date": "2026-09-13",
+   "home": "CD Teruel",
+   "away": "Real Jaén CF",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "AD Alcorcón",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "Algeciras CF",
+   "away": "Águilas FC",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "Hércules de Alicante CF",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "SD Huesca",
+   "away": "Atlético Madrileño",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "Real Jaén CF",
+   "away": "UD Ibiza",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "CF Rayo Majadahonda",
+   "away": "CD Teruel",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "Real Murcia CF",
+   "away": "CE Europa",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "UE Sant Andreu",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "Villarreal CF B",
+   "away": "Antequera CF",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 4,
+   "date": "2026-09-20",
+   "home": "Real Zaragoza",
+   "away": "FC Cartagena",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "Águilas FC",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "Atlético Madrileño",
+   "away": "Villarreal CF B",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "Antequera CF",
+   "away": "Real Jaén CF",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "FC Cartagena",
+   "away": "Real Murcia CF",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "CE Europa",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "UD Ibiza",
+   "away": "Real Zaragoza",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "Juventud de Torremolinos CF",
+   "away": "Algeciras CF",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "Gimnàstic de Tarragona",
+   "away": "UE Sant Andreu",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "Real Madrid Castilla",
+   "away": "AD Alcorcón",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 5,
+   "date": "2026-09-27",
+   "home": "CD Teruel",
+   "away": "SD Huesca",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "AD Alcorcón",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "Algeciras CF",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "FC Cartagena",
+   "away": "Águilas FC",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "Hércules de Alicante CF",
+   "away": "Real Jaén CF",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "SD Huesca",
+   "away": "CE Europa",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "Real Murcia CF",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "Real Madrid Castilla",
+   "away": "Atlético Madrileño",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "UE Sant Andreu",
+   "away": "Antequera CF",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "Villarreal CF B",
+   "away": "UD Ibiza",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 6,
+   "date": "2026-10-04",
+   "home": "Real Zaragoza",
+   "away": "CD Teruel",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "Águilas FC",
+   "away": "SD Huesca",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "Atlético Madrileño",
+   "away": "Real Zaragoza",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "Antequera CF",
+   "away": "FC Cartagena",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "CE Europa",
+   "away": "Algeciras CF",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "Hércules de Alicante CF",
+   "away": "UE Sant Andreu",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "UD Ibiza",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "Real Jaén CF",
+   "away": "Villarreal CF B",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "Juventud de Torremolinos CF",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "CF Rayo Majadahonda",
+   "away": "Real Murcia CF",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 7,
+   "date": "2026-10-11",
+   "home": "CD Teruel",
+   "away": "AD Alcorcón",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "AD Alcorcón",
+   "away": "SD Huesca",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "Águilas FC",
+   "away": "UD Ibiza",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "Algeciras CF",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "FC Cartagena",
+   "away": "CE Europa",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "Real Jaén CF",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "Real Murcia CF",
+   "away": "Real Zaragoza",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "Gimnàstic de Tarragona",
+   "away": "Atlético Madrileño",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "Real Madrid Castilla",
+   "away": "Antequera CF",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "UE Sant Andreu",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 8,
+   "date": "2026-10-18",
+   "home": "Villarreal CF B",
+   "away": "CD Teruel",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "AD Alcorcón",
+   "away": "UD Ibiza",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "Algeciras CF",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "Atlético Madrileño",
+   "away": "Real Jaén CF",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "CE Europa",
+   "away": "Real Zaragoza",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "SD Huesca",
+   "away": "Antequera CF",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "Juventud de Torremolinos CF",
+   "away": "Real Murcia CF",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "CF Rayo Majadahonda",
+   "away": "UE Sant Andreu",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "Gimnàstic de Tarragona",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "CD Teruel",
+   "away": "Águilas FC",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 9,
+   "date": "2026-10-25",
+   "home": "Villarreal CF B",
+   "away": "FC Cartagena",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "Atlético Madrileño",
+   "away": "AD Alcorcón",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "Antequera CF",
+   "away": "Real Murcia CF",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "Hércules de Alicante CF",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "SD Huesca",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "UD Ibiza",
+   "away": "CE Europa",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "Real Jaén CF",
+   "away": "Algeciras CF",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "Juventud de Torremolinos CF",
+   "away": "Águilas FC",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "Real Madrid Castilla",
+   "away": "FC Cartagena",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "UE Sant Andreu",
+   "away": "CD Teruel",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 10,
+   "date": "2026-11-01",
+   "home": "Real Zaragoza",
+   "away": "Villarreal CF B",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "AD Alcorcón",
+   "away": "Real Jaén CF",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "Águilas FC",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "Antequera CF",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "FC Cartagena",
+   "away": "UE Sant Andreu",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "CE Europa",
+   "away": "Atlético Madrileño",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "Real Murcia CF",
+   "away": "Algeciras CF",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "Real Madrid Castilla",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "CD Teruel",
+   "away": "UD Ibiza",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "Villarreal CF B",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 11,
+   "date": "2026-11-08",
+   "home": "Real Zaragoza",
+   "away": "SD Huesca",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "Algeciras CF",
+   "away": "Antequera CF",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "Atlético Madrileño",
+   "away": "CD Teruel",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "CE Europa",
+   "away": "UE Sant Andreu",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "Hércules de Alicante CF",
+   "away": "Villarreal CF B",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "UD Ibiza",
+   "away": "FC Cartagena",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "Real Jaén CF",
+   "away": "Real Zaragoza",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "Juventud de Torremolinos CF",
+   "away": "SD Huesca",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "CF Rayo Majadahonda",
+   "away": "Águilas FC",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "Real Murcia CF",
+   "away": "AD Alcorcón",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 12,
+   "date": "2026-11-15",
+   "home": "Gimnàstic de Tarragona",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "AD Alcorcón",
+   "away": "Algeciras CF",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "Águilas FC",
+   "away": "CE Europa",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "Antequera CF",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "FC Cartagena",
+   "away": "Real Jaén CF",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "SD Huesca",
+   "away": "UD Ibiza",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "Real Madrid Castilla",
+   "away": "Real Murcia CF",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "CD Teruel",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "UE Sant Andreu",
+   "away": "Atlético Madrileño",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "Villarreal CF B",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 13,
+   "date": "2026-11-22",
+   "home": "Real Zaragoza",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "AD Alcorcón",
+   "away": "Real Zaragoza",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "Algeciras CF",
+   "away": "SD Huesca",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "CE Europa",
+   "away": "Villarreal CF B",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "Hércules de Alicante CF",
+   "away": "Antequera CF",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "UD Ibiza",
+   "away": "Atlético Madrileño",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "Real Jaén CF",
+   "away": "Águilas FC",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "Juventud de Torremolinos CF",
+   "away": "FC Cartagena",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "CF Rayo Majadahonda",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "Real Murcia CF",
+   "away": "UE Sant Andreu",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 14,
+   "date": "2026-11-29",
+   "home": "Gimnàstic de Tarragona",
+   "away": "CD Teruel",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "Atlético Madrileño",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "Antequera CF",
+   "away": "CE Europa",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "FC Cartagena",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "SD Huesca",
+   "away": "Real Murcia CF",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "UD Ibiza",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "Real Madrid Castilla",
+   "away": "Real Jaén CF",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "CD Teruel",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "UE Sant Andreu",
+   "away": "Algeciras CF",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "Villarreal CF B",
+   "away": "AD Alcorcón",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 15,
+   "date": "2026-12-06",
+   "home": "Real Zaragoza",
+   "away": "Águilas FC",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "Águilas FC",
+   "away": "Villarreal CF B",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "Algeciras CF",
+   "away": "CD Teruel",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "FC Cartagena",
+   "away": "Atlético Madrileño",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "Hércules de Alicante CF",
+   "away": "UD Ibiza",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "Juventud de Torremolinos CF",
+   "away": "CE Europa",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "CF Rayo Majadahonda",
+   "away": "SD Huesca",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "Real Murcia CF",
+   "away": "Real Jaén CF",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "Gimnàstic de Tarragona",
+   "away": "Antequera CF",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "Real Madrid Castilla",
+   "away": "Real Zaragoza",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 16,
+   "date": "2026-12-13",
+   "home": "UE Sant Andreu",
+   "away": "AD Alcorcón",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "AD Alcorcón",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "Atlético Madrileño",
+   "away": "Algeciras CF",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "Antequera CF",
+   "away": "Águilas FC",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "CE Europa",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "SD Huesca",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "UD Ibiza",
+   "away": "Real Murcia CF",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "Real Jaén CF",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "CD Teruel",
+   "away": "FC Cartagena",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "Villarreal CF B",
+   "away": "UE Sant Andreu",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 17,
+   "date": "2026-12-20",
+   "home": "Real Zaragoza",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "Águilas FC",
+   "away": "Atlético Madrileño",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "Algeciras CF",
+   "away": "Real Zaragoza",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "FC Cartagena",
+   "away": "SD Huesca",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "Hércules de Alicante CF",
+   "away": "AD Alcorcón",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "Juventud de Torremolinos CF",
+   "away": "UD Ibiza",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "Real Murcia CF",
+   "away": "Villarreal CF B",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "Gimnàstic de Tarragona",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "Real Madrid Castilla",
+   "away": "CE Europa",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "CD Teruel",
+   "away": "Antequera CF",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 18,
+   "date": "2027-01-03",
+   "home": "UE Sant Andreu",
+   "away": "Real Jaén CF",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "AD Alcorcón",
+   "away": "FC Cartagena",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "Antequera CF",
+   "away": "Atlético Madrileño",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "CE Europa",
+   "away": "CD Teruel",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "SD Huesca",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "UD Ibiza",
+   "away": "Algeciras CF",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "Real Jaén CF",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "CF Rayo Majadahonda",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "Real Murcia CF",
+   "away": "Águilas FC",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "Villarreal CF B",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 19,
+   "date": "2027-01-10",
+   "home": "Real Zaragoza",
+   "away": "UE Sant Andreu",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "Águilas FC",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "Atlético Madrileño",
+   "away": "SD Huesca",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "FC Cartagena",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "Hércules de Alicante CF",
+   "away": "CE Europa",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "Real Jaén CF",
+   "away": "Antequera CF",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "Gimnàstic de Tarragona",
+   "away": "AD Alcorcón",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "Real Madrid Castilla",
+   "away": "Algeciras CF",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "CD Teruel",
+   "away": "Villarreal CF B",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "UE Sant Andreu",
+   "away": "UD Ibiza",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 20,
+   "date": "2027-01-17",
+   "home": "Real Zaragoza",
+   "away": "Real Murcia CF",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "AD Alcorcón",
+   "away": "CD Teruel",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "Algeciras CF",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "Antequera CF",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "SD Huesca",
+   "away": "Real Jaén CF",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "UD Ibiza",
+   "away": "Águilas FC",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "Juventud de Torremolinos CF",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "CF Rayo Majadahonda",
+   "away": "CE Europa",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "Real Murcia CF",
+   "away": "Atlético Madrileño",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "UE Sant Andreu",
+   "away": "FC Cartagena",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 21,
+   "date": "2027-01-24",
+   "home": "Villarreal CF B",
+   "away": "Real Zaragoza",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "Águilas FC",
+   "away": "Algeciras CF",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "Atlético Madrileño",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "Antequera CF",
+   "away": "Villarreal CF B",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "FC Cartagena",
+   "away": "UD Ibiza",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "CE Europa",
+   "away": "Real Murcia CF",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "Real Jaén CF",
+   "away": "AD Alcorcón",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "Gimnàstic de Tarragona",
+   "away": "SD Huesca",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "Real Madrid Castilla",
+   "away": "UE Sant Andreu",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "CD Teruel",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 22,
+   "date": "2027-01-31",
+   "home": "Real Zaragoza",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 23,
+   "date": "2027-02-07",
+   "home": "AD Alcorcón",
+   "away": "Antequera CF",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 23,
+   "date": "2027-02-07",
+   "home": "Algeciras CF",
+   "away": "CE Europa",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 23,
+   "date": "2027-02-07",
+   "home": "FC Cartagena",
+   "away": "Real Zaragoza",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 23,
+   "date": "2027-02-07",
+   "home": "Hércules de Alicante CF",
+   "away": "Águilas FC",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 23,
+   "date": "2027-02-07",
+   "home": "UD Ibiza",
+   "away": "CD Teruel",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 23,
+   "date": "2027-02-07",
+   "home": "Juventud de Torremolinos CF",
+   "away": "Atlético Madrileño",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 23,
+   "date": "2027-02-07",
+   "home": "CF Rayo Majadahonda",
+   "away": "Real Jaén CF",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 23,
+   "date": "2027-02-07",
+   "home": "Real Murcia CF",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 23,
+   "date": "2027-02-07",
+   "home": "UE Sant Andreu",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 23,
+   "date": "2027-02-07",
+   "home": "Villarreal CF B",
+   "away": "SD Huesca",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "AD Alcorcón",
+   "away": "Atlético Madrileño",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "Antequera CF",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "CE Europa",
+   "away": "Águilas FC",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "SD Huesca",
+   "away": "Algeciras CF",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "Real Jaén CF",
+   "away": "FC Cartagena",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "Real Murcia CF",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "Gimnàstic de Tarragona",
+   "away": "Villarreal CF B",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "Real Madrid Castilla",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "CD Teruel",
+   "away": "UE Sant Andreu",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 24,
+   "date": "2027-02-14",
+   "home": "Real Zaragoza",
+   "away": "UD Ibiza",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "Águilas FC",
+   "away": "Real Jaén CF",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "Algeciras CF",
+   "away": "Real Murcia CF",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "Atlético Madrileño",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "FC Cartagena",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "Hércules de Alicante CF",
+   "away": "CD Teruel",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "UD Ibiza",
+   "away": "Villarreal CF B",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "Juventud de Torremolinos CF",
+   "away": "AD Alcorcón",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "CF Rayo Majadahonda",
+   "away": "Antequera CF",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "UE Sant Andreu",
+   "away": "SD Huesca",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 25,
+   "date": "2027-02-21",
+   "home": "Real Zaragoza",
+   "away": "CE Europa",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "AD Alcorcón",
+   "away": "UE Sant Andreu",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "Antequera CF",
+   "away": "Algeciras CF",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "CE Europa",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "SD Huesca",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "Real Jaén CF",
+   "away": "Atlético Madrileño",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "Real Murcia CF",
+   "away": "FC Cartagena",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "Gimnàstic de Tarragona",
+   "away": "Águilas FC",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "Real Madrid Castilla",
+   "away": "UD Ibiza",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "CD Teruel",
+   "away": "Real Zaragoza",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 26,
+   "date": "2027-02-28",
+   "home": "Villarreal CF B",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "Águilas FC",
+   "away": "Antequera CF",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "Algeciras CF",
+   "away": "Real Jaén CF",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "Atlético Madrileño",
+   "away": "CE Europa",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "FC Cartagena",
+   "away": "CD Teruel",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "Hércules de Alicante CF",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "UD Ibiza",
+   "away": "SD Huesca",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "Juventud de Torremolinos CF",
+   "away": "Villarreal CF B",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "CF Rayo Majadahonda",
+   "away": "AD Alcorcón",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "UE Sant Andreu",
+   "away": "Real Murcia CF",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 27,
+   "date": "2027-03-07",
+   "home": "Real Zaragoza",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "AD Alcorcón",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "Algeciras CF",
+   "away": "Atlético Madrileño",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "Antequera CF",
+   "away": "Real Zaragoza",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "CE Europa",
+   "away": "FC Cartagena",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "SD Huesca",
+   "away": "Águilas FC",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "Real Jaén CF",
+   "away": "UE Sant Andreu",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "Real Murcia CF",
+   "away": "UD Ibiza",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "Gimnàstic de Tarragona",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "Real Madrid Castilla",
+   "away": "CD Teruel",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 28,
+   "date": "2027-03-14",
+   "home": "Villarreal CF B",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "Águilas FC",
+   "away": "Real Murcia CF",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "Atlético Madrileño",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "FC Cartagena",
+   "away": "Villarreal CF B",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "Hércules de Alicante CF",
+   "away": "SD Huesca",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "UD Ibiza",
+   "away": "Real Jaén CF",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "Juventud de Torremolinos CF",
+   "away": "Antequera CF",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "CF Rayo Majadahonda",
+   "away": "Algeciras CF",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "CD Teruel",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "UE Sant Andreu",
+   "away": "CE Europa",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 29,
+   "date": "2027-03-21",
+   "home": "Real Zaragoza",
+   "away": "AD Alcorcón",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "AD Alcorcón",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "Algeciras CF",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "Antequera CF",
+   "away": "UE Sant Andreu",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "CE Europa",
+   "away": "UD Ibiza",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "SD Huesca",
+   "away": "Real Zaragoza",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "Real Jaén CF",
+   "away": "CD Teruel",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "CF Rayo Majadahonda",
+   "away": "Atlético Madrileño",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "Real Murcia CF",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "Gimnàstic de Tarragona",
+   "away": "FC Cartagena",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 30,
+   "date": "2027-03-28",
+   "home": "Villarreal CF B",
+   "away": "Águilas FC",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "Águilas FC",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "Atlético Madrileño",
+   "away": "UE Sant Andreu",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "FC Cartagena",
+   "away": "Antequera CF",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "CE Europa",
+   "away": "SD Huesca",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "Hércules de Alicante CF",
+   "away": "Algeciras CF",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "UD Ibiza",
+   "away": "AD Alcorcón",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "Juventud de Torremolinos CF",
+   "away": "Real Jaén CF",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "Real Madrid Castilla",
+   "away": "Villarreal CF B",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "CD Teruel",
+   "away": "Real Murcia CF",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 31,
+   "date": "2027-04-04",
+   "home": "Real Zaragoza",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "AD Alcorcón",
+   "away": "Real Murcia CF",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "Águilas FC",
+   "away": "FC Cartagena",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "Algeciras CF",
+   "away": "UD Ibiza",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "Antequera CF",
+   "away": "CD Teruel",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "SD Huesca",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "Real Jaén CF",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "CF Rayo Majadahonda",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "Gimnàstic de Tarragona",
+   "away": "CE Europa",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "UE Sant Andreu",
+   "away": "Real Zaragoza",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 32,
+   "date": "2027-04-11",
+   "home": "Villarreal CF B",
+   "away": "Atlético Madrileño",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "Atlético Madrileño",
+   "away": "Águilas FC",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "FC Cartagena",
+   "away": "AD Alcorcón",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "Juventud de Torremolinos CF",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "Real Murcia CF",
+   "away": "Antequera CF",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "Gimnàstic de Tarragona",
+   "away": "UD Ibiza",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "Real Madrid Castilla",
+   "away": "SD Huesca",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "CD Teruel",
+   "away": "Algeciras CF",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "UE Sant Andreu",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "Villarreal CF B",
+   "away": "CE Europa",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 33,
+   "date": "2027-04-18",
+   "home": "Real Zaragoza",
+   "away": "Real Jaén CF",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "Águilas FC",
+   "away": "Real Zaragoza",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "Algeciras CF",
+   "away": "Villarreal CF B",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "Atlético Madrileño",
+   "away": "FC Cartagena",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "CE Europa",
+   "away": "AD Alcorcón",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "Hércules de Alicante CF",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "SD Huesca",
+   "away": "CD Teruel",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "UD Ibiza",
+   "away": "Antequera CF",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "Real Jaén CF",
+   "away": "Real Murcia CF",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "Juventud de Torremolinos CF",
+   "away": "UE Sant Andreu",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 34,
+   "date": "2027-04-25",
+   "home": "CF Rayo Majadahonda",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "AD Alcorcón",
+   "away": "Águilas FC",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "Antequera CF",
+   "away": "SD Huesca",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "FC Cartagena",
+   "away": "Algeciras CF",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "UD Ibiza",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "Real Jaén CF",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "Real Murcia CF",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "Real Madrid Castilla",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "CD Teruel",
+   "away": "CE Europa",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "UE Sant Andreu",
+   "away": "Villarreal CF B",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 35,
+   "date": "2027-05-02",
+   "home": "Real Zaragoza",
+   "away": "Atlético Madrileño",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "Águilas FC",
+   "away": "CD Teruel",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "Algeciras CF",
+   "away": "UE Sant Andreu",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "Atlético Madrileño",
+   "away": "UD Ibiza",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "CE Europa",
+   "away": "Antequera CF",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "Hércules de Alicante CF",
+   "away": "FC Cartagena",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "SD Huesca",
+   "away": "AD Alcorcón",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "Juventud de Torremolinos CF",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "CF Rayo Majadahonda",
+   "away": "Real Zaragoza",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "Gimnàstic de Tarragona",
+   "away": "Real Jaén CF",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 36,
+   "date": "2027-05-09",
+   "home": "Villarreal CF B",
+   "away": "Real Murcia CF",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  },
+  {
+   "group": 2,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "AD Alcorcón",
+   "away": "Villarreal CF B",
+   "venue": "es3:Santo Domingo"
+  },
+  {
+   "group": 2,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "Antequera CF",
+   "away": "Gimnàstic de Tarragona",
+   "venue": "es3:El Maulí"
+  },
+  {
+   "group": 2,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "FC Cartagena",
+   "away": "Juventud de Torremolinos CF",
+   "venue": "es3:Cartagonova"
+  },
+  {
+   "group": 2,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "UD Ibiza",
+   "away": "Hércules de Alicante CF",
+   "venue": "es3:Can Misses"
+  },
+  {
+   "group": 2,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "Real Jaén CF",
+   "away": "CE Europa",
+   "venue": "es3:La Victoria"
+  },
+  {
+   "group": 2,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "Real Murcia CF",
+   "away": "SD Huesca",
+   "venue": "es3:Enrique Roca"
+  },
+  {
+   "group": 2,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "Real Madrid Castilla",
+   "away": "Águilas FC",
+   "venue": "es3:Alfredo Di Stéfano"
+  },
+  {
+   "group": 2,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "CD Teruel",
+   "away": "Atlético Madrileño",
+   "venue": "es3:Pinilla"
+  },
+  {
+   "group": 2,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "UE Sant Andreu",
+   "away": "CF Rayo Majadahonda",
+   "venue": "es3:Narcís Sala"
+  },
+  {
+   "group": 2,
+   "round": 37,
+   "date": "2027-05-16",
+   "home": "Real Zaragoza",
+   "away": "Algeciras CF",
+   "venue": "es3:Ibercaja Estadio"
+  },
+  {
+   "group": 2,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "Águilas FC",
+   "away": "UE Sant Andreu",
+   "venue": "es3:El Rubial"
+  },
+  {
+   "group": 2,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "Algeciras CF",
+   "away": "AD Alcorcón",
+   "venue": "es3:Nuevo Mirador"
+  },
+  {
+   "group": 2,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "Atlético Madrileño",
+   "away": "Antequera CF",
+   "venue": "es3:Centro Deportivo Alcalá de Henares"
+  },
+  {
+   "group": 2,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "CE Europa",
+   "away": "Real Madrid Castilla",
+   "venue": "es3:Nou Sardenya"
+  },
+  {
+   "group": 2,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "Hércules de Alicante CF",
+   "away": "Real Zaragoza",
+   "venue": "es3:José Rico Pérez"
+  },
+  {
+   "group": 2,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "SD Huesca",
+   "away": "FC Cartagena",
+   "venue": "es3:El Alcoraz"
+  },
+  {
+   "group": 2,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "Juventud de Torremolinos CF",
+   "away": "CD Teruel",
+   "venue": "es3:El Pozuelo"
+  },
+  {
+   "group": 2,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "CF Rayo Majadahonda",
+   "away": "UD Ibiza",
+   "venue": "es3:Cerro del Espino"
+  },
+  {
+   "group": 2,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "Gimnàstic de Tarragona",
+   "away": "Real Murcia CF",
+   "venue": "es3:Nou Estadi Costa Daurada"
+  },
+  {
+   "group": 2,
+   "round": 38,
+   "date": "2027-05-23",
+   "home": "Villarreal CF B",
+   "away": "Real Jaén CF",
+   "venue": "es3:Ciudad Deportiva del Villarreal"
+  }
+ ]
+}

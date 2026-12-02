@@ -2459,6 +2459,678 @@
   "lng": 1.434,
   "country": "FR"
  },
+ "it3:AlbinoLeffe Stadium (Zanica)": {
+  "name": "AlbinoLeffe Stadium",
+  "city": "Zanica",
+  "lat": 45.638,
+  "lng": 9.689,
+  "country": "IT"
+ },
+ "it3:Arena Civica Gianni Brera (Milano)": {
+  "name": "Arena Civica Gianni Brera",
+  "city": "Milano",
+  "lat": 45.474,
+  "lng": 9.182,
+  "country": "IT"
+ },
+ "it3:Stadio Adriatico (Pescara)": {
+  "name": "Stadio Adriatico",
+  "city": "Pescara",
+  "lat": 42.451,
+  "lng": 14.228,
+  "country": "IT"
+ },
+ "it3:Stadio Alberto De Cristofaro (Giugliano in Campania)": {
+  "name": "Stadio Alberto De Cristofaro",
+  "city": "Giugliano in Campania",
+  "lat": 40.93,
+  "lng": 14.195,
+  "country": "IT"
+ },
+ "it3:Stadio Alberto Picco (La Spezia)": {
+  "name": "Stadio Alberto Picco",
+  "city": "La Spezia",
+  "lat": 44.103,
+  "lng": 9.81,
+  "country": "IT"
+ },
+ "it3:Stadio Alberto Pinto (Caserta)": {
+  "name": "Stadio Alberto Pinto",
+  "city": "Caserta",
+  "lat": 41.073,
+  "lng": 14.327,
+  "country": "IT"
+ },
+ "it3:Stadio Alfredo Giraud (Torre Annunziata)": {
+  "name": "Stadio Alfredo Giraud",
+  "city": "Torre Annunziata",
+  "lat": 40.753,
+  "lng": 14.453,
+  "country": "IT"
+ },
+ "it3:Stadio Alfredo Viviani (Potenza)": {
+  "name": "Stadio Alfredo Viviani",
+  "city": "Potenza",
+  "lat": 40.638,
+  "lng": 15.8,
+  "country": "IT"
+ },
+ "it3:Stadio Anco Marzio (Ostia)": {
+  "name": "Stadio Anco Marzio",
+  "city": "Ostia",
+  "lat": 41.734,
+  "lng": 12.286,
+  "country": "IT"
+ },
+ "it3:Stadio Angelo Massimino (Catania)": {
+  "name": "Stadio Angelo Massimino",
+  "city": "Catania",
+  "lat": 37.516,
+  "lng": 15.071,
+  "country": "IT"
+ },
+ "it3:Stadio Arechi (Salerno)": {
+  "name": "Stadio Arechi",
+  "city": "Salerno",
+  "lat": 40.646,
+  "lng": 14.824,
+  "country": "IT"
+ },
+ "it3:Stadio Armando Picchi (Livorno)": {
+  "name": "Stadio Armando Picchi",
+  "city": "Livorno",
+  "lat": 43.534,
+  "lng": 10.315,
+  "country": "IT"
+ },
+ "it3:Stadio Briamasco (Trento)": {
+  "name": "Stadio Briamasco",
+  "city": "Trento",
+  "lat": 46.062,
+  "lng": 11.115,
+  "country": "IT"
+ },
+ "it3:Stadio Bruno Benelli (Ravenna)": {
+  "name": "Stadio Bruno Benelli",
+  "city": "Ravenna",
+  "lat": 44.42,
+  "lng": 12.187,
+  "country": "IT"
+ },
+ "it3:Stadio Carlo Zecchini (Grosseto)": {
+  "name": "Stadio Carlo Zecchini",
+  "city": "Grosseto",
+  "lat": 42.775,
+  "lng": 11.106,
+  "country": "IT"
+ },
+ "it3:Stadio Città di Gorgonzola (Gorgonzola)": {
+  "name": "Stadio Città di Gorgonzola",
+  "city": "Gorgonzola",
+  "lat": 45.534,
+  "lng": 9.406,
+  "country": "IT"
+ },
+ "it3:Stadio Città di Meda (Meda)": {
+  "name": "Stadio Città di Meda",
+  "city": "Meda",
+  "lat": 45.664,
+  "lng": 9.153,
+  "country": "IT"
+ },
+ "it3:Stadio Comunale (Caravaggio)": {
+  "name": "Stadio Comunale",
+  "city": "Caravaggio",
+  "lat": 45.498,
+  "lng": 9.644,
+  "country": "IT"
+ },
+ "it3:Stadio Comunale (Guidonia Montecelio)": {
+  "name": "Stadio Comunale",
+  "city": "Guidonia Montecelio",
+  "lat": 42.0,
+  "lng": 12.725,
+  "country": "IT"
+ },
+ "it3:Stadio Comunale (Ospitaletto)": {
+  "name": "Stadio Comunale",
+  "city": "Ospitaletto",
+  "lat": 45.553,
+  "lng": 10.075,
+  "country": "IT"
+ },
+ "it3:Stadio Comunale (Piancastagnaio)": {
+  "name": "Stadio Comunale",
+  "city": "Piancastagnaio",
+  "lat": 42.847,
+  "lng": 11.689,
+  "country": "IT"
+ },
+ "it3:Stadio Cosimo Puttilli (Barletta)": {
+  "name": "Stadio Cosimo Puttilli",
+  "city": "Barletta",
+  "lat": 41.32,
+  "lng": 16.277,
+  "country": "IT"
+ },
+ "it3:Stadio Domenico Francioni (Latina)": {
+  "name": "Stadio Domenico Francioni",
+  "city": "Latina",
+  "lat": 41.465,
+  "lng": 12.902,
+  "country": "IT"
+ },
+ "it3:Stadio Domenico Monterisi (Cerignola)": {
+  "name": "Stadio Domenico Monterisi",
+  "city": "Cerignola",
+  "lat": 41.261,
+  "lng": 15.899,
+  "country": "IT"
+ },
+ "it3:Stadio Donato Curcio (Picerno)": {
+  "name": "Stadio Donato Curcio",
+  "city": "Picerno",
+  "lat": 40.639,
+  "lng": 15.638,
+  "country": "IT"
+ },
+ "it3:Stadio Ernesto Breda (Sesto San Giovanni)": {
+  "name": "Stadio Ernesto Breda",
+  "city": "Sesto San Giovanni",
+  "lat": 45.542,
+  "lng": 9.227,
+  "country": "IT"
+ },
+ "it3:Stadio Ezio Scida (Crotone)": {
+  "name": "Stadio Ezio Scida",
+  "city": "Crotone",
+  "lat": 39.079,
+  "lng": 17.133,
+  "country": "IT"
+ },
+ "it3:Stadio Ferruccio Chittolina (Vado Ligure)": {
+  "name": "Stadio Ferruccio Chittolina",
+  "city": "Vado Ligure",
+  "lat": 44.265,
+  "lng": 8.436,
+  "country": "IT"
+ },
+ "it3:Stadio Giovanni Vitiello (Scafati)": {
+  "name": "Stadio Giovanni Vitiello",
+  "city": "Scafati",
+  "lat": 40.752,
+  "lng": 14.524,
+  "country": "IT"
+ },
+ "it3:Stadio Giuseppe Capozza (Casarano)": {
+  "name": "Stadio Giuseppe Capozza",
+  "city": "Casarano",
+  "lat": 40.011,
+  "lng": 18.159,
+  "country": "IT"
+ },
+ "it3:Stadio Giuseppe Moccagatta (Alessandria)": {
+  "name": "Stadio Giuseppe Moccagatta",
+  "city": "Alessandria",
+  "lat": 44.905,
+  "lng": 8.614,
+  "country": "IT"
+ },
+ "it3:Stadio Giuseppe Voltini (Crema)": {
+  "name": "Stadio Giuseppe Voltini",
+  "city": "Crema",
+  "lat": 45.356,
+  "lng": 9.689,
+  "country": "IT"
+ },
+ "it3:Stadio Italia (Sorrento)": {
+  "name": "Stadio Italia",
+  "city": "Sorrento",
+  "lat": 40.626,
+  "lng": 14.378,
+  "country": "IT"
+ },
+ "it3:Stadio Mariani-Pavone (Pineto)": {
+  "name": "Stadio Mariani-Pavone",
+  "city": "Pineto",
+  "lat": 42.61,
+  "lng": 14.064,
+  "country": "IT"
+ },
+ "it3:Stadio Mario Rigamonti (Brescia)": {
+  "name": "Stadio Mario Rigamonti",
+  "city": "Brescia",
+  "lat": 45.57,
+  "lng": 10.235,
+  "country": "IT"
+ },
+ "it3:Stadio Nuovo Romagnoli (Campobasso)": {
+  "name": "Stadio Nuovo Romagnoli",
+  "city": "Campobasso",
+  "lat": 41.548,
+  "lng": 14.658,
+  "country": "IT"
+ },
+ "it3:Stadio Omobono Tenni (Treviso)": {
+  "name": "Stadio Omobono Tenni",
+  "city": "Treviso",
+  "lat": 45.67,
+  "lng": 12.246,
+  "country": "IT"
+ },
+ "it3:Stadio Pier Cesare Tombolato (Cittadella)": {
+  "name": "Stadio Pier Cesare Tombolato",
+  "city": "Cittadella",
+  "lat": 45.644,
+  "lng": 11.783,
+  "country": "IT"
+ },
+ "it3:Stadio Pietro Barbetti (Gubbio)": {
+  "name": "Stadio Pietro Barbetti",
+  "city": "Gubbio",
+  "lat": 43.358,
+  "lng": 12.578,
+  "country": "IT"
+ },
+ "it3:Stadio Pino Zaccheria (Foggia)": {
+  "name": "Stadio Pino Zaccheria",
+  "city": "Foggia",
+  "lat": 41.464,
+  "lng": 15.544,
+  "country": "IT"
+ },
+ "it3:Stadio Polisportivo (Belluno)": {
+  "name": "Stadio Polisportivo",
+  "city": "Belluno",
+  "lat": 46.143,
+  "lng": 12.22,
+  "country": "IT"
+ },
+ "it3:Stadio Renato Curi (Perugia)": {
+  "name": "Stadio Renato Curi",
+  "city": "Perugia",
+  "lat": 43.092,
+  "lng": 12.392,
+  "country": "IT"
+ },
+ "it3:Stadio Rigamonti-Ceppi (Lecco)": {
+  "name": "Stadio Rigamonti-Ceppi",
+  "city": "Lecco",
+  "lat": 45.853,
+  "lng": 9.397,
+  "country": "IT"
+ },
+ "it3:Stadio Riviera delle Palme (San Benedetto del Tronto)": {
+  "name": "Stadio Riviera delle Palme",
+  "city": "San Benedetto del Tronto",
+  "lat": 42.937,
+  "lng": 13.866,
+  "country": "IT"
+ },
+ "it3:Stadio San Nicola (Bari)": {
+  "name": "Stadio San Nicola",
+  "city": "Bari",
+  "lat": 41.0848,
+  "lng": 16.84,
+  "country": "IT"
+ },
+ "it3:Stadio San Vito-Gigi Marulla (Cosenza)": {
+  "name": "Stadio San Vito-Gigi Marulla",
+  "city": "Cosenza",
+  "lat": 39.302,
+  "lng": 16.257,
+  "country": "IT"
+ },
+ "it3:Stadio Sandro Cabassi (Carpi)": {
+  "name": "Stadio Sandro Cabassi",
+  "city": "Carpi",
+  "lat": 44.787,
+  "lng": 10.884,
+  "country": "IT"
+ },
+ "it3:Stadio Silvio Piola (Novara)": {
+  "name": "Stadio Silvio Piola",
+  "city": "Novara",
+  "lat": 45.446,
+  "lng": 8.6,
+  "country": "IT"
+ },
+ "it3:Stadio Silvio Piola (Vercelli)": {
+  "name": "Stadio Silvio Piola",
+  "city": "Vercelli",
+  "lat": 45.326,
+  "lng": 8.415,
+  "country": "IT"
+ },
+ "it3:Stadio Simonetta Lamberti (Cava de' Tirreni)": {
+  "name": "Stadio Simonetta Lamberti",
+  "city": "Cava de' Tirreni",
+  "lat": 40.707,
+  "lng": 14.705,
+  "country": "IT"
+ },
+ "it3:Stadio Tommaso Dal Molin (Arzignano)": {
+  "name": "Stadio Tommaso Dal Molin",
+  "city": "Arzignano",
+  "lat": 45.516,
+  "lng": 11.339,
+  "country": "IT"
+ },
+ "it3:Stadio Tonino Benelli (Pesaro)": {
+  "name": "Stadio Tonino Benelli",
+  "city": "Pesaro",
+  "lat": 43.903,
+  "lng": 12.898,
+  "country": "IT"
+ },
+ "it3:Stadio Tonino D'Angelo (Altamura)": {
+  "name": "Stadio Tonino D'Angelo",
+  "city": "Altamura",
+  "lat": 40.827,
+  "lng": 16.553,
+  "country": "IT"
+ },
+ "it3:Stadio Tre Stelle (Desenzano del Garda)": {
+  "name": "Stadio Tre Stelle",
+  "city": "Desenzano del Garda",
+  "lat": 45.464,
+  "lng": 10.539,
+  "country": "IT"
+ },
+ "it3:Stadio Tullio Saleri (Lumezzane)": {
+  "name": "Stadio Tullio Saleri",
+  "city": "Lumezzane",
+  "lat": 45.649,
+  "lng": 10.262,
+  "country": "IT"
+ },
+ "it3:Stadio Tullo Morgagni (Forlì)": {
+  "name": "Stadio Tullo Morgagni",
+  "city": "Forlì",
+  "lat": 44.211,
+  "lng": 12.059,
+  "country": "IT"
+ },
+ "it3:Stadio Vanni Sanna (Sassari)": {
+  "name": "Stadio Vanni Sanna",
+  "city": "Sassari",
+  "lat": 40.714,
+  "lng": 8.555,
+  "country": "IT"
+ },
+ "it3:Stadio Vito Simone Veneziani (Monopoli)": {
+  "name": "Stadio Vito Simone Veneziani",
+  "city": "Monopoli",
+  "lat": 40.949,
+  "lng": 17.295,
+  "country": "IT"
+ },
+ "it3:Stadio XXV Aprile (Carate Brianza)": {
+  "name": "Stadio XXV Aprile",
+  "city": "Carate Brianza",
+  "lat": 45.676,
+  "lng": 9.239,
+  "country": "IT"
+ },
+ "it:Alberto Braglia": {
+  "name": "Alberto Braglia",
+  "city": "Modena",
+  "lat": 44.6476,
+  "lng": 10.931,
+  "country": "IT"
+ },
+ "it:Allianz Stadium": {
+  "name": "Allianz Stadium",
+  "city": "Torino",
+  "lat": 45.1096,
+  "lng": 7.6413,
+  "country": "IT"
+ },
+ "it:Arena Garibaldi - Stadio Romeo Anconetani": {
+  "name": "Arena Garibaldi - Stadio Romeo Anconetani",
+  "city": "Pisa",
+  "lat": 43.7192,
+  "lng": 10.4006,
+  "country": "IT"
+ },
+ "it:Comunale Aldo Gastaldi": {
+  "name": "Comunale Aldo Gastaldi",
+  "city": "Chiavari",
+  "lat": 44.317,
+  "lng": 9.324,
+  "country": "IT"
+ },
+ "it:Dei Marmi": {
+  "name": "Dei Marmi",
+  "city": "Carrara",
+  "lat": 44.057,
+  "lng": 10.065,
+  "country": "IT"
+ },
+ "it:Ennio Tardini": {
+  "name": "Ennio Tardini",
+  "city": "Parma",
+  "lat": 44.7949,
+  "lng": 10.3384,
+  "country": "IT"
+ },
+ "it:Estadio Dino Manuzzi": {
+  "name": "Estadio Dino Manuzzi",
+  "city": "Cesena",
+  "lat": 44.145,
+  "lng": 12.255,
+  "country": "IT"
+ },
+ "it:Euganeo": {
+  "name": "Euganeo",
+  "city": "Padova",
+  "lat": 45.421,
+  "lng": 11.834,
+  "country": "IT"
+ },
+ "it:Giuseppe Sinigaglia": {
+  "name": "Giuseppe Sinigaglia",
+  "city": "Como",
+  "lat": 45.8138,
+  "lng": 9.0722,
+  "country": "IT"
+ },
+ "it:Mapei Stadium": {
+  "name": "Mapei Stadium",
+  "city": "Reggio Emilia",
+  "lat": 44.7147,
+  "lng": 10.6497,
+  "country": "IT"
+ },
+ "it:New Balance Arena": {
+  "name": "New Balance Arena",
+  "city": "Bergamo",
+  "lat": 45.7089,
+  "lng": 9.6808,
+  "country": "IT"
+ },
+ "it:Olimpico": {
+  "name": "Olimpico",
+  "city": "Roma",
+  "lat": 41.9341,
+  "lng": 12.4547,
+  "country": "IT"
+ },
+ "it:Partenio": {
+  "name": "Partenio",
+  "city": "Avellino",
+  "lat": 40.923,
+  "lng": 14.807,
+  "country": "IT"
+ },
+ "it:Renato Dall'Ara": {
+  "name": "Renato Dall'Ara",
+  "city": "Bologna",
+  "lat": 44.4921,
+  "lng": 11.3097,
+  "country": "IT"
+ },
+ "it:Romeo Menti di Castellammare": {
+  "name": "Romeo Menti di Castellammare",
+  "city": "Castellammare di Stabia",
+  "lat": 40.695,
+  "lng": 14.485,
+  "country": "IT"
+ },
+ "it:Romeo Menti di Vicenza": {
+  "name": "Romeo Menti di Vicenza",
+  "city": "Vicenza",
+  "lat": 45.548,
+  "lng": 11.56,
+  "country": "IT"
+ },
+ "it:San Siro": {
+  "name": "San Siro",
+  "city": "Milano",
+  "lat": 45.4781,
+  "lng": 9.124,
+  "country": "IT"
+ },
+ "it:Stadio Artemio Franchi": {
+  "name": "Stadio Artemio Franchi",
+  "city": "Firenze",
+  "lat": 43.7808,
+  "lng": 11.2822,
+  "country": "IT"
+ },
+ "it:Stadio Benito Stirpe": {
+  "name": "Stadio Benito Stirpe",
+  "city": "Frosinone",
+  "lat": 41.6363,
+  "lng": 13.3264,
+  "country": "IT"
+ },
+ "it:Stadio Carlo Castellani - Computer Gross Arena": {
+  "name": "Stadio Carlo Castellani - Computer Gross Arena",
+  "city": "Empoli",
+  "lat": 43.726,
+  "lng": 10.955,
+  "country": "IT"
+ },
+ "it:Stadio Cino e Lillo Del Duca": {
+  "name": "Stadio Cino e Lillo Del Duca",
+  "city": "Ascoli Piceno",
+  "lat": 42.859,
+  "lng": 13.59,
+  "country": "IT"
+ },
+ "it:Stadio Ciro Vigorito": {
+  "name": "Stadio Ciro Vigorito",
+  "city": "Benevento",
+  "lat": 41.123,
+  "lng": 14.786,
+  "country": "IT"
+ },
+ "it:Stadio Città di Arezzo": {
+  "name": "Stadio Città di Arezzo",
+  "city": "Arezzo",
+  "lat": 43.467,
+  "lng": 11.878,
+  "country": "IT"
+ },
+ "it:Stadio Danilo Martelli": {
+  "name": "Stadio Danilo Martelli",
+  "city": "Mantova",
+  "lat": 45.157,
+  "lng": 10.78,
+  "country": "IT"
+ },
+ "it:Stadio Diego Armando Maradona": {
+  "name": "Stadio Diego Armando Maradona",
+  "city": "Napoli",
+  "lat": 40.828,
+  "lng": 14.193,
+  "country": "IT"
+ },
+ "it:Stadio Druso": {
+  "name": "Stadio Druso",
+  "city": "Bolzano",
+  "lat": 46.496,
+  "lng": 11.342,
+  "country": "IT"
+ },
+ "it:Stadio Friuli": {
+  "name": "Stadio Friuli",
+  "city": "Udine",
+  "lat": 46.0816,
+  "lng": 13.2001,
+  "country": "IT"
+ },
+ "it:Stadio Giovanni Zini": {
+  "name": "Stadio Giovanni Zini",
+  "city": "Cremona",
+  "lat": 45.14,
+  "lng": 10.038,
+  "country": "IT"
+ },
+ "it:Stadio Luigi Ferraris": {
+  "name": "Stadio Luigi Ferraris",
+  "city": "Genova",
+  "lat": 44.4165,
+  "lng": 8.9525,
+  "country": "IT"
+ },
+ "it:Stadio Marcantonio Bentegodi": {
+  "name": "Stadio Marcantonio Bentegodi",
+  "city": "Verona",
+  "lat": 45.4354,
+  "lng": 10.9686,
+  "country": "IT"
+ },
+ "it:Stadio Nicola Ceravolo": {
+  "name": "Stadio Nicola Ceravolo",
+  "city": "Catanzaro",
+  "lat": 38.908,
+  "lng": 16.596,
+  "country": "IT"
+ },
+ "it:Stadio Olimpico Grande Torino": {
+  "name": "Stadio Olimpico Grande Torino",
+  "city": "Torino",
+  "lat": 45.0418,
+  "lng": 7.65,
+  "country": "IT"
+ },
+ "it:Stadio Pier Luigi Penzo": {
+  "name": "Stadio Pier Luigi Penzo",
+  "city": "Venezia",
+  "lat": 45.4277,
+  "lng": 12.364,
+  "country": "IT"
+ },
+ "it:Stadio Renzo Barbera": {
+  "name": "Stadio Renzo Barbera",
+  "city": "Palermo",
+  "lat": 38.1527,
+  "lng": 13.3423,
+  "country": "IT"
+ },
+ "it:U-Power Stadium": {
+  "name": "U-Power Stadium",
+  "city": "Monza",
+  "lat": 45.583,
+  "lng": 9.3083,
+  "country": "IT"
+ },
+ "it:Unipol Domus": {
+  "name": "Unipol Domus",
+  "city": "Cagliari",
+  "lat": 39.2007,
+  "lng": 9.1365,
+  "country": "IT"
+ },
+ "it:Via Del Mare": {
+  "name": "Via Del Mare",
+  "city": "Lecce",
+  "lat": 40.3656,
+  "lng": 18.2085,
+  "country": "IT"
+ },
  "jp:J-G堺ﾒｲﾝ": {
   "name": "J-GREEN 사카이 메인필드",
   "city": "오사카 사카이",

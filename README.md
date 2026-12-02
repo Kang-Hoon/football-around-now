@@ -18,6 +18,8 @@
 | 스코틀랜드 프리미어십 | ESPN scoreboard API | 스플릿 이후 일정은 발표되면 자동 반영 |
 | 컴리 프리미어 (웨일스 1부) | [웨일스축구협회](https://faw.cymru/cymru-leagues/cymru-premier/fixtures-and-results/) | 경기장은 홈팀 홈구장 기준 |
 | 분데스리가·2. 분데스리가·3. 리가 | [OpenLigaDB](https://www.openligadb.de/) | 경기장은 홈팀 홈구장 기준 |
+| 리그 1·리그 2 | ESPN scoreboard API | |
+| 리그 3 (프랑스 3부, 2026/27 신설) | [FFF 공식 일정표 PDF](https://s3.eu-west-3.amazonaws.com/ligue1.image/cms/Calendrier_LIGUE_3_2026_2027_3f0f0527a5.pdf) → `data/ligue3_2026.json` | 라운드 예정일만 있음. FFF 사이트가 자동 접속을 막아서 새 일정이 나오면 손으로 갱신 |
 | 중국 슈퍼리그·갑급리그 | 위키백과 (연고지) | 시즌 종료, 홈구장만 표시 |
 | K3·K4, 일본 지역리그(5부) | — | 공개 일정 데이터 없음 |
 
@@ -27,11 +29,12 @@
 site/                 GitHub Pages로 배포되는 정적 사이트
   index.html          페이지 (외부 라이브러리 없음)
   fixtures.json       경기 일정 (매일 자동 갱신)
-  land.json           지도용 해안선 (동아시아·서유럽, Natural Earth 1:50m, world-atlas)
+  land.json           지도용 해안선 (동아시아·유럽, Natural Earth 1:50m, world-atlas)
 data/
   venues.json         경기장 이름·도시·좌표
   teams.json          팀 약칭 → 한국어 이름, 기본 홈구장
   offseason.json      시즌 종료 리그의 클럽과 홈구장
+  ligue3_2026.json    프랑스 리그 3 일정 (공식 PDF에서 추출)
 scripts/
   update_fixtures.py  일정 수집 스크립트 (파이썬 표준 라이브러리만 사용)
 .github/workflows/

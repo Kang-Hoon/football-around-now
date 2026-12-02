@@ -1252,6 +1252,377 @@
   "lng": -2.17556,
   "country": "GB"
  },
+ "fr3:Stade Armand-Cesari": {
+  "name": "Stade Armand-Cesari",
+  "city": "Furiani",
+  "lat": 42.6514,
+  "lng": 9.4425,
+  "country": "FR"
+ },
+ "fr3:Stade Armand-Chouffet": {
+  "name": "Stade Armand-Chouffet",
+  "city": "Villefranche-sur-Saône",
+  "lat": 45.989,
+  "lng": 4.723,
+  "country": "FR"
+ },
+ "fr3:Stade Auguste-Gentelet": {
+  "name": "Stade Auguste-Gentelet",
+  "city": "Fleury-Mérogis",
+  "lat": 48.634,
+  "lng": 2.36,
+  "country": "FR"
+ },
+ "fr3:Stade Charles-Massot": {
+  "name": "Stade Charles-Massot",
+  "city": "Le Puy-en-Velay",
+  "lat": 45.049,
+  "lng": 3.885,
+  "country": "FR"
+ },
+ "fr3:Stade Charléty": {
+  "name": "Stade Charléty",
+  "city": "Paris",
+  "lat": 48.819,
+  "lng": 2.346,
+  "country": "FR"
+ },
+ "fr3:Stade Guy-Piriou": {
+  "name": "Stade Guy-Piriou",
+  "city": "Concarneau",
+  "lat": 47.88,
+  "lng": -3.91,
+  "country": "FR"
+ },
+ "fr3:Stade Henri-Desgrange": {
+  "name": "Stade Henri-Desgrange",
+  "city": "La Roche-sur-Yon",
+  "lat": 46.67,
+  "lng": -1.43,
+  "country": "FR"
+ },
+ "fr3:Stade Marcel-Verchère": {
+  "name": "Stade Marcel-Verchère",
+  "city": "Bourg-en-Bresse",
+  "lat": 46.21,
+  "lng": 5.24,
+  "country": "FR"
+ },
+ "fr3:Stade Michel-d'Ornano": {
+  "name": "Stade Michel-d'Ornano",
+  "city": "Caen",
+  "lat": 49.1797,
+  "lng": -0.3967,
+  "country": "FR"
+ },
+ "fr3:Stade Montbauron": {
+  "name": "Stade Montbauron",
+  "city": "Versailles",
+  "lat": 48.807,
+  "lng": 2.122,
+  "country": "FR"
+ },
+ "fr3:Stade Pierre-de-Coubertin": {
+  "name": "Stade Pierre-de-Coubertin",
+  "city": "Cannes",
+  "lat": 43.548,
+  "lng": 6.96,
+  "country": "FR"
+ },
+ "fr3:Stade Robert-Diochon": {
+  "name": "Stade Robert-Diochon",
+  "city": "Le Petit-Quevilly",
+  "lat": 49.418,
+  "lng": 1.064,
+  "country": "FR"
+ },
+ "fr3:Stade de Lattre-de-Tassigny": {
+  "name": "Stade de Lattre-de-Tassigny",
+  "city": "Aubagne",
+  "lat": 43.293,
+  "lng": 5.559,
+  "country": "FR"
+ },
+ "fr3:Stade de la Licorne": {
+  "name": "Stade de la Licorne",
+  "city": "Amiens",
+  "lat": 49.894,
+  "lng": 2.263,
+  "country": "FR"
+ },
+ "fr3:Stade de la Source": {
+  "name": "Stade de la Source",
+  "city": "Orléans",
+  "lat": 47.838,
+  "lng": 1.942,
+  "country": "FR"
+ },
+ "fr3:Stade du Guentrange": {
+  "name": "Stade du Guentrange",
+  "city": "Thionville",
+  "lat": 49.364,
+  "lng": 6.145,
+  "country": "FR"
+ },
+ "fr3:Stade du Hainaut": {
+  "name": "Stade du Hainaut",
+  "city": "Valenciennes",
+  "lat": 50.3487,
+  "lng": 3.5326,
+  "country": "FR"
+ },
+ "fr:Allianz Riviera": {
+  "name": "Allianz Riviera",
+  "city": "Nice",
+  "lat": 43.7051,
+  "lng": 7.1926,
+  "country": "FR"
+ },
+ "fr:Decathlon Arena - Stade Pierre-Mauroy": {
+  "name": "Decathlon Arena - Stade Pierre-Mauroy",
+  "city": "Lille",
+  "lat": 50.6119,
+  "lng": 3.1305,
+  "country": "FR"
+ },
+ "fr:Groupama Stadium": {
+  "name": "Groupama Stadium",
+  "city": "Lyon",
+  "lat": 45.7653,
+  "lng": 4.982,
+  "country": "FR"
+ },
+ "fr:Nouste Camp": {
+  "name": "Nouste Camp",
+  "city": "Pau",
+  "lat": 43.311,
+  "lng": -0.32,
+  "country": "FR"
+ },
+ "fr:Parc des Princes": {
+  "name": "Parc des Princes",
+  "city": "Paris",
+  "lat": 48.8414,
+  "lng": 2.253,
+  "country": "FR"
+ },
+ "fr:Parc des Sports": {
+  "name": "Parc des Sports",
+  "city": "Annecy",
+  "lat": 45.908,
+  "lng": 6.119,
+  "country": "FR"
+ },
+ "fr:Roazhon Park": {
+  "name": "Roazhon Park",
+  "city": "Rennes",
+  "lat": 48.1075,
+  "lng": -1.7128,
+  "country": "FR"
+ },
+ "fr:Stade Auguste Delaune": {
+  "name": "Stade Auguste Delaune",
+  "city": "Reims",
+  "lat": 49.2467,
+  "lng": 4.025,
+  "country": "FR"
+ },
+ "fr:Stade Bauer": {
+  "name": "Stade Bauer",
+  "city": "Saint-Ouen",
+  "lat": 48.907,
+  "lng": 2.342,
+  "country": "FR"
+ },
+ "fr:Stade Bollaert-Delelis": {
+  "name": "Stade Bollaert-Delelis",
+  "city": "Lens",
+  "lat": 50.4329,
+  "lng": 2.8149,
+  "country": "FR"
+ },
+ "fr:Stade Bonal": {
+  "name": "Stade Bonal",
+  "city": "Montbéliard",
+  "lat": 47.5124,
+  "lng": 6.8114,
+  "country": "FR"
+ },
+ "fr:Stade Francis Le Basser": {
+  "name": "Stade Francis Le Basser",
+  "city": "Laval",
+  "lat": 48.056,
+  "lng": -0.756,
+  "country": "FR"
+ },
+ "fr:Stade Francis-Le Blé": {
+  "name": "Stade Francis-Le Blé",
+  "city": "Brest",
+  "lat": 48.403,
+  "lng": -4.4617,
+  "country": "FR"
+ },
+ "fr:Stade Gabriel-Montpied": {
+  "name": "Stade Gabriel-Montpied",
+  "city": "Clermont-Ferrand",
+  "lat": 45.816,
+  "lng": 3.121,
+  "country": "FR"
+ },
+ "fr:Stade Gaston-Gérard": {
+  "name": "Stade Gaston-Gérard",
+  "city": "Dijon",
+  "lat": 47.3243,
+  "lng": 5.0683,
+  "country": "FR"
+ },
+ "fr:Stade Geoffroy Guichard": {
+  "name": "Stade Geoffroy Guichard",
+  "city": "Saint-Étienne",
+  "lat": 45.4607,
+  "lng": 4.3903,
+  "country": "FR"
+ },
+ "fr:Stade Jean Bouin": {
+  "name": "Stade Jean Bouin",
+  "city": "Paris",
+  "lat": 48.843,
+  "lng": 2.2528,
+  "country": "FR"
+ },
+ "fr:Stade Louis II": {
+  "name": "Stade Louis II",
+  "city": "Monaco",
+  "lat": 43.7277,
+  "lng": 7.4156,
+  "country": "FR"
+ },
+ "fr:Stade Marcel-Picot": {
+  "name": "Stade Marcel-Picot",
+  "city": "Nancy",
+  "lat": 48.6955,
+  "lng": 6.2108,
+  "country": "FR"
+ },
+ "fr:Stade Marcel-Tribut": {
+  "name": "Stade Marcel-Tribut",
+  "city": "Dunkerque",
+  "lat": 51.041,
+  "lng": 2.35,
+  "country": "FR"
+ },
+ "fr:Stade Marie-Marvingt": {
+  "name": "Stade Marie-Marvingt",
+  "city": "Le Mans",
+  "lat": 47.959,
+  "lng": 0.224,
+  "country": "FR"
+ },
+ "fr:Stade Municipal de Roudourou": {
+  "name": "Stade Municipal de Roudourou",
+  "city": "Guingamp",
+  "lat": 48.5664,
+  "lng": -3.1642,
+  "country": "FR"
+ },
+ "fr:Stade Océane": {
+  "name": "Stade Océane",
+  "city": "Le Havre",
+  "lat": 49.4988,
+  "lng": 0.1696,
+  "country": "FR"
+ },
+ "fr:Stade Paul-Lignon": {
+  "name": "Stade Paul-Lignon",
+  "city": "Rodez",
+  "lat": 44.352,
+  "lng": 2.564,
+  "country": "FR"
+ },
+ "fr:Stade Raymond Kopa": {
+  "name": "Stade Raymond Kopa",
+  "city": "Angers",
+  "lat": 47.4605,
+  "lng": -0.5308,
+  "country": "FR"
+ },
+ "fr:Stade Saint-Symphorien": {
+  "name": "Stade Saint-Symphorien",
+  "city": "Metz",
+  "lat": 49.1098,
+  "lng": 6.1594,
+  "country": "FR"
+ },
+ "fr:Stade Vélodrome": {
+  "name": "Stade Vélodrome",
+  "city": "Marseille",
+  "lat": 43.2698,
+  "lng": 5.3959,
+  "country": "FR"
+ },
+ "fr:Stade de l'Abbé-Deschamps": {
+  "name": "Stade de l'Abbé-Deschamps",
+  "city": "Auxerre",
+  "lat": 47.7867,
+  "lng": 3.5885,
+  "country": "FR"
+ },
+ "fr:Stade de l'Aube": {
+  "name": "Stade de l'Aube",
+  "city": "Troyes",
+  "lat": 48.3075,
+  "lng": 4.0985,
+  "country": "FR"
+ },
+ "fr:Stade de la Beaujoire": {
+  "name": "Stade de la Beaujoire",
+  "city": "Nantes",
+  "lat": 47.256,
+  "lng": -1.525,
+  "country": "FR"
+ },
+ "fr:Stade de la Libération": {
+  "name": "Stade de la Libération",
+  "city": "Boulogne-sur-Mer",
+  "lat": 50.7275,
+  "lng": 1.6225,
+  "country": "FR"
+ },
+ "fr:Stade de la Meinau": {
+  "name": "Stade de la Meinau",
+  "city": "Strasbourg",
+  "lat": 48.56,
+  "lng": 7.755,
+  "country": "FR"
+ },
+ "fr:Stade de la Mosson": {
+  "name": "Stade de la Mosson",
+  "city": "Montpellier",
+  "lat": 43.6222,
+  "lng": 3.8121,
+  "country": "FR"
+ },
+ "fr:Stade des Alpes": {
+  "name": "Stade des Alpes",
+  "city": "Grenoble",
+  "lat": 45.1874,
+  "lng": 5.74,
+  "country": "FR"
+ },
+ "fr:Stade du Moustoir - Yves Allainmat": {
+  "name": "Stade du Moustoir - Yves Allainmat",
+  "city": "Lorient",
+  "lat": 47.7489,
+  "lng": -3.3694,
+  "country": "FR"
+ },
+ "fr:Stadium Municipal de Toulouse": {
+  "name": "Stadium Municipal de Toulouse",
+  "city": "Toulouse",
+  "lat": 43.5833,
+  "lng": 1.434,
+  "country": "FR"
+ },
  "jp:J-G堺ﾒｲﾝ": {
   "name": "J-GREEN 사카이 메인필드",
   "city": "오사카 사카이",

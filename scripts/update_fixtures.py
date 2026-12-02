@@ -124,7 +124,7 @@ def scrape_jfl():
                 mo, da = int(m[1]), int(m[2])
             elif tentative:
                 mo, da = int(tentative[0][0]), int(tentative[0][1])
-                approx = " 또는 ".join(f"{int(a)}/{int(b)}" for a, b in tentative)
+                approx = " 또는 ".join(f"{int(a)}/{int(b)}" for a, b in tentative) + " 중"
             else:
                 continue
             y = year if mo >= 7 else year + 1
@@ -183,7 +183,8 @@ def scrape_kleague():
     return out
 
 
-ESPN_LEAGUES = [("eng.1", "E1"), ("eng.2", "E2"), ("eng.3", "E3"), ("eng.4", "E4"), ("sco.1", "SC1")]
+ESPN_LEAGUES = [("eng.1", "E1"), ("eng.2", "E2"), ("eng.3", "E3"), ("eng.4", "E4"), ("sco.1", "SC1"), ("fra.1", "FR1"), ("fra.2", "FR2")]
+ESPN_VENUES = {"SC1": ("sc:", "sc_home"), "FR1": ("fr:", "fr_home"), "FR2": ("fr:", "fr_home")}  # default: ("en:", "en_home")
 ENG_DAYS = 200  # ESPN's scoreboard only answers one date per request
 
 
@@ -222,10 +223,10 @@ def scrape_espn():
                 continue
             side = {c["homeAway"]: c["team"]["displayName"] for c in comp["competitors"]}
             vname = comp.get("venue", {}).get("fullName", "")
-            prefix = "sc:" if lg == "SC1" else "en:"
+            prefix, home_key = ESPN_VENUES.get(lg, ("en:", "en_home"))
             vid, tbd = prefix + vname, False
             if vid not in VENUES:
-                vid, tbd = TEAMS["sc_home" if lg == "SC1" else "en_home"].get(side["home"]), True
+                vid, tbd = TEAMS[home_key].get(side["home"]), True
                 warn(f"unknown {lg} venue {vname!r} (home {side['home']}); using home ground")
                 if not vid:
                     continue
@@ -294,6 +295,15 @@ def scrape_germany():
     return out
 
 
+def scrape_ligue3():
+    """Ligue 3 from the official FFF calendar (data/ligue3_2026.json): round dates only, kickoff times TBD.
+    The FFF site blocks automated access, so this file is refreshed by hand when a new calendar is published."""
+    data = json.loads((DATA / "ligue3_2026.json").read_text(encoding="utf-8"))
+    return [dict(lg="FR3", d=m["date"], t="", h=m["home"], a=m["away"], v=m["venue"], r=f"{m['round']}라운드",
+                 vt=False, approx=f"{int(m['date'][5:7])}월 {int(m['date'][8:])}일 전후")
+            for m in data["matches"] if m["date"] >= TODAY.isoformat()]
+
+
 def main():
     previous = {}
     if OUT.exists():
@@ -302,9 +312,10 @@ def main():
 
     matches = []
     for leagues, fn in [(("J1", "J2", "J3"), scrape_jleague), (("JFL",), scrape_jfl), (("K1", "K2"), scrape_kleague),
-                       (("E1", "E2", "E3", "E4", "SC1"), scrape_espn),
+                       (("E1", "E2", "E3", "E4", "SC1", "FR1", "FR2"), scrape_espn),
                        (("WA1",), scrape_wales),
-                       (("DE1", "DE2", "DE3"), scrape_germany)]:
+                       (("DE1", "DE2", "DE3"), scrape_germany),
+                       (("FR3",), scrape_ligue3)]:
         try:
             matches += fn()
         except Exception as e:  # keep yesterday's data for this source

@@ -1,0 +1,2148 @@
+{
+ "source": "https://s3.eu-west-3.amazonaws.com/ligue1.image/cms/Calendrier_LIGUE_3_2026_2027_3f0f0527a5.pdf",
+ "note": "Official FFF calendar (round dates only; kickoff times are set later)",
+ "matches": [
+  {
+   "round": 1,
+   "date": "2026-08-07",
+   "home": "SC Aubagne Air Bel",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 1,
+   "date": "2026-08-07",
+   "home": "US Concarneau",
+   "away": "US Orléans",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 1,
+   "date": "2026-08-07",
+   "home": "FBBP 01",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 1,
+   "date": "2026-08-07",
+   "home": "FC Rouen 1899",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 1,
+   "date": "2026-08-07",
+   "home": "Paris 13 Atlético",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 1,
+   "date": "2026-08-07",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 1,
+   "date": "2026-08-07",
+   "home": "FC Fleury 91",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 1,
+   "date": "2026-08-07",
+   "home": "SM Caen",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 1,
+   "date": "2026-08-07",
+   "home": "SC Bastia",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 2,
+   "date": "2026-08-14",
+   "home": "FC Versailles",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 2,
+   "date": "2026-08-14",
+   "home": "Amiens SC",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 2,
+   "date": "2026-08-14",
+   "home": "SC Aubagne Air Bel",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 2,
+   "date": "2026-08-14",
+   "home": "US Orléans",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 2,
+   "date": "2026-08-14",
+   "home": "US Thionville Lusitanos",
+   "away": "SM Caen",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 2,
+   "date": "2026-08-14",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 2,
+   "date": "2026-08-14",
+   "home": "Valenciennes FC",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 2,
+   "date": "2026-08-14",
+   "home": "AS Cannes",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 2,
+   "date": "2026-08-14",
+   "home": "FC Villefranche Beaujolais",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 3,
+   "date": "2026-08-20",
+   "home": "US Concarneau",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 3,
+   "date": "2026-08-20",
+   "home": "FBBP 01",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 3,
+   "date": "2026-08-20",
+   "home": "FC Rouen 1899",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 3,
+   "date": "2026-08-20",
+   "home": "Paris 13 Atlético",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 3,
+   "date": "2026-08-20",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 3,
+   "date": "2026-08-20",
+   "home": "FC Fleury 91",
+   "away": "US Orléans",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 3,
+   "date": "2026-08-20",
+   "home": "Le Puy Foot 43",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 3,
+   "date": "2026-08-20",
+   "home": "SM Caen",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 3,
+   "date": "2026-08-20",
+   "home": "SC Bastia",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 4,
+   "date": "2026-08-29",
+   "home": "Amiens SC",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 4,
+   "date": "2026-08-29",
+   "home": "SC Aubagne Air Bel",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 4,
+   "date": "2026-08-29",
+   "home": "US Orléans",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 4,
+   "date": "2026-08-29",
+   "home": "SM Caen",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 4,
+   "date": "2026-08-29",
+   "home": "US Thionville Lusitanos",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 4,
+   "date": "2026-08-29",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 4,
+   "date": "2026-08-29",
+   "home": "Valenciennes FC",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 4,
+   "date": "2026-08-29",
+   "home": "AS Cannes",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 4,
+   "date": "2026-08-29",
+   "home": "FC Villefranche Beaujolais",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 5,
+   "date": "2026-09-05",
+   "home": "FC Versailles",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 5,
+   "date": "2026-09-05",
+   "home": "US Concarneau",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 5,
+   "date": "2026-09-05",
+   "home": "FBBP 01",
+   "away": "SM Caen",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 5,
+   "date": "2026-09-05",
+   "home": "FC Rouen 1899",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 5,
+   "date": "2026-09-05",
+   "home": "Paris 13 Atlético",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 5,
+   "date": "2026-09-05",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 5,
+   "date": "2026-09-05",
+   "home": "FC Fleury 91",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 5,
+   "date": "2026-09-05",
+   "home": "Le Puy Foot 43",
+   "away": "US Orléans",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 5,
+   "date": "2026-09-05",
+   "home": "SC Bastia",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 6,
+   "date": "2026-09-12",
+   "home": "SC Aubagne Air Bel",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 6,
+   "date": "2026-09-12",
+   "home": "FBBP 01",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 6,
+   "date": "2026-09-12",
+   "home": "US Orléans",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 6,
+   "date": "2026-09-12",
+   "home": "SM Caen",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 6,
+   "date": "2026-09-12",
+   "home": "US Thionville Lusitanos",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 6,
+   "date": "2026-09-12",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 6,
+   "date": "2026-09-12",
+   "home": "Valenciennes FC",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 6,
+   "date": "2026-09-12",
+   "home": "AS Cannes",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 6,
+   "date": "2026-09-12",
+   "home": "FC Villefranche Beaujolais",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 7,
+   "date": "2026-09-19",
+   "home": "FC Versailles",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 7,
+   "date": "2026-09-19",
+   "home": "Amiens SC",
+   "away": "US Orléans",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 7,
+   "date": "2026-09-19",
+   "home": "US Concarneau",
+   "away": "SM Caen",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 7,
+   "date": "2026-09-19",
+   "home": "FC Rouen 1899",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 7,
+   "date": "2026-09-19",
+   "home": "Paris 13 Atlético",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 7,
+   "date": "2026-09-19",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 7,
+   "date": "2026-09-19",
+   "home": "FC Fleury 91",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 7,
+   "date": "2026-09-19",
+   "home": "Le Puy Foot 43",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 7,
+   "date": "2026-09-19",
+   "home": "SC Bastia",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 8,
+   "date": "2026-09-26",
+   "home": "SC Aubagne Air Bel",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 8,
+   "date": "2026-09-26",
+   "home": "FBBP 01",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 8,
+   "date": "2026-09-26",
+   "home": "Paris 13 Atlético",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 8,
+   "date": "2026-09-26",
+   "home": "US Orléans",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 8,
+   "date": "2026-09-26",
+   "home": "SM Caen",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 8,
+   "date": "2026-09-26",
+   "home": "US Thionville Lusitanos",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 8,
+   "date": "2026-09-26",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 8,
+   "date": "2026-09-26",
+   "home": "Valenciennes FC",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 8,
+   "date": "2026-09-26",
+   "home": "FC Villefranche Beaujolais",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 9,
+   "date": "2026-10-03",
+   "home": "FC Versailles",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 9,
+   "date": "2026-10-03",
+   "home": "Amiens SC",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 9,
+   "date": "2026-10-03",
+   "home": "US Concarneau",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 9,
+   "date": "2026-10-03",
+   "home": "FC Rouen 1899",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 9,
+   "date": "2026-10-03",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 9,
+   "date": "2026-10-03",
+   "home": "FC Fleury 91",
+   "away": "SM Caen",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 9,
+   "date": "2026-10-03",
+   "home": "Le Puy Foot 43",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 9,
+   "date": "2026-10-03",
+   "home": "SC Bastia",
+   "away": "US Orléans",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 9,
+   "date": "2026-10-03",
+   "home": "AS Cannes",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 10,
+   "date": "2026-10-17",
+   "home": "SC Aubagne Air Bel",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 10,
+   "date": "2026-10-17",
+   "home": "US Concarneau",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 10,
+   "date": "2026-10-17",
+   "home": "FBBP 01",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 10,
+   "date": "2026-10-17",
+   "home": "Paris 13 Atlético",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 10,
+   "date": "2026-10-17",
+   "home": "SM Caen",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 10,
+   "date": "2026-10-17",
+   "home": "US Thionville Lusitanos",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 10,
+   "date": "2026-10-17",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "US Orléans",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 10,
+   "date": "2026-10-17",
+   "home": "Valenciennes FC",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 10,
+   "date": "2026-10-17",
+   "home": "FC Villefranche Beaujolais",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 11,
+   "date": "2026-10-31",
+   "home": "FC Versailles",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 11,
+   "date": "2026-10-31",
+   "home": "Amiens SC",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 11,
+   "date": "2026-10-31",
+   "home": "FC Rouen 1899",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 11,
+   "date": "2026-10-31",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 11,
+   "date": "2026-10-31",
+   "home": "FC Fleury 91",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 11,
+   "date": "2026-10-31",
+   "home": "US Orléans",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 11,
+   "date": "2026-10-31",
+   "home": "Le Puy Foot 43",
+   "away": "SM Caen",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 11,
+   "date": "2026-10-31",
+   "home": "SC Bastia",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 11,
+   "date": "2026-10-31",
+   "home": "AS Cannes",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 12,
+   "date": "2026-11-07",
+   "home": "SC Aubagne Air Bel",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 12,
+   "date": "2026-11-07",
+   "home": "US Concarneau",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 12,
+   "date": "2026-11-07",
+   "home": "FBBP 01",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 12,
+   "date": "2026-11-07",
+   "home": "FC Rouen 1899",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 12,
+   "date": "2026-11-07",
+   "home": "Paris 13 Atlético",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 12,
+   "date": "2026-11-07",
+   "home": "SM Caen",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 12,
+   "date": "2026-11-07",
+   "home": "US Thionville Lusitanos",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 12,
+   "date": "2026-11-07",
+   "home": "Valenciennes FC",
+   "away": "US Orléans",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 12,
+   "date": "2026-11-07",
+   "home": "FC Villefranche Beaujolais",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 13,
+   "date": "2026-11-21",
+   "home": "FC Versailles",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 13,
+   "date": "2026-11-21",
+   "home": "Amiens SC",
+   "away": "SM Caen",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 13,
+   "date": "2026-11-21",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 13,
+   "date": "2026-11-21",
+   "home": "FC Fleury 91",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 13,
+   "date": "2026-11-21",
+   "home": "US Orléans",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 13,
+   "date": "2026-11-21",
+   "home": "Le Puy Foot 43",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 13,
+   "date": "2026-11-21",
+   "home": "SC Bastia",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 13,
+   "date": "2026-11-21",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 13,
+   "date": "2026-11-21",
+   "home": "AS Cannes",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 14,
+   "date": "2026-12-05",
+   "home": "SC Aubagne Air Bel",
+   "away": "US Orléans",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 14,
+   "date": "2026-12-05",
+   "home": "US Concarneau",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 14,
+   "date": "2026-12-05",
+   "home": "FBBP 01",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 14,
+   "date": "2026-12-05",
+   "home": "FC Rouen 1899",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 14,
+   "date": "2026-12-05",
+   "home": "Paris 13 Atlético",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 14,
+   "date": "2026-12-05",
+   "home": "FC Fleury 91",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 14,
+   "date": "2026-12-05",
+   "home": "SM Caen",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 14,
+   "date": "2026-12-05",
+   "home": "US Thionville Lusitanos",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 14,
+   "date": "2026-12-05",
+   "home": "Valenciennes FC",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 15,
+   "date": "2026-12-12",
+   "home": "FC Versailles",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 15,
+   "date": "2026-12-12",
+   "home": "Amiens SC",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 15,
+   "date": "2026-12-12",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 15,
+   "date": "2026-12-12",
+   "home": "US Orléans",
+   "away": "SM Caen",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 15,
+   "date": "2026-12-12",
+   "home": "Le Puy Foot 43",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 15,
+   "date": "2026-12-12",
+   "home": "SC Bastia",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 15,
+   "date": "2026-12-12",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 15,
+   "date": "2026-12-12",
+   "home": "AS Cannes",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 15,
+   "date": "2026-12-12",
+   "home": "FC Villefranche Beaujolais",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 16,
+   "date": "2027-01-16",
+   "home": "SC Aubagne Air Bel",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 16,
+   "date": "2027-01-16",
+   "home": "US Concarneau",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 16,
+   "date": "2027-01-16",
+   "home": "FBBP 01",
+   "away": "US Orléans",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 16,
+   "date": "2027-01-16",
+   "home": "FC Rouen 1899",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 16,
+   "date": "2027-01-16",
+   "home": "Paris 13 Atlético",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 16,
+   "date": "2027-01-16",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 16,
+   "date": "2027-01-16",
+   "home": "FC Fleury 91",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 16,
+   "date": "2027-01-16",
+   "home": "SM Caen",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 16,
+   "date": "2027-01-16",
+   "home": "US Thionville Lusitanos",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 17,
+   "date": "2027-01-23",
+   "home": "FC Versailles",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 17,
+   "date": "2027-01-23",
+   "home": "Amiens SC",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 17,
+   "date": "2027-01-23",
+   "home": "US Orléans",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 17,
+   "date": "2027-01-23",
+   "home": "Le Puy Foot 43",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 17,
+   "date": "2027-01-23",
+   "home": "US Thionville Lusitanos",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 17,
+   "date": "2027-01-23",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 17,
+   "date": "2027-01-23",
+   "home": "Valenciennes FC",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 17,
+   "date": "2027-01-23",
+   "home": "AS Cannes",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 17,
+   "date": "2027-01-23",
+   "home": "FC Villefranche Beaujolais",
+   "away": "SM Caen",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 18,
+   "date": "2027-01-30",
+   "home": "US Concarneau",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 18,
+   "date": "2027-01-30",
+   "home": "FBBP 01",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 18,
+   "date": "2027-01-30",
+   "home": "FC Rouen 1899",
+   "away": "US Orléans",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 18,
+   "date": "2027-01-30",
+   "home": "Paris 13 Atlético",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 18,
+   "date": "2027-01-30",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 18,
+   "date": "2027-01-30",
+   "home": "FC Fleury 91",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 18,
+   "date": "2027-01-30",
+   "home": "Le Puy Foot 43",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 18,
+   "date": "2027-01-30",
+   "home": "SM Caen",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 18,
+   "date": "2027-01-30",
+   "home": "SC Bastia",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 19,
+   "date": "2027-02-06",
+   "home": "FC Versailles",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 19,
+   "date": "2027-02-06",
+   "home": "Amiens SC",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 19,
+   "date": "2027-02-06",
+   "home": "SC Aubagne Air Bel",
+   "away": "SM Caen",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 19,
+   "date": "2027-02-06",
+   "home": "US Orléans",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 19,
+   "date": "2027-02-06",
+   "home": "US Thionville Lusitanos",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 19,
+   "date": "2027-02-06",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 19,
+   "date": "2027-02-06",
+   "home": "Valenciennes FC",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 19,
+   "date": "2027-02-06",
+   "home": "AS Cannes",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 19,
+   "date": "2027-02-06",
+   "home": "FC Villefranche Beaujolais",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 20,
+   "date": "2027-02-13",
+   "home": "FC Versailles",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 20,
+   "date": "2027-02-13",
+   "home": "US Concarneau",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 20,
+   "date": "2027-02-13",
+   "home": "FBBP 01",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 20,
+   "date": "2027-02-13",
+   "home": "FC Rouen 1899",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 20,
+   "date": "2027-02-13",
+   "home": "Paris 13 Atlético",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 20,
+   "date": "2027-02-13",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "US Orléans",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 20,
+   "date": "2027-02-13",
+   "home": "FC Fleury 91",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 20,
+   "date": "2027-02-13",
+   "home": "Le Puy Foot 43",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 20,
+   "date": "2027-02-13",
+   "home": "SC Bastia",
+   "away": "SM Caen",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 21,
+   "date": "2027-02-20",
+   "home": "Amiens SC",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 21,
+   "date": "2027-02-20",
+   "home": "SC Aubagne Air Bel",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 21,
+   "date": "2027-02-20",
+   "home": "US Orléans",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 21,
+   "date": "2027-02-20",
+   "home": "SM Caen",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 21,
+   "date": "2027-02-20",
+   "home": "US Thionville Lusitanos",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 21,
+   "date": "2027-02-20",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 21,
+   "date": "2027-02-20",
+   "home": "Valenciennes FC",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 21,
+   "date": "2027-02-20",
+   "home": "AS Cannes",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 21,
+   "date": "2027-02-20",
+   "home": "FC Villefranche Beaujolais",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 22,
+   "date": "2027-02-27",
+   "home": "FC Versailles",
+   "away": "US Orléans",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 22,
+   "date": "2027-02-27",
+   "home": "Amiens SC",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 22,
+   "date": "2027-02-27",
+   "home": "US Concarneau",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 22,
+   "date": "2027-02-27",
+   "home": "FC Rouen 1899",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 22,
+   "date": "2027-02-27",
+   "home": "Paris 13 Atlético",
+   "away": "SM Caen",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 22,
+   "date": "2027-02-27",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 22,
+   "date": "2027-02-27",
+   "home": "FC Fleury 91",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 22,
+   "date": "2027-02-27",
+   "home": "Le Puy Foot 43",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 22,
+   "date": "2027-02-27",
+   "home": "SC Bastia",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 23,
+   "date": "2027-03-06",
+   "home": "SC Aubagne Air Bel",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 23,
+   "date": "2027-03-06",
+   "home": "FBBP 01",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 23,
+   "date": "2027-03-06",
+   "home": "US Orléans",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 23,
+   "date": "2027-03-06",
+   "home": "SM Caen",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 23,
+   "date": "2027-03-06",
+   "home": "US Thionville Lusitanos",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 23,
+   "date": "2027-03-06",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 23,
+   "date": "2027-03-06",
+   "home": "Valenciennes FC",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 23,
+   "date": "2027-03-06",
+   "home": "AS Cannes",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 23,
+   "date": "2027-03-06",
+   "home": "FC Villefranche Beaujolais",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 24,
+   "date": "2027-03-13",
+   "home": "FC Versailles",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 24,
+   "date": "2027-03-13",
+   "home": "Amiens SC",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 24,
+   "date": "2027-03-13",
+   "home": "US Concarneau",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 24,
+   "date": "2027-03-13",
+   "home": "FC Rouen 1899",
+   "away": "SM Caen",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 24,
+   "date": "2027-03-13",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 24,
+   "date": "2027-03-13",
+   "home": "FC Fleury 91",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 24,
+   "date": "2027-03-13",
+   "home": "Le Puy Foot 43",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 24,
+   "date": "2027-03-13",
+   "home": "SC Bastia",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 24,
+   "date": "2027-03-13",
+   "home": "AS Cannes",
+   "away": "US Orléans",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 25,
+   "date": "2027-03-20",
+   "home": "SC Aubagne Air Bel",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 25,
+   "date": "2027-03-20",
+   "home": "FBBP 01",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 25,
+   "date": "2027-03-20",
+   "home": "Paris 13 Atlético",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 25,
+   "date": "2027-03-20",
+   "home": "US Orléans",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 25,
+   "date": "2027-03-20",
+   "home": "SM Caen",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 25,
+   "date": "2027-03-20",
+   "home": "US Thionville Lusitanos",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 25,
+   "date": "2027-03-20",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 25,
+   "date": "2027-03-20",
+   "home": "Valenciennes FC",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 25,
+   "date": "2027-03-20",
+   "home": "FC Villefranche Beaujolais",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 26,
+   "date": "2027-03-27",
+   "home": "FC Versailles",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 26,
+   "date": "2027-03-27",
+   "home": "Amiens SC",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 26,
+   "date": "2027-03-27",
+   "home": "FC Rouen 1899",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 26,
+   "date": "2027-03-27",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "SM Caen",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 26,
+   "date": "2027-03-27",
+   "home": "FC Fleury 91",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 26,
+   "date": "2027-03-27",
+   "home": "US Orléans",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 26,
+   "date": "2027-03-27",
+   "home": "Le Puy Foot 43",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 26,
+   "date": "2027-03-27",
+   "home": "SC Bastia",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 26,
+   "date": "2027-03-27",
+   "home": "AS Cannes",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 27,
+   "date": "2027-04-03",
+   "home": "SC Aubagne Air Bel",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 27,
+   "date": "2027-04-03",
+   "home": "US Concarneau",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 27,
+   "date": "2027-04-03",
+   "home": "FBBP 01",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 27,
+   "date": "2027-04-03",
+   "home": "Paris 13 Atlético",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 27,
+   "date": "2027-04-03",
+   "home": "SM Caen",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 27,
+   "date": "2027-04-03",
+   "home": "US Thionville Lusitanos",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 27,
+   "date": "2027-04-03",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 27,
+   "date": "2027-04-03",
+   "home": "Valenciennes FC",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 27,
+   "date": "2027-04-03",
+   "home": "FC Villefranche Beaujolais",
+   "away": "US Orléans",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 28,
+   "date": "2027-04-10",
+   "home": "FC Versailles",
+   "away": "SM Caen",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 28,
+   "date": "2027-04-10",
+   "home": "Amiens SC",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 28,
+   "date": "2027-04-10",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 28,
+   "date": "2027-04-10",
+   "home": "FC Fleury 91",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 28,
+   "date": "2027-04-10",
+   "home": "US Orléans",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 28,
+   "date": "2027-04-10",
+   "home": "Le Puy Foot 43",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 28,
+   "date": "2027-04-10",
+   "home": "SC Bastia",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 28,
+   "date": "2027-04-10",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 28,
+   "date": "2027-04-10",
+   "home": "AS Cannes",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 29,
+   "date": "2027-04-17",
+   "home": "SC Aubagne Air Bel",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 29,
+   "date": "2027-04-17",
+   "home": "US Concarneau",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 29,
+   "date": "2027-04-17",
+   "home": "FBBP 01",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 29,
+   "date": "2027-04-17",
+   "home": "FC Rouen 1899",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 29,
+   "date": "2027-04-17",
+   "home": "Paris 13 Atlético",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 29,
+   "date": "2027-04-17",
+   "home": "SM Caen",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 29,
+   "date": "2027-04-17",
+   "home": "US Thionville Lusitanos",
+   "away": "US Orléans",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 29,
+   "date": "2027-04-17",
+   "home": "Valenciennes FC",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 29,
+   "date": "2027-04-17",
+   "home": "FC Villefranche Beaujolais",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 30,
+   "date": "2027-04-24",
+   "home": "FC Versailles",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 30,
+   "date": "2027-04-24",
+   "home": "Amiens SC",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 30,
+   "date": "2027-04-24",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 30,
+   "date": "2027-04-24",
+   "home": "US Orléans",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 30,
+   "date": "2027-04-24",
+   "home": "Le Puy Foot 43",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 30,
+   "date": "2027-04-24",
+   "home": "SC Bastia",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 30,
+   "date": "2027-04-24",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 30,
+   "date": "2027-04-24",
+   "home": "AS Cannes",
+   "away": "SM Caen",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 30,
+   "date": "2027-04-24",
+   "home": "FC Villefranche Beaujolais",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 31,
+   "date": "2027-05-01",
+   "home": "SC Aubagne Air Bel",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 31,
+   "date": "2027-05-01",
+   "home": "US Concarneau",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 31,
+   "date": "2027-05-01",
+   "home": "FBBP 01",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 31,
+   "date": "2027-05-01",
+   "home": "FC Rouen 1899",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 31,
+   "date": "2027-05-01",
+   "home": "Paris 13 Atlético",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 31,
+   "date": "2027-05-01",
+   "home": "FC Fleury 91",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 31,
+   "date": "2027-05-01",
+   "home": "SM Caen",
+   "away": "US Orléans",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 31,
+   "date": "2027-05-01",
+   "home": "US Thionville Lusitanos",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 31,
+   "date": "2027-05-01",
+   "home": "Valenciennes FC",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 32,
+   "date": "2027-05-08",
+   "home": "FC Versailles",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 32,
+   "date": "2027-05-08",
+   "home": "Amiens SC",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 32,
+   "date": "2027-05-08",
+   "home": "US Orléans",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 32,
+   "date": "2027-05-08",
+   "home": "Le Puy Foot 43",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 32,
+   "date": "2027-05-08",
+   "home": "SC Bastia",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 32,
+   "date": "2027-05-08",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "SM Caen",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 32,
+   "date": "2027-05-08",
+   "home": "Valenciennes FC",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 32,
+   "date": "2027-05-08",
+   "home": "AS Cannes",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 32,
+   "date": "2027-05-08",
+   "home": "FC Villefranche Beaujolais",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade Armand-Chouffet"
+  },
+  {
+   "round": 33,
+   "date": "2027-05-14",
+   "home": "SC Aubagne Air Bel",
+   "away": "Valenciennes FC",
+   "venue": "fr3:Stade de Lattre-de-Tassigny"
+  },
+  {
+   "round": 33,
+   "date": "2027-05-14",
+   "home": "US Concarneau",
+   "away": "AS Cannes",
+   "venue": "fr3:Stade Guy-Piriou"
+  },
+  {
+   "round": 33,
+   "date": "2027-05-14",
+   "home": "FBBP 01",
+   "away": "Quevilly-Rouen Métropole",
+   "venue": "fr3:Stade Marcel-Verchère"
+  },
+  {
+   "round": 33,
+   "date": "2027-05-14",
+   "home": "FC Rouen 1899",
+   "away": "Amiens SC",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 33,
+   "date": "2027-05-14",
+   "home": "Paris 13 Atlético",
+   "away": "US Orléans",
+   "venue": "fr3:Stade Charléty"
+  },
+  {
+   "round": 33,
+   "date": "2027-05-14",
+   "home": "Vendée FC La Roche-sur-Yon",
+   "away": "Le Puy Foot 43",
+   "venue": "fr3:Stade Henri-Desgrange"
+  },
+  {
+   "round": 33,
+   "date": "2027-05-14",
+   "home": "FC Fleury 91",
+   "away": "FC Versailles",
+   "venue": "fr3:Stade Auguste-Gentelet"
+  },
+  {
+   "round": 33,
+   "date": "2027-05-14",
+   "home": "SM Caen",
+   "away": "FC Villefranche Beaujolais",
+   "venue": "fr3:Stade Michel-d'Ornano"
+  },
+  {
+   "round": 33,
+   "date": "2027-05-14",
+   "home": "SC Bastia",
+   "away": "US Thionville Lusitanos",
+   "venue": "fr3:Stade Armand-Cesari"
+  },
+  {
+   "round": 34,
+   "date": "2027-05-21",
+   "home": "FC Versailles",
+   "away": "Vendée FC La Roche-sur-Yon",
+   "venue": "fr3:Stade Montbauron"
+  },
+  {
+   "round": 34,
+   "date": "2027-05-21",
+   "home": "Amiens SC",
+   "away": "FC Fleury 91",
+   "venue": "fr3:Stade de la Licorne"
+  },
+  {
+   "round": 34,
+   "date": "2027-05-21",
+   "home": "US Orléans",
+   "away": "US Concarneau",
+   "venue": "fr3:Stade de la Source"
+  },
+  {
+   "round": 34,
+   "date": "2027-05-21",
+   "home": "Le Puy Foot 43",
+   "away": "SC Bastia",
+   "venue": "fr3:Stade Charles-Massot"
+  },
+  {
+   "round": 34,
+   "date": "2027-05-21",
+   "home": "US Thionville Lusitanos",
+   "away": "SC Aubagne Air Bel",
+   "venue": "fr3:Stade du Guentrange"
+  },
+  {
+   "round": 34,
+   "date": "2027-05-21",
+   "home": "Quevilly-Rouen Métropole",
+   "away": "Paris 13 Atlético",
+   "venue": "fr3:Stade Robert-Diochon"
+  },
+  {
+   "round": 34,
+   "date": "2027-05-21",
+   "home": "Valenciennes FC",
+   "away": "SM Caen",
+   "venue": "fr3:Stade du Hainaut"
+  },
+  {
+   "round": 34,
+   "date": "2027-05-21",
+   "home": "AS Cannes",
+   "away": "FC Rouen 1899",
+   "venue": "fr3:Stade Pierre-de-Coubertin"
+  },
+  {
+   "round": 34,
+   "date": "2027-05-21",
+   "home": "FC Villefranche Beaujolais",
+   "away": "FBBP 01",
+   "venue": "fr3:Stade Armand-Chouffet"
+  }
+ ]
+}

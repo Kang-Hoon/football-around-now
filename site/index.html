@@ -49,10 +49,17 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 .km{font:700 22px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
 .tzline{font-size:13px;color:#5a6b63;margin:10px 0 0}
 .note{font-size:14px;color:#4b5d55;margin:12px 0 0;padding-top:12px;border-top:1px dashed #c6d3cc}
-.fig{position:relative;min-height:360px;border-radius:16px;overflow:hidden;background:#0b3d2c;cursor:crosshair}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-.fig .hint{position:absolute;left:12px;bottom:10px;font-size:13px;color:#cfe2d7;background:rgba(10,58,41,.85);padding:4px 8px;border-radius:6px;pointer-events:none}
-svg text{paint-order:stroke;stroke:#0b3d2c;stroke-width:4px}
+.fig{position:relative;min-height:380px;border-radius:16px;overflow:hidden;background:#bcd9e8;cursor:crosshair;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.fig.drag{cursor:grabbing}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;transform-origin:0 0}
+.fig svg text{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round;fill:#10231a}
+.fig .hint{position:absolute;left:10px;bottom:10px;font-size:13px;color:#10231a;background:rgba(255,255,255,.92);border:1px solid #c9d6cf;padding:4px 8px;border-radius:8px;pointer-events:none;max-width:calc(100% - 20px)}
+.zoom{position:absolute;left:10px;top:10px;display:flex;flex-direction:column;gap:6px;z-index:2}
+.zoom button{width:40px;height:40px;min-height:40px;padding:0;border-radius:10px;background:#fff;color:#10231a;border:1px solid #b9c7bf;font:700 22px/1 "Noto Sans KR",sans-serif;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.zoom button.reset{font-size:13px;font-weight:700}
+.zoom button:hover{border-color:#0e4a35;background:#f1f6f3}
+.legend{position:absolute;right:10px;top:10px;background:rgba(255,255,255,.94);border:1px solid #c9d6cf;border-radius:10px;padding:8px 10px;font-size:13px;line-height:1.45;color:#10231a;pointer-events:none;z-index:2}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
 .list h2,.status h2{font-size:clamp(24px,3vw,32px);letter-spacing:-.02em;line-height:1.1;margin:0 0 6px}
 .lede{color:var(--mute);margin:0 0 18px}
 .day{margin:0 0 22px}
@@ -74,7 +81,7 @@ td.n{white-space:nowrap;font:700 18px/1.2 "Barlow Condensed",sans-serif}
 @media(min-width:900px){.cols{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
 footer{font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
 footer p{margin:0 0 6px;max-width:70em}
-@media(max-width:600px){.fig{min-height:300px}.big{flex-direction:column;gap:6px}.row{grid-template-columns:3.6em minmax(0,1fr) auto;gap:10px}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font:500 13px "Noto Sans KR",sans-serif}}
+@media(max-width:600px){.fig{min-height:340px}.legend{font-size:13px;padding:6px 8px}.big{flex-direction:column;gap:6px}.row{grid-template-columns:3.6em minmax(0,1fr) auto;gap:10px}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font:500 13px "Noto Sans KR",sans-serif}}
 @media(prefers-reduced-motion:no-preference){.route{stroke-dasharray:6 6;animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-12}}}
 </style>
 </head>
@@ -94,7 +101,10 @@ footer p{margin:0 0 6px;max-width:70em}
       <p class="msg" id="msg"></p>
       <div class="answer" id="answer" aria-live="polite"></div>
     </div>
-    <div class="fig" id="map" role="img" aria-label="경기장 지도. 누르면 그 지점을 내 위치로 정합니다."><span class="hint">지도를 누르면 그곳을 내 위치로 정해요</span></div>
+    <div class="fig" id="map" role="img" aria-label="경기장 지도. 누르면 그 지점을 내 위치로 정합니다.">
+      <div class="zoom"><button type="button" id="zin" aria-label="확대">+</button><button type="button" id="zout" aria-label="축소">−</button><button type="button" class="reset" id="zreset" aria-label="원래 크기로">맞춤</button></div>
+      <div class="legend"><div><i style="background:#ffd23f;border:2px solid #5c4600"></i>선택한 날 경기</div><div><i style="background:#0e4a35;border:2px solid #fff"></i>이후 경기 있음</div><div><i style="border:2px solid #6f7f77"></i>시즌 종료</div></div>
+      <span class="hint" id="hint">누르면 내 위치로 · 끌어서 이동 · +/− 확대</span></div>
   </div>
 </section>
 
@@ -168,12 +178,13 @@ const nearestCountry=()=>CITIES.reduce((b,c)=>{const k=dist(st.lat,st.lng,c[1],c
 const syncCity=()=>{const i=CITIES.findIndex(c=>c[0]===st.place);const cc=i>=0?CITIES[i][3]:nearestCountry();$('country').value=cc;fillCities(cc);
   if(i>=0)$('city').value=String(i);else{const o=$('city').querySelector('option[value=x]');o.textContent=st.place;$('city').value='x'}};
 const setTz=tz=>{st.tz=tz||st.tz;if(st.dayAuto){st.day=todayIn(st.tz);$('day').value=st.day}};
-const setCity=i=>{const c=CITIES[i];if(!c)return;st.lat=c[1];st.lng=c[2];st.place=c[0];setTz(c[4]||TZ[c[3]]);$('msg').textContent='';save();render()};
+const setCity=i=>{const c=CITIES[i];if(!c)return;st.lat=c[1];st.lng=c[2];st.place=c[0];setTz(c[4]||TZ[c[3]]);resetView();$('msg').textContent='';save();render()};
 $('radius').value=String(st.radius);
 st.day=todayIn(st.tz);$('day').value=st.day;
 
 function compute(){
   const withD=DATA.matches.map(view);
+  mapSets={active:new Set(withD.filter(m=>m.ld>=st.day).map(m=>m.v)),today:new Set(withD.filter(m=>m.ld===st.day).map(m=>m.v))};
   const today=withD.filter(m=>m.ld===st.day).sort((a,b)=>a.km-b.km);
   const near=today.filter(m=>m.km<=st.radius);
   const future=withD.filter(m=>m.ld>=st.day);
@@ -279,7 +290,9 @@ function renderStatus(){
 }
 
 // ---------- map ----------
-const map=$('map');let proj=null;
+const map=$('map');let proj=null,mapSets={active:new Set(),today:new Set()};
+const mv={z:1,c:null};               // c: [lat,lng] when the user has panned/zoomed
+const resetView=()=>{mv.z=1;mv.c=null};
 function bounds(){
   const pts=[[st.lat,st.lng]];
   if(st.focus)pts.push([V[st.focus.v].lat,V[st.focus.v].lng]);
@@ -289,51 +302,99 @@ function bounds(){
   const sy=Math.max(la1-la0,minSpan)*1.35,sx=Math.max(lo1-lo0,minSpan)*1.35;
   return [cy,cx,sy,sx];
 }
+function frame(W,H){
+  let [cy,cx,sy,sx]=bounds();
+  const k0=Math.cos(cy*Math.PI/180),base=Math.min(W/(sx*k0),H/sy);
+  if(mv.c){cy=mv.c[0];cx=mv.c[1]}
+  const k=Math.cos(cy*Math.PI/180),sc=base*mv.z;
+  return {cy,cx,k,sc,P:(lat,lng)=>[W/2+(lng-cx)*k*sc,H/2-(lat-cy)*sc],inv:(x,y)=>[cy-(y-H/2)/sc,cx+(x-W/2)/(k*sc)]};
+}
+function prepLand(){for(const f of LAND.features){f.bb=f.geometry.coordinates.map(poly=>{let a=1e9,b=-1e9,c=1e9,d=-1e9;for(const [lo,la] of poly[0]){if(lo<a)a=lo;if(lo>b)b=lo;if(la<c)c=la;if(la>d)d=la}return [a,b,c,d]})}}
 function draw(){
   if(!DATA||!LAND)return;
   const W=map.clientWidth,H=map.clientHeight;if(!W||!H)return;
-  const [cy,cx,sy,sx]=bounds();const k=Math.cos(cy*Math.PI/180);
-  const sc=Math.min(W/(sx*k),H/sy);
-  const P=(lat,lng)=>[W/2+(lng-cx)*k*sc,H/2-(lat-cy)*sc];
-  proj={inv:(x,y)=>[cy-(y-H/2)/sc,cx+(x-W/2)/(k*sc)]};
-  const path=f=>f.geometry.coordinates.map(poly=>poly.map(r=>'M'+r.map(([lo,la])=>P(la,lo).map(n=>n.toFixed(1)).join(',')).join('L')+'Z').join('')).join('');
-  let s=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><defs><pattern id="mow" width="56" height="56" patternUnits="userSpaceOnUse"><rect width="28" height="56" fill="#0b3d2c"/><rect x="28" width="28" height="56" fill="#0d4231"/></pattern></defs><rect width="${W}" height="${H}" fill="url(#mow)"/>`;
-  s+=LAND.features.map(f=>`<path d="${path(f)}" fill="${['JP','KR','CN'].includes(f.properties.c)?'#1d6a4c':'#175a40'}" stroke="#7fb79c" stroke-width=".8" stroke-opacity=".6"/>`).join('');
-  const [ux,uy]=P(st.lat,st.lng);const rpx=st.radius/111*sc;
-  s+=`<circle cx="${ux}" cy="${uy}" r="${rpx}" fill="#ffd23f" fill-opacity=".08" stroke="#ffd23f" stroke-opacity=".7" stroke-dasharray="4 5"/>`;
-  const vw=DATA.matches.map(view);
-  const active=new Set(vw.filter(m=>m.ld>=st.day).map(m=>m.v));
-  const todayV=new Set(vw.filter(m=>m.ld===st.day).map(m=>m.v));
+  const F=frame(W,H),P=F.P;proj=F;
+  const [la1,lo0]=F.inv(0,0),[la0,lo1]=F.inv(W,H);
+  const r1=n=>n.toFixed(1);
+  let land='';
+  for(const f of LAND.features){f.geometry.coordinates.forEach((poly,i)=>{const b=f.bb[i];if(b[1]<lo0-1||b[0]>lo1+1||b[3]<la0-1||b[2]>la1+1)return;
+    land+='M'+poly[0].map(([lo,la])=>{const q=P(la,lo);return r1(q[0])+','+r1(q[1])}).join('L')+'Z'})}
+  let s=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><rect width="${W}" height="${H}" fill="#bcd9e8"/><path d="${land}" fill="#f2f5ec" stroke="#93a99c" stroke-width="1" stroke-linejoin="round"/>`;
+  const [ux,uy]=P(st.lat,st.lng);const rpx=st.radius/111*F.sc;
+  s+=`<circle cx="${ux}" cy="${uy}" r="${rpx}" fill="#0e4a35" fill-opacity=".07" stroke="#0e4a35" stroke-width="1.5" stroke-opacity=".75" stroke-dasharray="5 5"/>`;
+  const vis=[];
   for(const v of DATA.venues){const [x,y]=P(v.lat,v.lng);if(x<-10||y<-10||x>W+10||y>H+10)continue;
-    s+=todayV.has(v.id)?`<circle cx="${x}" cy="${y}" r="5" fill="#ffd23f" stroke="#0b3d2c" stroke-width="1.5"/>`:active.has(v.id)?`<circle cx="${x}" cy="${y}" r="3.6" fill="#f3f7f2"/>`:`<circle cx="${x}" cy="${y}" r="3" fill="none" stroke="#9fc4b2" stroke-width="1.2"/>`}
-  if(st.focus){const v=V[st.focus.v];const [fx,fy]=P(v.lat,v.lng);
-    s+=`<line class="route" x1="${ux}" y1="${uy}" x2="${fx}" y2="${fy}" stroke="#ffd23f" stroke-width="2.5"/><circle cx="${fx}" cy="${fy}" r="9" fill="none" stroke="#ffd23f" stroke-width="2.5"/>`;
-    const anchor=fx>W*.6?'end':'start',dx=anchor==='end'?-14:14;
-    s+=`<text x="${fx+dx}" y="${fy+5}" text-anchor="${anchor}" fill="#fff" font-size="14" font-weight="700">${esc(v.name)}</text>`;}
-  s+=`<g transform="translate(${ux},${uy})"><path d="M0 0 C-9 -12 -11 -16 -11 -21 A11 11 0 1 1 11 -21 C11 -16 9 -12 0 0Z" fill="#ffd23f" stroke="#0b3d2c" stroke-width="1.5"/><circle cy="-21" r="4" fill="#0b3d2c"/></g>`;
-  s+=`<g font-size="13" fill="#e6f0ea" transform="translate(${W-12},20)" text-anchor="end"><text>● 노란 점: 선택한 날 경기</text><text y="18">● 흰 점: 이후 경기 있음</text><text y="36">○ 빈 점: 시즌 종료</text></g></svg>`;
+    const t=mapSets.today.has(v.id),a=mapSets.active.has(v.id);vis.push([v,x,y,t,a]);
+    s+=t?`<circle cx="${x}" cy="${y}" r="6.5" fill="#ffd23f" stroke="#5c4600" stroke-width="2"/>`:a?`<circle cx="${x}" cy="${y}" r="5" fill="#0e4a35" stroke="#fff" stroke-width="1.8"/>`:`<circle cx="${x}" cy="${y}" r="4" fill="#fff" stroke="#6f7f77" stroke-width="1.6"/>`}
+  // labels: focus first, then other grounds with matches, skipping anything that would overlap
+  const boxes=[],tw=t=>[...t].reduce((n,c)=>n+(c.charCodeAt(0)>0x2e80?13:7.4),0);
+  const hit=b=>boxes.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]);
+  const lg=map.querySelector('.legend'),zm=map.querySelector('.zoom'),ht=$('hint'),mr=map.getBoundingClientRect();
+  for(const el of [lg,zm,ht]){if(!el)continue;const r=el.getBoundingClientRect();boxes.push([r.left-mr.left-4,r.top-mr.top-4,r.right-mr.left+4,r.bottom-mr.top+4])}
+  boxes.push([ux-14,uy-36,ux+14,uy+2]);
+  let focusTxt='';
+  if(st.focus){const v=V[st.focus.v];const [fx,fy]=P(v.lat,v.lng);const w=tw(v.name)*15/13;
+    s+=`<line class="route" x1="${ux}" y1="${uy}" x2="${fx}" y2="${fy}" stroke="#c2410c" stroke-width="3"/><circle cx="${fx}" cy="${fy}" r="11" fill="none" stroke="#c2410c" stroke-width="3"/>`;
+    let x=fx+16,anchor='start';if(x+w>W-8||hit([x,fy-12,x+w,fy+6])){x=fx-16;anchor='end'}
+    const b=anchor==='start'?[x,fy-12,x+w,fy+6]:[x-w,fy-12,x,fy+6];boxes.push(b);
+    focusTxt=`<text x="${x}" y="${fy+5}" text-anchor="${anchor}" font-size="15" font-weight="700">${esc(v.name)}</text>`;}
+  const named=vis.filter(q=>(q[3]||q[4])&&!(st.focus&&q[0].id===st.focus.v)).sort((p,q)=>q[3]-p[3]);
+  if(named.length<=40){for(const [v,x,y] of named){const w=tw(v.name),b=[x+8,y-10,x+10+w,y+6];
+      if(b[2]>W-4||b[1]<2||b[3]>H-2||hit(b))continue;boxes.push(b);s+=`<text x="${x+9}" y="${y+4}" font-size="13" font-weight="500">${esc(v.name)}</text>`}}
+  s+=focusTxt;
+  s+=`<g transform="translate(${ux},${uy})"><path d="M0 0 C-9 -12 -11 -16 -11 -21 A11 11 0 1 1 11 -21 C11 -16 9 -12 0 0Z" fill="#ffd23f" stroke="#10231a" stroke-width="2"/><circle cy="-21" r="4" fill="#10231a"/></g></svg>`;
   map.querySelector('svg')?.remove();map.insertAdjacentHTML('afterbegin',s);
 }
-const ro=new ResizeObserver(draw);ro.observe(map);
-map.addEventListener('click',e=>{if(!proj)return;const r=map.getBoundingClientRect();const [la,lo]=proj.inv(e.clientX-r.left,e.clientY-r.top);st.lat=la;st.lng=lo;st.place='지도에서 고른 위치';setTz(nearestVenueTz());syncCity();$('msg').textContent='';save();render()});
+const ro=new ResizeObserver(()=>draw());ro.observe(map);
+// zoom keeping a screen point fixed
+function zoomAt(f,x,y){const W=map.clientWidth,H=map.clientHeight;if(!proj)return;
+  const nz=Math.min(60,Math.max(.12,mv.z*f)),[la,lo]=proj.inv(x,y),sc2=proj.sc*nz/mv.z;
+  mv.z=nz;mv.c=[la+(y-H/2)/sc2,lo-(x-W/2)/(proj.k*sc2)];draw()}
+$('zin').addEventListener('click',e=>{e.stopPropagation();zoomAt(1.6,map.clientWidth/2,map.clientHeight/2)});
+$('zout').addEventListener('click',e=>{e.stopPropagation();zoomAt(1/1.6,map.clientWidth/2,map.clientHeight/2)});
+$('zreset').addEventListener('click',e=>{e.stopPropagation();resetView();draw()});
+map.addEventListener('wheel',e=>{if(!(e.ctrlKey||e.metaKey))return;e.preventDefault();const r=map.getBoundingClientRect();zoomAt(Math.exp(-e.deltaY*.01),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+// drag to pan, pinch to zoom, tap to set location
+const ptrs=new Map();let gest=null;
+const svgEl=()=>map.querySelector('svg');
+map.addEventListener('pointerdown',e=>{if(e.target.closest('.zoom'))return;map.setPointerCapture(e.pointerId);
+  const r=map.getBoundingClientRect();ptrs.set(e.pointerId,[e.clientX-r.left,e.clientY-r.top]);
+  const pts=[...ptrs.values()];
+  if(pts.length===1)gest={kind:'tap',x0:pts[0][0],y0:pts[0][1],tx:0,ty:0,s:1};
+  else if(pts.length===2){const [a,b]=pts;gest={kind:'pinch',d0:Math.hypot(a[0]-b[0],a[1]-b[1]),m0:[(a[0]+b[0])/2,(a[1]+b[1])/2],tx:0,ty:0,s:1}}});
+map.addEventListener('pointermove',e=>{if(!gest||!ptrs.has(e.pointerId))return;const r=map.getBoundingClientRect();ptrs.set(e.pointerId,[e.clientX-r.left,e.clientY-r.top]);
+  const pts=[...ptrs.values()],el=svgEl();if(!el)return;
+  if(gest.kind!=='pinch'&&pts.length===1){const dx=pts[0][0]-gest.x0,dy=pts[0][1]-gest.y0;
+    if(gest.kind==='tap'&&Math.hypot(dx,dy)>6){gest.kind='pan';map.classList.add('drag')}
+    if(gest.kind==='pan'){gest.tx=dx;gest.ty=dy;el.style.transform=`translate(${dx}px,${dy}px)`}}
+  else if(gest.kind==='pinch'&&pts.length===2){const [a,b]=pts,d=Math.hypot(a[0]-b[0],a[1]-b[1]),m=[(a[0]+b[0])/2,(a[1]+b[1])/2];
+    gest.s=Math.min(8,Math.max(.15,d/gest.d0));gest.tx=m[0]-gest.m0[0]*gest.s;gest.ty=m[1]-gest.m0[1]*gest.s;
+    el.style.transform=`translate(${gest.tx}px,${gest.ty}px) scale(${gest.s})`}});
+function endGesture(e){if(!ptrs.has(e.pointerId))return;ptrs.delete(e.pointerId);if(!gest)return;
+  const W=map.clientWidth,H=map.clientHeight,g=gest;
+  if(g.kind==='tap'&&e.type==='pointerup'&&proj){gest=null;const [la,lo]=proj.inv(g.x0,g.y0);st.lat=la;st.lng=lo;st.place='지도에서 고른 위치';resetView();setTz(nearestVenueTz());syncCity();$('msg').textContent='';save();render();return}
+  if(g.kind==='pan'||g.kind==='pinch'){if(ptrs.size&&g.kind==='pinch')return; // wait for the last finger
+    const s=g.kind==='pinch'?g.s:1,c=proj.inv((W/2-g.tx)/s,(H/2-g.ty)/s);mv.z=Math.min(60,Math.max(.12,mv.z*s));mv.c=c;draw()}
+  map.classList.remove('drag');gest=ptrs.size?gest:null}
+map.addEventListener('pointerup',endGesture);map.addEventListener('pointercancel',e=>{if(gest&&gest.kind==='tap')gest=null;endGesture(e)});
 
 $('country').addEventListener('change',e=>{fillCities(e.target.value);const i=CITIES.findIndex(c=>c[3]===e.target.value);$('city').value=String(i);setCity(i)});
 $('city').addEventListener('change',e=>{if(e.target.value!=='x')setCity(+e.target.value)});
-$('radius').addEventListener('change',e=>{st.radius=+e.target.value;save();render()});
-$('day').addEventListener('change',e=>{if(e.target.value){st.day=e.target.value;st.dayAuto=st.day===todayIn(st.tz);render()}});
+$('radius').addEventListener('change',e=>{st.radius=+e.target.value;resetView();save();render()});
+$('day').addEventListener('change',e=>{if(e.target.value){st.day=e.target.value;st.dayAuto=st.day===todayIn(st.tz);resetView();render()}});
 $('gps').addEventListener('click',()=>{
   const fail=()=>{$('msg').textContent='위치를 가져오지 못했어요. 브라우저의 위치 권한을 확인하거나, 도시를 고르거나 지도를 눌러 주세요.'};
   if(!navigator.geolocation)return fail();
   $('msg').textContent='위치를 확인하는 중…';
   const t=setTimeout(fail,8000);
-  try{navigator.geolocation.getCurrentPosition(p=>{clearTimeout(t);st.lat=p.coords.latitude;st.lng=p.coords.longitude;st.place='내 위치';setTz(deviceTz());syncCity();$('msg').textContent='';save();render()},()=>{clearTimeout(t);fail()},{timeout:7000,maximumAge:600000})}catch(e){clearTimeout(t);fail()}
+  try{navigator.geolocation.getCurrentPosition(p=>{clearTimeout(t);st.lat=p.coords.latitude;st.lng=p.coords.longitude;st.place='내 위치';setTz(deviceTz());resetView();syncCity();$('msg').textContent='';save();render()},()=>{clearTimeout(t);fail()},{timeout:7000,maximumAge:600000})}catch(e){clearTimeout(t);fail()}
 });
 
 syncCity();
 try{navigator.permissions?.query({name:'geolocation'}).then(p=>{if(p.state==='granted')$('gps').click()}).catch(()=>{})}catch(e){}
 $('answer').innerHTML='<h2>경기 일정을 불러오는 중…</h2>';
 Promise.all([fetch('fixtures.json').then(r=>r.json()),fetch('land.json').then(r=>r.json())]).then(([d,l])=>{
-  DATA=d;LAND=l;for(const v of d.venues)V[v.id]=v;
+  DATA=d;LAND=l;prepLand();for(const v of d.venues)V[v.id]=v;
   $('asof').textContent=`데이터 기준일 ${fmtD(d.asof)} · 앞으로 열릴 경기 ${d.matches.length.toLocaleString()}개 · 경기장 ${d.venues.length}곳`;
   render();
 }).catch(()=>{$('answer').innerHTML='<h2>경기 일정을 불러오지 못했어요</h2><p class="meta">페이지를 새로고침해 주세요.</p>'});

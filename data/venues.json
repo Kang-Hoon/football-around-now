@@ -1,4 +1,268 @@
 {
+ "afc:Ahmad bin Ali Stadium": {
+  "name": "Ahmad bin Ali Stadium",
+  "city": "Al Rayyan",
+  "lat": 25.329,
+  "lng": 51.342,
+  "country": "QA",
+  "tz": "Asia/Qatar"
+ },
+ "afc:Al Bayt Stadium": {
+  "name": "Al Bayt Stadium",
+  "city": "Al Khor",
+  "lat": 25.652,
+  "lng": 51.487,
+  "country": "QA",
+  "tz": "Asia/Qatar"
+ },
+ "afc:Al Nahyan Stadium": {
+  "name": "Al Nahyan Stadium",
+  "city": "Abu Dhabi",
+  "lat": 24.452,
+  "lng": 54.392,
+  "country": "AE",
+  "tz": "Asia/Dubai"
+ },
+ "afc:Al-Awwal Park": {
+  "name": "Al-Awwal Park",
+  "city": "Riyadh",
+  "lat": 24.727,
+  "lng": 46.686,
+  "country": "SA",
+  "tz": "Asia/Riyadh"
+ },
+ "afc:Al-Zawraa Stadium": {
+  "name": "Al-Zawraa Stadium",
+  "city": "Baghdad",
+  "lat": 33.32,
+  "lng": 44.38,
+  "country": "IQ",
+  "tz": "Asia/Baghdad"
+ },
+ "afc:Amman International Stadium": {
+  "name": "Amman International Stadium",
+  "city": "Amman",
+  "lat": 31.985,
+  "lng": 35.91,
+  "country": "JO",
+  "tz": "Asia/Amman"
+ },
+ "afc:Arkadag Stadium": {
+  "name": "Arkadag Stadium",
+  "city": "Arkadag",
+  "lat": 37.87,
+  "lng": 58.13,
+  "country": "TM",
+  "tz": "Asia/Ashgabat"
+ },
+ "afc:BG Stadium": {
+  "name": "BG Stadium",
+  "city": "Pathum Thani",
+  "lat": 14.036,
+  "lng": 100.668,
+  "country": "TH",
+  "tz": "Asia/Bangkok"
+ },
+ "afc:Bahrain National Stadium": {
+  "name": "Bahrain National Stadium",
+  "city": "Riffa",
+  "lat": 26.153,
+  "lng": 50.548,
+  "country": "BH",
+  "tz": "Asia/Bahrain"
+ },
+ "afc:Basra International Stadium": {
+  "name": "Basra International Stadium",
+  "city": "Basra",
+  "lat": 30.43,
+  "lng": 47.77,
+  "country": "IQ",
+  "tz": "Asia/Baghdad"
+ },
+ "afc:Chang Arena": {
+  "name": "Chang Arena",
+  "city": "Buriram",
+  "lat": 14.966,
+  "lng": 103.091,
+  "country": "TH",
+  "tz": "Asia/Bangkok"
+ },
+ "afc:Dragon Solar Park": {
+  "name": "Dragon Solar Park",
+  "city": "Ratchaburi",
+  "lat": 13.547,
+  "lng": 99.813,
+  "country": "TH",
+  "tz": "Asia/Bangkok"
+ },
+ "afc:Hazza Bin Zayed Stadium": {
+  "name": "Hazza Bin Zayed Stadium",
+  "city": "Al Ain",
+  "lat": 24.248,
+  "lng": 55.718,
+  "country": "AE",
+  "tz": "Asia/Dubai"
+ },
+ "afc:Hindmarsh Stadium": {
+  "name": "Hindmarsh Stadium",
+  "city": "Adelaide",
+  "lat": -34.907,
+  "lng": 138.57,
+  "country": "AU",
+  "tz": "Australia/Adelaide"
+ },
+ "afc:Hisor Central Stadium": {
+  "name": "Hisor Central Stadium",
+  "city": "Hisor",
+  "lat": 38.525,
+  "lng": 68.55,
+  "country": "TJ",
+  "tz": "Asia/Dushanbe"
+ },
+ "afc:Háng Day Stadium": {
+  "name": "Háng Day Stadium",
+  "city": "Hanoi",
+  "lat": 21.02,
+  "lng": 105.838,
+  "country": "VN",
+  "tz": "Asia/Ho_Chi_Minh"
+ },
+ "afc:Istiqlol Stadium": {
+  "name": "Istiqlol Stadium",
+  "city": "Fergana",
+  "lat": 40.383,
+  "lng": 71.783,
+  "country": "UZ",
+  "tz": "Asia/Tashkent"
+ },
+ "afc:Jalan Besar Stadium": {
+  "name": "Jalan Besar Stadium",
+  "city": "Singapore",
+  "lat": 1.31,
+  "lng": 103.86,
+  "country": "SG",
+  "tz": "Asia/Singapore"
+ },
+ "afc:Jassim Bin Hamad Stadium": {
+  "name": "Jassim Bin Hamad Stadium",
+  "city": "Doha",
+  "lat": 25.268,
+  "lng": 51.484,
+  "country": "QA",
+  "tz": "Asia/Qatar"
+ },
+ "afc:King Abdullah Sports City": {
+  "name": "King Abdullah Sports City",
+  "city": "Jeddah",
+  "lat": 21.763,
+  "lng": 39.164,
+  "country": "SA",
+  "tz": "Asia/Riyadh"
+ },
+ "afc:Kingdom Arena": {
+  "name": "Kingdom Arena",
+  "city": "Riyadh",
+  "lat": 24.766,
+  "lng": 46.603,
+  "country": "SA",
+  "tz": "Asia/Riyadh"
+ },
+ "afc:Kunshan Olympic Sports Center": {
+  "name": "Kunshan Olympic Sports Center",
+  "city": "Kunshan",
+  "lat": 31.35,
+  "lng": 120.97,
+  "country": "CN",
+  "tz": "Asia/Shanghai"
+ },
+ "afc:McDonald Jones Stadium": {
+  "name": "McDonald Jones Stadium",
+  "city": "Newcastle (NSW)",
+  "lat": -32.919,
+  "lng": 151.727,
+  "country": "AU",
+  "tz": "Australia/Sydney"
+ },
+ "afc:Mong Kok Stadium": {
+  "name": "Mong Kok Stadium",
+  "city": "Hong Kong",
+  "lat": 22.322,
+  "lng": 114.17,
+  "country": "HK",
+  "tz": "Asia/Hong_Kong"
+ },
+ "afc:Morodok Techo National Stadium": {
+  "name": "Morodok Techo National Stadium",
+  "city": "Phnom Penh",
+  "lat": 11.595,
+  "lng": 104.89,
+  "country": "KH",
+  "tz": "Asia/Phnom_Penh"
+ },
+ "afc:Pakhtakor Markaziy Stadium": {
+  "name": "Pakhtakor Markaziy Stadium",
+  "city": "Tashkent",
+  "lat": 41.315,
+  "lng": 69.261,
+  "country": "UZ",
+  "tz": "Asia/Tashkent"
+ },
+ "afc:Prince Abdullah Al-Faisal Stadium": {
+  "name": "Prince Abdullah Al-Faisal Stadium",
+  "city": "Jeddah",
+  "lat": 21.527,
+  "lng": 39.205,
+  "country": "SA",
+  "tz": "Asia/Riyadh"
+ },
+ "afc:Prince Mohammed Bin Fahd Stadium": {
+  "name": "Prince Mohammed Bin Fahd Stadium",
+  "city": "Dammam",
+  "lat": 26.412,
+  "lng": 50.088,
+  "country": "SA",
+  "tz": "Asia/Riyadh"
+ },
+ "afc:Rashid Stadium": {
+  "name": "Rashid Stadium",
+  "city": "Dubai",
+  "lat": 25.285,
+  "lng": 55.357,
+  "country": "AE",
+  "tz": "Asia/Dubai"
+ },
+ "afc:Sultan Ibrahim Stadium": {
+  "name": "Sultan Ibrahim Stadium",
+  "city": "Iskandar Puteri",
+  "lat": 1.4237,
+  "lng": 103.628,
+  "country": "MY",
+  "tz": "Asia/Kuala_Lumpur"
+ },
+ "afc:Sultan Qaboos Sports Complex": {
+  "name": "Sultan Qaboos Sports Complex",
+  "city": "Muscat",
+  "lat": 23.58,
+  "lng": 58.39,
+  "country": "OM",
+  "tz": "Asia/Muscat"
+ },
+ "afc:Thani bin Jassim Stadium": {
+  "name": "Thani bin Jassim Stadium",
+  "city": "Al Rayyan",
+  "lat": 25.334,
+  "lng": 51.463,
+  "country": "QA",
+  "tz": "Asia/Qatar"
+ },
+ "afc:Zabeel Stadium": {
+  "name": "Zabeel Stadium",
+  "city": "Dubai",
+  "lat": 25.242,
+  "lng": 55.315,
+  "country": "AE",
+  "tz": "Asia/Dubai"
+ },
  "cn:cl10": {
   "name": "창춘 야타이 홈구장",
   "city": "창춘",
@@ -109,7 +373,8 @@
   "city": "상하이",
   "lat": 31.2025,
   "lng": 121.57,
-  "country": "CN"
+  "country": "CN",
+  "tz": "Asia/Shanghai"
  },
  "cn:csl1": {
   "name": "상하이 체육장",
@@ -172,7 +437,8 @@
   "city": "베이징",
   "lat": 39.9295,
   "lng": 116.441,
-  "country": "CN"
+  "country": "CN",
+  "tz": "Asia/Shanghai"
  },
  "cn:csl4": {
   "name": "지난 올림픽 스포츠센터",
@@ -1782,7 +2048,8 @@
   "city": "교토 가메오카",
   "lat": 35.01694,
   "lng": 135.58472,
-  "country": "JP"
+  "country": "JP",
+  "tz": "Asia/Tokyo"
  },
  "jp:サンスタ": {
   "name": "선스타 (아오모리)",
@@ -1824,7 +2091,8 @@
   "city": "고베",
   "lat": 34.65671,
   "lng": 135.16896,
-  "country": "JP"
+  "country": "JP",
+  "tz": "Asia/Tokyo"
  },
  "jp:ハコスポ": {
   "name": "하코다테 스포츠 (지구스타디움)",
@@ -1859,7 +2127,8 @@
   "city": "오사카 스이타",
   "lat": 34.80271,
   "lng": 135.5381,
-  "country": "JP"
+  "country": "JP",
+  "tz": "Asia/Tokyo"
  },
  "jp:パロ瑞穂": {
   "name": "파로마 미즈호 스타디움",
@@ -1936,7 +2205,8 @@
   "city": "이바라키 가시마",
   "lat": 35.99174,
   "lng": 140.64053,
-  "country": "JP"
+  "country": "JP",
+  "tz": "Asia/Tokyo"
  },
  "jp:ヤジン": {
   "name": "야진 스타디움",
@@ -2006,7 +2276,8 @@
   "city": "지바 가시와",
   "lat": 35.84848,
   "lng": 139.97517,
-  "country": "JP"
+  "country": "JP",
+  "tz": "Asia/Tokyo"
  },
  "jp:保土ケ谷": {
   "name": "호도가야 공원 축구장",
@@ -2279,7 +2550,8 @@
   "city": "도쿄 마치다",
   "lat": 35.5925,
   "lng": 139.43903,
-  "country": "JP"
+  "country": "JP",
+  "tz": "Asia/Tokyo"
  },
  "jp:ＪＦＥス": {
   "name": "JFE 하레노쿠니 스타디움",
@@ -2412,7 +2684,8 @@
   "city": "대전 유성",
   "lat": 36.3653,
   "lng": 127.325,
-  "country": "KR"
+  "country": "KR",
+  "tz": "Asia/Seoul"
  },
  "kr:목동 종합 운동장": {
   "name": "목동종합운동장",
@@ -2440,7 +2713,8 @@
   "city": "서울 마포",
   "lat": 37.5683,
   "lng": 126.8972,
-  "country": "KR"
+  "country": "KR",
+  "tz": "Asia/Seoul"
  },
  "kr:수원월드컵": {
   "name": "수원월드컵경기장",
@@ -2503,7 +2777,8 @@
   "city": "전북 전주",
   "lat": 35.8683,
   "lng": 127.0646,
-  "country": "KR"
+  "country": "KR",
+  "tz": "Asia/Seoul"
  },
  "kr:제주 월드컵 경기장": {
   "name": "제주월드컵경기장",
@@ -2552,7 +2827,8 @@
   "city": "경북 포항",
   "lat": 35.9969,
   "lng": 129.3843,
-  "country": "KR"
+  "country": "KR",
+  "tz": "Asia/Seoul"
  },
  "kr:화성종합": {
   "name": "화성종합경기타운",

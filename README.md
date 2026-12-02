@@ -20,6 +20,7 @@
 | 분데스리가·2. 분데스리가·3. 리가 | [OpenLigaDB](https://www.openligadb.de/) | 경기장은 홈팀 홈구장 기준 |
 | 리그 1·리그 2 | ESPN scoreboard API | |
 | 리그 3 (프랑스 3부, 2026/27 신설) | [FFF 공식 일정표 PDF](https://s3.eu-west-3.amazonaws.com/ligue1.image/cms/Calendrier_LIGUE_3_2026_2027_3f0f0527a5.pdf) → `data/ligue3_2026.json` | 라운드 예정일만 있음. FFF 사이트가 자동 접속을 막아서 새 일정이 나오면 손으로 갱신 |
+| AFC 챔피언스리그 엘리트·투 | ESPN scoreboard API | 경기장별 현지 시간대(`venues.json`의 `tz`) 사용. 새 경기장은 `teams.json`의 `afc_venue`에 추가 |
 | 중국 슈퍼리그·갑급리그 | 위키백과 (연고지) | 시즌 종료, 홈구장만 표시 |
 | K3·K4, 일본 지역리그(5부) | — | 공개 일정 데이터 없음 |
 

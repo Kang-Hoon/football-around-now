@@ -82,7 +82,7 @@ footer p{margin:0 0 6px;max-width:70em}
   <div class="wrap hero">
     <div>
       <h1>오늘, 내 근처<br>축구 경기</h1>
-      <p class="sub">한국·일본·중국·잉글랜드·웨일스·스코틀랜드·독일·프랑스 리그 일정에서 내 위치와 가까운 경기를 찾아요. 오늘 경기가 없으면 가장 가까운 경기장의 다음 경기를 알려드려요.</p>
+      <p class="sub">한국·일본·중국과 유럽 주요 리그, AFC 챔피언스리그 일정에서 내 위치와 가까운 경기를 찾아요. 오늘 경기가 없으면 가장 가까운 경기장의 다음 경기를 알려드려요.</p>
       <div class="ctrl">
         <label>국가<select id="country"></select></label>
         <label>도시<select id="city"></select></label>
@@ -115,14 +115,14 @@ footer p{margin:0 0 6px;max-width:70em}
 <footer class="band">
   <div class="wrap">
     <p id="asof"></p>
-    <p>출처: J리그 데이터사이트(data.j-league.or.jp), JFL 공식(jfl.or.jp), K리그 공식(kleague.com), ESPN(잉글랜드 1~4부, 스코틀랜드 1부), 웨일스축구협회(faw.cymru, 웨일스 1부), OpenLigaDB(독일 1~3부), ESPN(프랑스 1~2부), 프랑스축구협회 공식 일정표(프랑스 3부), 위키백과(중국 리그 연고지, 경기장 좌표). 경기장 좌표는 위키백과 기준이고 일부는 근사치예요. 시간은 경기장 현지 시간이에요. 유럽 경기는 한국 시간도 함께 보여드려요. 독일·프랑스 3부 경기장은 홈팀 홈구장 기준이에요. 프랑스 리그 3는 라운드 예정일만 나와 있어서 실제 경기일이 하루 이틀 다를 수 있어요.</p>
+    <p>출처: J리그 데이터사이트(data.j-league.or.jp), JFL 공식(jfl.or.jp), K리그 공식(kleague.com), ESPN(잉글랜드 1~4부, 스코틀랜드 1부), 웨일스축구협회(faw.cymru, 웨일스 1부), OpenLigaDB(독일 1~3부), ESPN(프랑스 1~2부, AFC 챔피언스리그 엘리트·투), 프랑스축구협회 공식 일정표(프랑스 3부), 위키백과(중국 리그 연고지, 경기장 좌표). 경기장 좌표는 위키백과 기준이고 일부는 근사치예요. 시간은 경기장 현지 시간이에요. 유럽 경기는 한국 시간도 함께 보여드려요. 독일·프랑스 3부 경기장은 홈팀 홈구장 기준이에요. 프랑스 리그 3는 라운드 예정일만 나와 있어서 실제 경기일이 하루 이틀 다를 수 있어요.</p>
     <p>K3·K4리그, 일본 5부(지역리그), 중국 슈퍼리그·갑급리그는 2026 시즌이 끝났고 다음 시즌 경기 일정이 아직 발표되지 않았어요. 일정이 미정인 JFL 경기는 예정일 중 첫날로 표시했어요.</p>
   </div>
 </footer>
 
 <script>
 {
-const LG={J1:['J1리그','#d7282f'],J2:['J2리그','#1f6fd1'],J3:['J3리그','#0f8a5f'],JFL:['JFL','#7b4bc4'],K1:['K리그1','#0b2e6b'],K2:['K리그2','#2a8bb0'],CSL:['중국 슈퍼리그','#b8860b'],CL1:['중국 갑급리그','#8a6d3b'],E1:['프리미어리그','#3d195b'],E2:['챔피언십','#1d4e89'],E3:['리그 원','#c8102e'],E4:['리그 투','#00857c'],SC1:['스코틀랜드 프리미어십','#005eb8'],WA1:['컴리 프리미어','#c8102e'],DE1:['분데스리가','#d20515'],DE2:['2. 분데스리가','#5b5b5b'],DE3:['3. 리가','#0b6e4f'],FR1:['리그 1','#091c3e'],FR2:['리그 2','#e2001a'],FR3:['리그 3','#1f8a70']};
+const LG={J1:['J1리그','#d7282f'],J2:['J2리그','#1f6fd1'],J3:['J3리그','#0f8a5f'],JFL:['JFL','#7b4bc4'],K1:['K리그1','#0b2e6b'],K2:['K리그2','#2a8bb0'],CSL:['중국 슈퍼리그','#b8860b'],CL1:['중국 갑급리그','#8a6d3b'],E1:['프리미어리그','#3d195b'],E2:['챔피언십','#1d4e89'],E3:['리그 원','#c8102e'],E4:['리그 투','#00857c'],SC1:['스코틀랜드 프리미어십','#005eb8'],WA1:['컴리 프리미어','#c8102e'],DE1:['분데스리가','#d20515'],DE2:['2. 분데스리가','#5b5b5b'],DE3:['3. 리가','#0b6e4f'],FR1:['리그 1','#091c3e'],FR2:['리그 2','#e2001a'],FR3:['리그 3','#1f8a70'],ACLE:['AFC 챔피언스리그 엘리트','#0a2b6e'],ACL2:['AFC 챔피언스리그 투','#5c2d91']};
 const COUNTRIES=[['KR','한국'],['JP','일본'],['CN','중국'],['EN','잉글랜드'],['WA','웨일스'],['SC','스코틀랜드'],['DE','독일'],['FR','프랑스']];
 const CITIES=[
   ['서울',37.5665,126.978,'KR'],['인천',37.4563,126.7052,'KR'],['수원',37.2636,127.0286,'KR'],['천안',36.8151,127.1139,'KR'],['대전',36.3504,127.3845,'KR'],['대구',35.8714,128.6014,'KR'],['광주',35.1595,126.8526,'KR'],['전주',35.8242,127.148,'KR'],['부산',35.1796,129.0756,'KR'],['울산',35.5384,129.3114,'KR'],['강릉',37.7519,128.8761,'KR'],['제주',33.4996,126.5312,'KR'],
@@ -176,13 +176,13 @@ function compute(){
   return {today,near,nextNearest,closestOff,soon,end};
 }
 
-const kst=m=>{if(!m.utc)return '';const d=new Date(m.utc);const k=new Date(d.getTime()+9*3600e3);const kd=k.toISOString().slice(0,10),kt=k.toISOString().slice(11,16);return '한국 '+kt+(kd!==m.d?(kd>m.d?' (+1일)':' (-1일)'):'')};
+const kst=m=>{if(!m.utc)return '';const d=new Date(m.utc);const k=new Date(d.getTime()+9*3600e3);const kd=k.toISOString().slice(0,10),kt=k.toISOString().slice(11,16);if(kt===m.t&&kd===m.d)return '';return '한국 '+kt+(kd!==m.d?(kd>m.d?' (+1일)':' (-1일)'):'')};
 function matchBlock(m,showDate){
   const v=V[m.v];
   return `<div class="big"><div><div class="time">${esc(m.t||'미정')}</div>${showDate?`<div class="date">${esc(m.approx||fmtD(m.d))}</div>`:''}</div>
   <div><div>${chip(m.lg)}<span class="km">${kmTxt(m.km)}</span></div>
   <div class="teams">${esc(m.h)}<span class="vs">vs</span>${esc(m.a)}</div>
-  <div class="meta">${esc(v.name)}${m.vt?' (경기장 미정, 홈구장 기준)':''} · ${esc(v.city)} · ${esc(m.r)}${m.utc?' · 현지 시간 기준, '+esc(kst(m)):''}</div></div></div>`;
+  <div class="meta">${esc(v.name)}${m.vt?' (경기장 미정, 홈구장 기준)':''} · ${esc(v.city)} · ${esc(m.r)}${kst(m)?' · 현지 시간 기준, '+esc(kst(m)):''}</div></div></div>`;
 }
 
 function render(){
@@ -213,7 +213,7 @@ function render(){
     $('list').innerHTML=`<div class="empty">이 기간에는 반경 안에 경기가 없어요. 반경을 넓히거나 위치를 바꿔 보세요.${R.nextNearest?' 가장 가까운 다음 경기는 '+esc(fmtD(R.nextNearest.d))+' '+esc(V[R.nextNearest.v].name)+'에서 열려요.':''}</div>`;
   }else{
     const g={};for(const m of R.soon)(g[m.d]=g[m.d]||[]).push(m);
-    $('list').innerHTML=Object.entries(g).map(([d,ms])=>`<div class="day"><h3>${esc(fmtD(d))}${d===st.day?' · 선택한 날':''}</h3>${ms.map(m=>`<div class="row${d===st.day?' today':''}"><div class="t">${esc(m.t||'미정')}</div><div><div>${chip(m.lg)}<b>${esc(m.h)}</b><span class="vs">vs</span><b>${esc(m.a)}</b></div><div class="v">${esc(V[m.v].name)}${m.vt?' (경기장 미정)':''} · ${esc(V[m.v].city)}${m.approx?' · 예정일 '+esc(m.approx):''}${m.utc?' · '+esc(kst(m)):''}</div></div><div class="km">${kmTxt(m.km)}</div></div>`).join('')}</div>`).join('');
+    $('list').innerHTML=Object.entries(g).map(([d,ms])=>`<div class="day"><h3>${esc(fmtD(d))}${d===st.day?' · 선택한 날':''}</h3>${ms.map(m=>`<div class="row${d===st.day?' today':''}"><div class="t">${esc(m.t||'미정')}</div><div><div>${chip(m.lg)}<b>${esc(m.h)}</b><span class="vs">vs</span><b>${esc(m.a)}</b></div><div class="v">${esc(V[m.v].name)}${m.vt?' (경기장 미정)':''} · ${esc(V[m.v].city)}${m.approx?' · 예정일 '+esc(m.approx):''}${kst(m)?' · '+esc(kst(m)):''}</div></div><div class="km">${kmTxt(m.km)}</div></div>`).join('')}</div>`).join('');
   }
   renderStatus();
   draw();
@@ -222,6 +222,8 @@ function render(){
 function renderStatus(){
   const first=lg=>DATA.matches.filter(m=>m.lg===lg&&m.d>=st.day)[0];
   const rows=[
+    ['ACLE','AFC 챔피언스리그 엘리트','리그 스테이지 진행 중, 2월 16일 종료. 16강 이후 대진은 확정되면 반영'],
+    ['ACL2','AFC 챔피언스리그 투','조별리그 12월 9일 종료. 16강 이후 대진은 확정되면 반영'],
     ['J1','J1리그 (일본 1부)','2026/27 시즌 진행 중. 12월 19일 이후 휴식기, 2월 13일 재개'],
     ['J2','J2리그 (일본 2부)','2026/27 시즌 진행 중. 겨울 휴식 후 2월 20일 재개'],
     ['J3','J3리그 (일본 3부)','2026/27 시즌 진행 중. 겨울 휴식 후 2월 20일 재개'],

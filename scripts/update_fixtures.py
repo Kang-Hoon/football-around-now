@@ -183,8 +183,11 @@ def scrape_kleague():
     return out
 
 
-ESPN_LEAGUES = [("eng.1", "E1"), ("eng.2", "E2"), ("eng.3", "E3"), ("eng.4", "E4"), ("sco.1", "SC1"), ("fra.1", "FR1"), ("fra.2", "FR2")]
+ESPN_LEAGUES = [("eng.1", "E1"), ("eng.2", "E2"), ("eng.3", "E3"), ("eng.4", "E4"), ("sco.1", "SC1"), ("fra.1", "FR1"), ("fra.2", "FR2"),
+                ("afc.champions", "ACLE"), ("afc.cup", "ACL2")]
 ESPN_VENUES = {"SC1": ("sc:", "sc_home"), "FR1": ("fr:", "fr_home"), "FR2": ("fr:", "fr_home")}  # default: ("en:", "en_home")
+ESPN_TZ = {"FR1": "Europe/Paris", "FR2": "Europe/Paris"}  # default Europe/London; AFC uses each venue's tz
+ESPN_ROUND = {"ACLE": "리그 스테이지", "ACL2": "조별리그"}
 ENG_DAYS = 200  # ESPN's scoreboard only answers one date per request
 
 
@@ -203,7 +206,6 @@ def scrape_espn():
     from concurrent.futures import ThreadPoolExecutor
     from zoneinfo import ZoneInfo
 
-    london = ZoneInfo("Europe/London")
     days = [TODAY + dt.timedelta(days=i) for i in range(-1, ENG_DAYS)]
     jobs = [(slug, lg, d) for slug, lg in ESPN_LEAGUES for d in days]
     with ThreadPoolExecutor(8) as ex:
@@ -217,21 +219,32 @@ def scrape_espn():
             comp = e["competitions"][0]
             if comp.get("status", {}).get("type", {}).get("name") in ("STATUS_POSTPONED", "STATUS_CANCELED"):
                 continue
-            utc = dt.datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
-            local = utc.astimezone(london)
-            if local.date() < TODAY:
-                continue
             side = {c["homeAway"]: c["team"]["displayName"] for c in comp["competitors"]}
             vname = comp.get("venue", {}).get("fullName", "")
-            prefix, home_key = ESPN_VENUES.get(lg, ("en:", "en_home"))
-            vid, tbd = prefix + vname, False
-            if vid not in VENUES:
-                vid, tbd = TEAMS[home_key].get(side["home"]), True
-                warn(f"unknown {lg} venue {vname!r} (home {side['home']}); using home ground")
+            tbd = False
+            if lg.startswith("ACL"):
+                vid = TEAMS["afc_venue"].get(vname)
                 if not vid:
+                    warn(f"unknown {lg} venue {vname!r} ({e['name']}); add it to data/venues.json + teams.json afc_venue")
                     continue
-            out.append(dict(lg=lg, d=local.date().isoformat(), t=local.strftime("%H:%M"), h=side["home"], a=side["away"],
-                            v=vid, r=(comp.get("notes") or [{}])[0].get("headline") or "정규리그", vt=tbd,
+                names = TEAMS["afc_names"]
+                home, away = names.get(side["home"], side["home"]), names.get(side["away"], side["away"])
+            else:
+                prefix, home_key = ESPN_VENUES.get(lg, ("en:", "en_home"))
+                vid = prefix + vname
+                if vid not in VENUES:
+                    vid, tbd = TEAMS[home_key].get(side["home"]), True
+                    warn(f"unknown {lg} venue {vname!r} (home {side['home']}); using home ground")
+                    if not vid:
+                        continue
+                home, away = side["home"], side["away"]
+            tz = ZoneInfo(VENUES[vid].get("tz") or ESPN_TZ.get(lg, "Europe/London"))
+            utc = dt.datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
+            local = utc.astimezone(tz)
+            if local.date() < TODAY:
+                continue
+            out.append(dict(lg=lg, d=local.date().isoformat(), t=local.strftime("%H:%M"), h=home, a=away,
+                            v=vid, r=(comp.get("notes") or [{}])[0].get("headline") or ESPN_ROUND.get(lg, "정규리그"), vt=tbd,
                             utc=utc.strftime("%Y-%m-%dT%H:%MZ")))
     if not out:
         raise RuntimeError("ESPN: no fixtures parsed")
@@ -312,7 +325,7 @@ def main():
 
     matches = []
     for leagues, fn in [(("J1", "J2", "J3"), scrape_jleague), (("JFL",), scrape_jfl), (("K1", "K2"), scrape_kleague),
-                       (("E1", "E2", "E3", "E4", "SC1", "FR1", "FR2"), scrape_espn),
+                       (("E1", "E2", "E3", "E4", "SC1", "FR1", "FR2", "ACLE", "ACL2"), scrape_espn),
                        (("WA1",), scrape_wales),
                        (("DE1", "DE2", "DE3"), scrape_germany),
                        (("FR3",), scrape_ligue3)]:

@@ -24,6 +24,7 @@
 | 프리메라 페데라시온 (스페인 3부, 2개 그룹) | [RFEF 공식 일정표 PDF](https://rfef.es/sites/default/files/2026-06/Primera_Federacion_Grupo_I.pdf) → `data/rfef_2026.json` | 라운드 예정일(일요일)만 있음. 킥오프 시간은 매주 따로 발표돼서 손으로 갱신 |
 | 세리에 A·세리에 B | ESPN scoreboard API | |
 | 세리에 C (이탈리아 3부, 3개 그룹) | [TuttoMercatoWeb](https://www.tuttomercatoweb.com/calendario_classifica/serie_c/2026-2027) | 킥오프 시간 포함, 매일 자동 갱신. 경기장은 홈팀 홈구장 기준 |
+| 에레디비시·에이르스테 디비시 (네덜란드 1~2부) | ESPN scoreboard API | |
 | AFC 챔피언스리그 엘리트·투 | ESPN scoreboard API | 경기장별 현지 시간대(`venues.json`의 `tz`) 사용. 새 경기장은 `teams.json`의 `afc_venue`에 추가 |
 | 중국 슈퍼리그·갑급리그 | 위키백과 (연고지) | 시즌 종료, 홈구장만 표시 |
 | K3·K4, 일본 지역리그(5부) | — | 공개 일정 데이터 없음 |

@@ -4079,6 +4079,272 @@
   "lng": 126.913,
   "country": "KR"
  },
+ "nl:711 Stadion": {
+  "name": "711 Stadion",
+  "city": "Velsen-Zuid",
+  "lat": 52.456,
+  "lng": 4.629,
+  "country": "NL"
+ },
+ "nl:ADO Den Haag Stadium": {
+  "name": "ADO Den Haag Stadium",
+  "city": "Den Haag",
+  "lat": 52.062,
+  "lng": 4.383,
+  "country": "NL"
+ },
+ "nl:AFAS Stadion": {
+  "name": "AFAS Stadion",
+  "city": "Alkmaar",
+  "lat": 52.6128,
+  "lng": 4.7427,
+  "country": "NL"
+ },
+ "nl:AFAS Trainingscomplex": {
+  "name": "AFAS Trainingscomplex",
+  "city": "Wijdewormer",
+  "lat": 52.495,
+  "lng": 4.864,
+  "country": "NL"
+ },
+ "nl:Abe Lenstra Stadion": {
+  "name": "Abe Lenstra Stadion",
+  "city": "Heerenveen",
+  "lat": 52.9586,
+  "lng": 5.9373,
+  "country": "NL"
+ },
+ "nl:Covebo Stadium - De Koel": {
+  "name": "Covebo Stadium - De Koel",
+  "city": "Venlo",
+  "lat": 51.373,
+  "lng": 6.15,
+  "country": "NL"
+ },
+ "nl:De Adelaarshorst": {
+  "name": "De Adelaarshorst",
+  "city": "Deventer",
+  "lat": 52.26,
+  "lng": 6.17,
+  "country": "NL"
+ },
+ "nl:De Geusselt": {
+  "name": "De Geusselt",
+  "city": "Maastricht",
+  "lat": 50.856,
+  "lng": 5.718,
+  "country": "NL"
+ },
+ "nl:De Grolsch Veste": {
+  "name": "De Grolsch Veste",
+  "city": "Enschede",
+  "lat": 52.2366,
+  "lng": 6.8375,
+  "country": "NL"
+ },
+ "nl:De Kuip": {
+  "name": "De Kuip",
+  "city": "Rotterdam",
+  "lat": 51.8939,
+  "lng": 4.5231,
+  "country": "NL"
+ },
+ "nl:De Oude Meerdijk": {
+  "name": "De Oude Meerdijk",
+  "city": "Emmen",
+  "lat": 52.771,
+  "lng": 6.946,
+  "country": "NL"
+ },
+ "nl:De Vijverberg": {
+  "name": "De Vijverberg",
+  "city": "Doetinchem",
+  "lat": 51.962,
+  "lng": 6.284,
+  "country": "NL"
+ },
+ "nl:Erve Asito": {
+  "name": "Erve Asito",
+  "city": "Almelo",
+  "lat": 52.357,
+  "lng": 6.644,
+  "country": "NL"
+ },
+ "nl:Euroborg": {
+  "name": "Euroborg",
+  "city": "Groningen",
+  "lat": 53.2066,
+  "lng": 6.5927,
+  "country": "NL"
+ },
+ "nl:Fortuna Sittard Stadion": {
+  "name": "Fortuna Sittard Stadion",
+  "city": "Sittard",
+  "lat": 51.009,
+  "lng": 5.846,
+  "country": "NL"
+ },
+ "nl:Frans Heesen Stadion": {
+  "name": "Frans Heesen Stadion",
+  "city": "Oss",
+  "lat": 51.765,
+  "lng": 5.515,
+  "country": "NL"
+ },
+ "nl:GS Staalwerken Stadion": {
+  "name": "GS Staalwerken Stadion",
+  "city": "Helmond",
+  "lat": 51.472,
+  "lng": 5.65,
+  "country": "NL"
+ },
+ "nl:GelreDome": {
+  "name": "GelreDome",
+  "city": "Arnhem",
+  "lat": 51.963,
+  "lng": 5.893,
+  "country": "NL"
+ },
+ "nl:Goffertstadion": {
+  "name": "Goffertstadion",
+  "city": "Nijmegen",
+  "lat": 51.825,
+  "lng": 5.836,
+  "country": "NL"
+ },
+ "nl:Jan Louwers Stadion": {
+  "name": "Jan Louwers Stadion",
+  "city": "Eindhoven",
+  "lat": 51.428,
+  "lng": 5.453,
+  "country": "NL"
+ },
+ "nl:Johan Cruijff Arena": {
+  "name": "Johan Cruijff Arena",
+  "city": "Amsterdam",
+  "lat": 52.3144,
+  "lng": 4.9419,
+  "country": "NL"
+ },
+ "nl:Koning Willem II Stadion": {
+  "name": "Koning Willem II Stadion",
+  "city": "Tilburg",
+  "lat": 51.545,
+  "lng": 5.068,
+  "country": "NL"
+ },
+ "nl:Kooi Stadium": {
+  "name": "Kooi Stadium",
+  "city": "Leeuwarden",
+  "lat": 53.205,
+  "lng": 5.81,
+  "country": "NL"
+ },
+ "nl:Kras Stadion": {
+  "name": "Kras Stadion",
+  "city": "Volendam",
+  "lat": 52.5,
+  "lng": 5.061,
+  "country": "NL"
+ },
+ "nl:M-Scores Stadion": {
+  "name": "M-Scores Stadion",
+  "city": "Dordrecht",
+  "lat": 51.806,
+  "lng": 4.664,
+  "country": "NL"
+ },
+ "nl:MAC³PARK Stadion": {
+  "name": "MAC³PARK Stadion",
+  "city": "Zwolle",
+  "lat": 52.513,
+  "lng": 6.115,
+  "country": "NL"
+ },
+ "nl:Mandemakers Stadion": {
+  "name": "Mandemakers Stadion",
+  "city": "Waalwijk",
+  "lat": 51.688,
+  "lng": 5.07,
+  "country": "NL"
+ },
+ "nl:PSV Campus De Herdgang": {
+  "name": "PSV Campus De Herdgang",
+  "city": "Eindhoven",
+  "lat": 51.471,
+  "lng": 5.41,
+  "country": "NL"
+ },
+ "nl:Parkstad Limburg Stadion": {
+  "name": "Parkstad Limburg Stadion",
+  "city": "Kerkrade",
+  "lat": 50.859,
+  "lng": 6.008,
+  "country": "NL"
+ },
+ "nl:Philips Stadion": {
+  "name": "Philips Stadion",
+  "city": "Eindhoven",
+  "lat": 51.4417,
+  "lng": 5.4675,
+  "country": "NL"
+ },
+ "nl:Rat Verlegh Stadion": {
+  "name": "Rat Verlegh Stadion",
+  "city": "Breda",
+  "lat": 51.595,
+  "lng": 4.752,
+  "country": "NL"
+ },
+ "nl:Sparta-Stadion Het Kasteel": {
+  "name": "Sparta-Stadion Het Kasteel",
+  "city": "Rotterdam",
+  "lat": 51.92,
+  "lng": 4.433,
+  "country": "NL"
+ },
+ "nl:Sportcomplex Zoudenbalch": {
+  "name": "Sportcomplex Zoudenbalch",
+  "city": "Utrecht",
+  "lat": 52.082,
+  "lng": 5.07,
+  "country": "NL"
+ },
+ "nl:Sportpark De Toekomst": {
+  "name": "Sportpark De Toekomst",
+  "city": "Amsterdam",
+  "lat": 52.311,
+  "lng": 4.933,
+  "country": "NL"
+ },
+ "nl:Stadion De Vliert": {
+  "name": "Stadion De Vliert",
+  "city": "'s-Hertogenbosch",
+  "lat": 51.699,
+  "lng": 5.291,
+  "country": "NL"
+ },
+ "nl:Stadion Galgenwaard": {
+  "name": "Stadion Galgenwaard",
+  "city": "Utrecht",
+  "lat": 52.0784,
+  "lng": 5.146,
+  "country": "NL"
+ },
+ "nl:Stadion Woudestein": {
+  "name": "Stadion Woudestein",
+  "city": "Rotterdam",
+  "lat": 51.919,
+  "lng": 4.517,
+  "country": "NL"
+ },
+ "nl:Yanmar Stadion": {
+  "name": "Yanmar Stadion",
+  "city": "Almere",
+  "lat": 52.38,
+  "lng": 5.224,
+  "country": "NL"
+ },
  "sc:Celtic Park": {
   "name": "Celtic Park",
   "city": "Glasgow",

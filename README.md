@@ -30,6 +30,7 @@
 | 쉬페르 리그 (튀르키예 1부) | ESPN scoreboard API | |
 | 1. 리그 (튀르키예 2부) | [TFF 주차별 일정](https://www.tff.org/Default.aspx?pageID=142) | 전 라운드 날짜, 킥오프 시간은 확정된 라운드만 |
 | 리가 MX·리가 데 엑스판시온 MX (멕시코 1~2부) | ESPN scoreboard API | 경기장별 시간대(티후아나·몬테레이·칸쿤 등). 다음 시즌 일정은 발표되면 자동 반영 |
+| MLS·USL 챔피언십·USL 리그 원 (미국·캐나다) | ESPN scoreboard API | 경기장별 시간대. 경기장 미정 경기는 홈구장 기준. 일정 미발표 리그는 시즌 종료 경기장으로 표시 |
 | AFC 챔피언스리그 엘리트·투 | ESPN scoreboard API | 경기장별 현지 시간대(`venues.json`의 `tz`) 사용. 새 경기장은 `teams.json`의 `afc_venue`에 추가 |
 | 중국 슈퍼리그·갑급리그 | 위키백과 (연고지) | 시즌 종료, 홈구장만 표시 |
 | K3·K4, 일본 지역리그(5부) | — | 공개 일정 데이터 없음 |

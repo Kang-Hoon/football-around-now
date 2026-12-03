@@ -5152,6 +5152,670 @@
   "lng": 29.0368,
   "country": "TR"
  },
+ "us:Al Lang Stadium": {
+  "name": "Al Lang Stadium",
+  "city": "St. Petersburg, FL",
+  "lat": 27.768,
+  "lng": -82.633,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Allianz Field": {
+  "name": "Allianz Field",
+  "city": "Saint Paul, MN",
+  "lat": 44.9532,
+  "lng": -93.165,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:America First Field": {
+  "name": "America First Field",
+  "city": "Sandy, UT",
+  "lat": 40.5829,
+  "lng": -111.8933,
+  "country": "US",
+  "tz": "America/Denver"
+ },
+ "us:American Legion Memorial Stadium": {
+  "name": "American Legion Memorial Stadium",
+  "city": "Charlotte, NC",
+  "lat": 35.217,
+  "lng": -80.827,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Athletic Club Boise Soccer Stadium": {
+  "name": "Athletic Club Boise Soccer Stadium",
+  "city": "Boise, ID",
+  "lat": 43.6,
+  "lng": -116.2,
+  "country": "US",
+  "tz": "America/Boise"
+ },
+ "us:Audi Field": {
+  "name": "Audi Field",
+  "city": "Washington, DC",
+  "lat": 38.8687,
+  "lng": -77.0128,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:BC Place": {
+  "name": "BC Place",
+  "city": "Vancouver, BC",
+  "lat": 49.2768,
+  "lng": -123.112,
+  "country": "CA",
+  "tz": "America/Vancouver"
+ },
+ "us:BMO Field": {
+  "name": "BMO Field",
+  "city": "Toronto, ON",
+  "lat": 43.6332,
+  "lng": -79.4186,
+  "country": "CA",
+  "tz": "America/Toronto"
+ },
+ "us:BMO Stadium": {
+  "name": "BMO Stadium",
+  "city": "Los Angeles, CA",
+  "lat": 34.0128,
+  "lng": -118.2841,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Bank of America Stadium": {
+  "name": "Bank of America Stadium",
+  "city": "Charlotte, NC",
+  "lat": 35.2258,
+  "lng": -80.8528,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Breese Stevens Field": {
+  "name": "Breese Stevens Field",
+  "city": "Madison, WI",
+  "lat": 43.082,
+  "lng": -89.372,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:CHI Memorial Stadium": {
+  "name": "CHI Memorial Stadium",
+  "city": "East Ridge, TN",
+  "lat": 35.009,
+  "lng": -85.228,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Cabaniss Athletic Complex": {
+  "name": "Cabaniss Athletic Complex",
+  "city": "Corpus Christi, TX",
+  "lat": 27.719,
+  "lng": -97.411,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:Cardinale Stadium": {
+  "name": "Cardinale Stadium",
+  "city": "Seaside, CA",
+  "lat": 36.652,
+  "lng": -121.809,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Cashman Field": {
+  "name": "Cashman Field",
+  "city": "Las Vegas, NV",
+  "lat": 36.18,
+  "lng": -115.135,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Centreville Bank Stadium": {
+  "name": "Centreville Bank Stadium",
+  "city": "Pawtucket, RI",
+  "lat": 41.873,
+  "lng": -71.383,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Championship Soccer Stadium": {
+  "name": "Championship Soccer Stadium",
+  "city": "Irvine, CA",
+  "lat": 33.672,
+  "lng": -117.731,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Citi Field": {
+  "name": "Citi Field",
+  "city": "New York, NY",
+  "lat": 40.7571,
+  "lng": -73.8458,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:City Stadium": {
+  "name": "City Stadium",
+  "city": "Richmond, VA",
+  "lat": 37.539,
+  "lng": -77.467,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Covenant Health Park": {
+  "name": "Covenant Health Park",
+  "city": "Knoxville, TN",
+  "lat": 35.97,
+  "lng": -83.915,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Dick's Sporting Goods Park": {
+  "name": "Dick's Sporting Goods Park",
+  "city": "Commerce City, CO",
+  "lat": 39.8056,
+  "lng": -104.8919,
+  "country": "US",
+  "tz": "America/Denver"
+ },
+ "us:Dignity Health Sports Park": {
+  "name": "Dignity Health Sports Park",
+  "city": "Carson, CA",
+  "lat": 33.8644,
+  "lng": -118.2611,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Dunnavant Valley Fields": {
+  "name": "Dunnavant Valley Fields",
+  "city": "Birmingham, AL",
+  "lat": 33.411,
+  "lng": -86.643,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:Empower Field at Mile High": {
+  "name": "Empower Field at Mile High",
+  "city": "Denver, CO",
+  "lat": 39.7439,
+  "lng": -105.0201,
+  "country": "US",
+  "tz": "America/Denver"
+ },
+ "us:Energizer Park": {
+  "name": "Energizer Park",
+  "city": "St. Louis, MO",
+  "lat": 38.6313,
+  "lng": -90.2104,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:Eugene Stone Soccer Stadium": {
+  "name": "Eugene Stone Soccer Stadium",
+  "city": "Greenville, SC",
+  "lat": 34.925,
+  "lng": -82.44,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Fitzpatrick Stadium": {
+  "name": "Fitzpatrick Stadium",
+  "city": "Portland, ME",
+  "lat": 43.658,
+  "lng": -70.275,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:GE Vernova Park": {
+  "name": "GE Vernova Park",
+  "city": "Greenville, SC",
+  "lat": 34.782,
+  "lng": -82.315,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:GEODIS Park": {
+  "name": "GEODIS Park",
+  "city": "Nashville, TN",
+  "lat": 36.1302,
+  "lng": -86.7657,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:Gillette Stadium": {
+  "name": "Gillette Stadium",
+  "city": "Foxborough, MA",
+  "lat": 42.0909,
+  "lng": -71.2643,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Heart Health Park": {
+  "name": "Heart Health Park",
+  "city": "Sacramento, CA",
+  "lat": 38.579,
+  "lng": -121.507,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Highmark Stadium": {
+  "name": "Highmark Stadium",
+  "city": "Pittsburgh, PA",
+  "lat": 40.437,
+  "lng": -80.011,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Hinchliffe Stadium": {
+  "name": "Hinchliffe Stadium",
+  "city": "Paterson, NJ",
+  "lat": 40.918,
+  "lng": -74.181,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Historic Riggs Field": {
+  "name": "Historic Riggs Field",
+  "city": "Clemson, SC",
+  "lat": 34.679,
+  "lng": -82.843,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Hodges Stadium": {
+  "name": "Hodges Stadium",
+  "city": "Jacksonville, FL",
+  "lat": 30.267,
+  "lng": -81.507,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Inter&Co Stadium": {
+  "name": "Inter&Co Stadium",
+  "city": "Orlando, FL",
+  "lat": 28.5411,
+  "lng": -81.3893,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Isotopes Park": {
+  "name": "Isotopes Park",
+  "city": "Albuquerque, NM",
+  "lat": 35.07,
+  "lng": -106.629,
+  "country": "US",
+  "tz": "America/Denver"
+ },
+ "us:Keyworth Stadium": {
+  "name": "Keyworth Stadium",
+  "city": "Hamtramck, MI",
+  "lat": 42.397,
+  "lng": -83.054,
+  "country": "US",
+  "tz": "America/Detroit"
+ },
+ "us:Lancaster Municipal Stadium": {
+  "name": "Lancaster Municipal Stadium",
+  "city": "Lancaster, CA",
+  "lat": 34.694,
+  "lng": -118.141,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Levi's Stadium": {
+  "name": "Levi's Stadium",
+  "city": "Santa Clara, CA",
+  "lat": 37.403,
+  "lng": -121.97,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Lexington Stadium": {
+  "name": "Lexington Stadium",
+  "city": "Lexington, KY",
+  "lat": 38.028,
+  "lng": -84.462,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Los Angeles Memorial Coliseum": {
+  "name": "Los Angeles Memorial Coliseum",
+  "city": "Los Angeles, CA",
+  "lat": 34.0141,
+  "lng": -118.2879,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Lumen Field": {
+  "name": "Lumen Field",
+  "city": "Seattle, WA",
+  "lat": 47.5952,
+  "lng": -122.3316,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Lynn Family Stadium": {
+  "name": "Lynn Family Stadium",
+  "city": "Louisville, KY",
+  "lat": 38.26,
+  "lng": -85.733,
+  "country": "US",
+  "tz": "America/Kentucky/Louisville"
+ },
+ "us:M&T Bank Stadium": {
+  "name": "M&T Bank Stadium",
+  "city": "Baltimore, MD",
+  "lat": 39.278,
+  "lng": -76.6227,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Maimonides Park": {
+  "name": "Maimonides Park",
+  "city": "Brooklyn, NY",
+  "lat": 40.5745,
+  "lng": -73.9848,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Mecklenburg County Sportsplex at Matthews": {
+  "name": "Mecklenburg County Sportsplex at Matthews",
+  "city": "Matthews, NC",
+  "lat": 35.11,
+  "lng": -80.712,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Mercedes-Benz Stadium": {
+  "name": "Mercedes-Benz Stadium",
+  "city": "Atlanta, GA",
+  "lat": 33.7553,
+  "lng": -84.4006,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Michael A. Carroll Stadium": {
+  "name": "Michael A. Carroll Stadium",
+  "city": "Indianapolis, IN",
+  "lat": 39.774,
+  "lng": -86.172,
+  "country": "US",
+  "tz": "America/Indiana/Indianapolis"
+ },
+ "us:Morrison Stadium": {
+  "name": "Morrison Stadium",
+  "city": "Papillion, NE",
+  "lat": 41.152,
+  "lng": -96.105,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:Nu Stadium": {
+  "name": "Nu Stadium",
+  "city": "Miami, FL",
+  "lat": 25.793,
+  "lng": -80.259,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:ONE Spokane Stadium": {
+  "name": "ONE Spokane Stadium",
+  "city": "Spokane, WA",
+  "lat": 47.664,
+  "lng": -117.41,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:ONEOK Field": {
+  "name": "ONEOK Field",
+  "city": "Tulsa, OK",
+  "lat": 36.159,
+  "lng": -95.988,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:Oakland-Alameda County Coliseum": {
+  "name": "Oakland-Alameda County Coliseum",
+  "city": "Oakland, CA",
+  "lat": 37.7516,
+  "lng": -122.2005,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Paradise Coast Sports Complex": {
+  "name": "Paradise Coast Sports Complex",
+  "city": "Naples, FL",
+  "lat": 26.178,
+  "lng": -81.683,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:PayPal Park": {
+  "name": "PayPal Park",
+  "city": "San Jose, CA",
+  "lat": 37.3513,
+  "lng": -121.925,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Phoenix Rising Stadium at 38th St/Washington": {
+  "name": "Phoenix Rising Stadium at 38th St/Washington",
+  "city": "Phoenix, AZ",
+  "lat": 33.447,
+  "lng": -111.993,
+  "country": "US",
+  "tz": "America/Phoenix"
+ },
+ "us:Premier Sports Campus": {
+  "name": "Premier Sports Campus",
+  "city": "Bradenton, FL",
+  "lat": 27.432,
+  "lng": -82.432,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Protective Stadium": {
+  "name": "Protective Stadium",
+  "city": "Birmingham, AL",
+  "lat": 33.526,
+  "lng": -86.81,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:Providence Park": {
+  "name": "Providence Park",
+  "city": "Portland, OR",
+  "lat": 45.5215,
+  "lng": -122.6917,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Q2 Stadium": {
+  "name": "Q2 Stadium",
+  "city": "Austin, TX",
+  "lat": 30.388,
+  "lng": -97.7194,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:Ralph Lundy Field at Patriots Point": {
+  "name": "Ralph Lundy Field at Patriots Point",
+  "city": "Mount Pleasant, SC",
+  "lat": 32.79,
+  "lng": -79.909,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Riccardo Silva Stadium": {
+  "name": "Riccardo Silva Stadium",
+  "city": "Miami, FL",
+  "lat": 25.755,
+  "lng": -80.376,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Ruoff Mortgage Stadium": {
+  "name": "Ruoff Mortgage Stadium",
+  "city": "Fort Wayne, IN",
+  "lat": 41.071,
+  "lng": -85.146,
+  "country": "US",
+  "tz": "America/Indiana/Indianapolis"
+ },
+ "us:ScottsMiracle-Gro Field": {
+  "name": "ScottsMiracle-Gro Field",
+  "city": "Columbus, OH",
+  "lat": 39.9686,
+  "lng": -83.017,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:SeatGeek Stadium": {
+  "name": "SeatGeek Stadium",
+  "city": "Bridgeview, IL",
+  "lat": 41.7647,
+  "lng": -87.8061,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:Segra Field": {
+  "name": "Segra Field",
+  "city": "Leesburg, VA",
+  "lat": 39.078,
+  "lng": -77.53,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Shell Energy Stadium": {
+  "name": "Shell Energy Stadium",
+  "city": "Houston, TX",
+  "lat": 29.7522,
+  "lng": -95.3524,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:Snapdragon Stadium": {
+  "name": "Snapdragon Stadium",
+  "city": "San Diego, CA",
+  "lat": 32.7838,
+  "lng": -117.1225,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Soldier Field": {
+  "name": "Soldier Field",
+  "city": "Chicago, IL",
+  "lat": 41.8623,
+  "lng": -87.6167,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:Southwest University Park": {
+  "name": "Southwest University Park",
+  "city": "El Paso, TX",
+  "lat": 31.759,
+  "lng": -106.493,
+  "country": "US",
+  "tz": "America/Denver"
+ },
+ "us:Sporting Park": {
+  "name": "Sporting Park",
+  "city": "Kansas City, KS",
+  "lat": 39.1218,
+  "lng": -94.8231,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:Sports Illustrated Stadium": {
+  "name": "Sports Illustrated Stadium",
+  "city": "Harrison, NJ",
+  "lat": 40.7369,
+  "lng": -74.1503,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Stade Saputo": {
+  "name": "Stade Saputo",
+  "city": "Montréal, QC",
+  "lat": 45.563,
+  "lng": -73.5527,
+  "country": "CA",
+  "tz": "America/Toronto"
+ },
+ "us:Stanford Stadium": {
+  "name": "Stanford Stadium",
+  "city": "Stanford, CA",
+  "lat": 37.4346,
+  "lng": -122.1609,
+  "country": "US",
+  "tz": "America/Los_Angeles"
+ },
+ "us:Subaru Park": {
+  "name": "Subaru Park",
+  "city": "Chester, PA",
+  "lat": 39.8328,
+  "lng": -75.3786,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:TQL Stadium": {
+  "name": "TQL Stadium",
+  "city": "Cincinnati, OH",
+  "lat": 39.1111,
+  "lng": -84.5223,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:The Stadium at Memorial Field": {
+  "name": "The Stadium at Memorial Field",
+  "city": "Mount Vernon, NY",
+  "lat": 40.911,
+  "lng": -73.834,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Toyota Field": {
+  "name": "Toyota Field",
+  "city": "San Antonio, TX",
+  "lat": 29.604,
+  "lng": -98.493,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:Toyota Stadium": {
+  "name": "Toyota Stadium",
+  "city": "Frisco, TX",
+  "lat": 33.1544,
+  "lng": -96.8353,
+  "country": "US",
+  "tz": "America/Chicago"
+ },
+ "us:Trinity Health Stadium": {
+  "name": "Trinity Health Stadium",
+  "city": "Hartford, CT",
+  "lat": 41.777,
+  "lng": -72.694,
+  "country": "US",
+  "tz": "America/New_York"
+ },
+ "us:Weidner Field": {
+  "name": "Weidner Field",
+  "city": "Colorado Springs, CO",
+  "lat": 38.831,
+  "lng": -104.821,
+  "country": "US",
+  "tz": "America/Denver"
+ },
+ "us:Yankee Stadium": {
+  "name": "Yankee Stadium",
+  "city": "New York, NY",
+  "lat": 40.8296,
+  "lng": -73.9262,
+  "country": "US",
+  "tz": "America/New_York"
+ },
  "wa:airbus-uk-broughton-fc": {
   "name": "The Airfield",
   "city": "Broughton",

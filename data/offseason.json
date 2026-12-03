@@ -562,5 +562,437 @@
   "team": "Club Atlético Morelia",
   "v": "mx:Estadio Morelos",
   "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "US1",
+  "team": "Atlanta United FC",
+  "v": "us:Mercedes-Benz Stadium",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Austin FC",
+  "v": "us:Q2 Stadium",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "CF Montréal",
+  "v": "us:Stade Saputo",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Charlotte FC",
+  "v": "us:Bank of America Stadium",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Chicago Fire FC",
+  "v": "us:Soldier Field",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Colorado Rapids",
+  "v": "us:Dick's Sporting Goods Park",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Columbus Crew",
+  "v": "us:ScottsMiracle-Gro Field",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "D.C. United",
+  "v": "us:Audi Field",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "FC Cincinnati",
+  "v": "us:TQL Stadium",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "FC Dallas",
+  "v": "us:Toyota Stadium",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Houston Dynamo FC",
+  "v": "us:Shell Energy Stadium",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Inter Miami CF",
+  "v": "us:Nu Stadium",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "LA Galaxy",
+  "v": "us:Dignity Health Sports Park",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "LAFC",
+  "v": "us:BMO Stadium",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Minnesota United FC",
+  "v": "us:Allianz Field",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Nashville SC",
+  "v": "us:GEODIS Park",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "New England Revolution",
+  "v": "us:Gillette Stadium",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "New York City FC",
+  "v": "us:Yankee Stadium",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Orlando City SC",
+  "v": "us:Inter&Co Stadium",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Philadelphia Union",
+  "v": "us:Subaru Park",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Portland Timbers",
+  "v": "us:Providence Park",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Real Salt Lake",
+  "v": "us:America First Field",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Red Bull New York",
+  "v": "us:Sports Illustrated Stadium",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "San Diego FC",
+  "v": "us:Snapdragon Stadium",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "San Jose Earthquakes",
+  "v": "us:PayPal Park",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Seattle Sounders FC",
+  "v": "us:Lumen Field",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Sporting Kansas City",
+  "v": "us:Sporting Park",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "St. Louis CITY SC",
+  "v": "us:Energizer Park",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Toronto FC",
+  "v": "us:BMO Field",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US1",
+  "team": "Vancouver Whitecaps",
+  "v": "us:BC Place",
+  "note": "2026 시즌 종료 · 2027 시즌 2월 개막 예정 (일정 미발표)"
+ },
+ {
+  "lg": "US2",
+  "team": "Birmingham Legion FC",
+  "v": "us:Protective Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Brooklyn FC",
+  "v": "us:Maimonides Park",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Charleston Battery",
+  "v": "us:Ralph Lundy Field at Patriots Point",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Colorado Springs Switchbacks FC",
+  "v": "us:Weidner Field",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Detroit City FC",
+  "v": "us:Keyworth Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "El Paso Locomotive FC",
+  "v": "us:Southwest University Park",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "FC Tulsa",
+  "v": "us:ONEOK Field",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Hartford Athletic",
+  "v": "us:Trinity Health Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Indy Eleven",
+  "v": "us:Michael A. Carroll Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Las Vegas Lights FC",
+  "v": "us:Cashman Field",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Lexington",
+  "v": "us:Lexington Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Loudoun United FC",
+  "v": "us:Segra Field",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Louisville City FC",
+  "v": "us:Lynn Family Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Miami FC",
+  "v": "us:Riccardo Silva Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Monterey Bay",
+  "v": "us:Cardinale Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "New Mexico United",
+  "v": "us:Isotopes Park",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Oakland Roots",
+  "v": "us:Oakland-Alameda County Coliseum",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Orange County SC",
+  "v": "us:Championship Soccer Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Phoenix Rising FC",
+  "v": "us:Phoenix Rising Stadium at 38th St/Washington",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Pittsburgh Riverhounds",
+  "v": "us:Highmark Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Rhode Island FC",
+  "v": "us:Centreville Bank Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Sacramento Republic FC",
+  "v": "us:Heart Health Park",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "San Antonio FC",
+  "v": "us:Toyota Field",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Sporting JAX",
+  "v": "us:Hodges Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US2",
+  "team": "Tampa Bay Rowdies",
+  "v": "us:Al Lang Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "AV Alta FC",
+  "v": "us:Lancaster Municipal Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "Athletic Club Boise",
+  "v": "us:Athletic Club Boise Soccer Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "Charlotte Independence",
+  "v": "us:American Legion Memorial Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "Chattanooga Red Wolves",
+  "v": "us:CHI Memorial Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "Corpus Christi FC",
+  "v": "us:Cabaniss Athletic Complex",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "FC Naples",
+  "v": "us:Paradise Coast Sports Complex",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "Fort Wayne",
+  "v": "us:Ruoff Mortgage Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "Forward Madison FC",
+  "v": "us:Breese Stevens Field",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "Greenville Triumph",
+  "v": "us:GE Vernova Park",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "New York Cosmos",
+  "v": "us:Hinchliffe Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "One Knoxville",
+  "v": "us:Covenant Health Park",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "Portland Hearts of Pine",
+  "v": "us:Fitzpatrick Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "Richmond Kickers",
+  "v": "us:City Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "Sarasota Paradise",
+  "v": "us:Premier Sports Campus",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "Spokane Velocity FC",
+  "v": "us:ONE Spokane Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "Union Omaha",
+  "v": "us:Morrison Stadium",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
+ },
+ {
+  "lg": "US3",
+  "team": "Westchester SC",
+  "v": "us:The Stadium at Memorial Field",
+  "note": "2026 시즌 종료 · 2027 일정 미발표"
  }
 ]

@@ -358,5 +358,209 @@
   "team": "옌볜 룽딩",
   "v": "cn:cl114",
   "note": "2026 시즌 종료 · 2027 시즌 2월 21일 개막 예정"
+ },
+ {
+  "lg": "MX1",
+  "team": "Guadalajara",
+  "v": "mx:Estadio Akron",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "Monterrey",
+  "v": "mx:Estadio BBVA",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "América",
+  "v": "mx:Estadio Banorte",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "Atlante",
+  "v": "mx:Estadio Banorte",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "Cruz Azul",
+  "v": "mx:Estadio Banorte",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "Tijuana",
+  "v": "mx:Estadio Caliente",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "Santos",
+  "v": "mx:Estadio Corona",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "Querétaro",
+  "v": "mx:Estadio Corregidora",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "Puebla",
+  "v": "mx:Estadio Cuauhtémoc",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "Pachuca",
+  "v": "mx:Estadio Hidalgo",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "Atlas",
+  "v": "mx:Estadio Jalisco",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "León",
+  "v": "mx:Estadio León",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "Atlético de San Luis",
+  "v": "mx:Estadio Libertad Financiera",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "Toluca",
+  "v": "mx:Estadio Nemesio Díez Riega",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "FC Juárez",
+  "v": "mx:Estadio Olímpico Benito Juárez",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "Pumas UNAM",
+  "v": "mx:Estadio Olímpico Universitario",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "Tigres UANL",
+  "v": "mx:Estadio Universitario",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX1",
+  "team": "Necaxa",
+  "v": "mx:Estadio Victoria",
+  "note": "아페르투라 2026 종료(또는 탈락) · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Cruz Azul Hidalgo",
+  "v": "mx:Estadio 10 de Diciembre",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Tapatío",
+  "v": "mx:Estadio Akron",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Cancún FC",
+  "v": "mx:Estadio Andrés Quintana Roo",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Venados FC",
+  "v": "mx:Estadio Carlos Iturralde Rivero",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Mineros de Zacatecas",
+  "v": "mx:Estadio Carlos Vega Villalba",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Dorados de Sinaloa",
+  "v": "mx:Estadio El Encanto",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Durango",
+  "v": "mx:Estadio Francisco Zarco",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Tepatitlán FC",
+  "v": "mx:Estadio Gregorio Tepa Gómez",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Leones Negros",
+  "v": "mx:Estadio Jalisco",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Club Atlético La Paz",
+  "v": "mx:Estadio Guaycura",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Piratas",
+  "v": "mx:Estadio Luis de la Fuente",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Correcaminos UAT",
+  "v": "mx:Estadio Marte R. Gómez",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Club Jaiba Brava",
+  "v": "mx:Estadio Tamaulipas",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Alebrijes de Oaxaca",
+  "v": "mx:Estadio Tecnólogico de Oaxaca",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Tlaxcala FC",
+  "v": "mx:Estadio Tlahuicole",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
+ },
+ {
+  "lg": "MX2",
+  "team": "Club Atlético Morelia",
+  "v": "mx:Estadio Morelos",
+  "note": "아페르투라 2026 종료 · 클라우수라 2027 일정 미발표"
  }
 ]

@@ -4296,6 +4296,246 @@
   "lng": 126.913,
   "country": "KR"
  },
+ "mx:Estadio 10 de Diciembre": {
+  "name": "Estadio 10 de Diciembre",
+  "city": "Ciudad Cooperativa Cruz Azul",
+  "lat": 20.079,
+  "lng": -99.338,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Akron": {
+  "name": "Estadio Akron",
+  "city": "Guadalajara",
+  "lat": 20.6817,
+  "lng": -103.4627,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Andrés Quintana Roo": {
+  "name": "Estadio Andrés Quintana Roo",
+  "city": "Cancún",
+  "lat": 21.155,
+  "lng": -86.852,
+  "country": "MX",
+  "tz": "America/Cancun"
+ },
+ "mx:Estadio BBVA": {
+  "name": "Estadio BBVA",
+  "city": "Guadalupe (Monterrey)",
+  "lat": 25.6692,
+  "lng": -100.2443,
+  "country": "MX",
+  "tz": "America/Monterrey"
+ },
+ "mx:Estadio Banorte": {
+  "name": "Estadio Banorte",
+  "city": "Ciudad de México",
+  "lat": 19.3029,
+  "lng": -99.1505,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Caliente": {
+  "name": "Estadio Caliente",
+  "city": "Tijuana",
+  "lat": 32.507,
+  "lng": -116.993,
+  "country": "MX",
+  "tz": "America/Tijuana"
+ },
+ "mx:Estadio Carlos Iturralde Rivero": {
+  "name": "Estadio Carlos Iturralde Rivero",
+  "city": "Mérida",
+  "lat": 21.004,
+  "lng": -89.61,
+  "country": "MX",
+  "tz": "America/Merida"
+ },
+ "mx:Estadio Carlos Vega Villalba": {
+  "name": "Estadio Carlos Vega Villalba",
+  "city": "Zacatecas",
+  "lat": 22.766,
+  "lng": -102.577,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Corona": {
+  "name": "Estadio Corona",
+  "city": "Torreón",
+  "lat": 25.5386,
+  "lng": -103.4228,
+  "country": "MX",
+  "tz": "America/Monterrey"
+ },
+ "mx:Estadio Corregidora": {
+  "name": "Estadio Corregidora",
+  "city": "Querétaro",
+  "lat": 20.5781,
+  "lng": -100.3659,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Cuauhtémoc": {
+  "name": "Estadio Cuauhtémoc",
+  "city": "Puebla",
+  "lat": 19.0786,
+  "lng": -98.1636,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio El Encanto": {
+  "name": "Estadio El Encanto",
+  "city": "Mazatlán",
+  "lat": 23.273,
+  "lng": -106.428,
+  "country": "MX",
+  "tz": "America/Mazatlan"
+ },
+ "mx:Estadio Francisco Zarco": {
+  "name": "Estadio Francisco Zarco",
+  "city": "Durango",
+  "lat": 24.027,
+  "lng": -104.661,
+  "country": "MX",
+  "tz": "America/Monterrey"
+ },
+ "mx:Estadio Gregorio Tepa Gómez": {
+  "name": "Estadio Gregorio Tepa Gómez",
+  "city": "Tepatitlán",
+  "lat": 20.813,
+  "lng": -102.769,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Guaycura": {
+  "name": "Estadio Guaycura",
+  "city": "La Paz",
+  "lat": 24.109,
+  "lng": -110.329,
+  "country": "MX",
+  "tz": "America/Mazatlan"
+ },
+ "mx:Estadio Hidalgo": {
+  "name": "Estadio Hidalgo",
+  "city": "Pachuca",
+  "lat": 20.1039,
+  "lng": -98.7562,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Jalisco": {
+  "name": "Estadio Jalisco",
+  "city": "Guadalajara",
+  "lat": 20.705,
+  "lng": -103.328,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio León": {
+  "name": "Estadio León",
+  "city": "León",
+  "lat": 21.1135,
+  "lng": -101.6609,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Libertad Financiera": {
+  "name": "Estadio Libertad Financiera",
+  "city": "San Luis Potosí",
+  "lat": 22.124,
+  "lng": -100.929,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Luis de la Fuente": {
+  "name": "Estadio Luis de la Fuente",
+  "city": "Veracruz",
+  "lat": 19.183,
+  "lng": -96.123,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Marte R. Gómez": {
+  "name": "Estadio Marte R. Gómez",
+  "city": "Ciudad Victoria",
+  "lat": 23.736,
+  "lng": -99.149,
+  "country": "MX",
+  "tz": "America/Monterrey"
+ },
+ "mx:Estadio Morelos": {
+  "name": "Estadio Morelos",
+  "city": "Morelia",
+  "lat": 19.715,
+  "lng": -101.233,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Nemesio Díez Riega": {
+  "name": "Estadio Nemesio Díez Riega",
+  "city": "Toluca",
+  "lat": 19.2876,
+  "lng": -99.6667,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Olímpico Benito Juárez": {
+  "name": "Estadio Olímpico Benito Juárez",
+  "city": "Ciudad Juárez",
+  "lat": 31.718,
+  "lng": -106.452,
+  "country": "MX",
+  "tz": "America/Ciudad_Juarez"
+ },
+ "mx:Estadio Olímpico Universitario": {
+  "name": "Estadio Olímpico Universitario",
+  "city": "Ciudad de México",
+  "lat": 19.3319,
+  "lng": -99.1923,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Tamaulipas": {
+  "name": "Estadio Tamaulipas",
+  "city": "Tampico",
+  "lat": 22.262,
+  "lng": -97.883,
+  "country": "MX",
+  "tz": "America/Monterrey"
+ },
+ "mx:Estadio Tecnólogico de Oaxaca": {
+  "name": "Estadio Tecnólogico de Oaxaca",
+  "city": "Oaxaca",
+  "lat": 17.078,
+  "lng": -96.745,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Tlahuicole": {
+  "name": "Estadio Tlahuicole",
+  "city": "Tlaxcala",
+  "lat": 19.316,
+  "lng": -98.244,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
+ "mx:Estadio Universitario": {
+  "name": "Estadio Universitario",
+  "city": "San Nicolás de los Garza (Monterrey)",
+  "lat": 25.7225,
+  "lng": -100.3117,
+  "country": "MX",
+  "tz": "America/Monterrey"
+ },
+ "mx:Estadio Victoria": {
+  "name": "Estadio Victoria",
+  "city": "Aguascalientes",
+  "lat": 21.881,
+  "lng": -102.275,
+  "country": "MX",
+  "tz": "America/Mexico_City"
+ },
  "nl:711 Stadion": {
   "name": "711 Stadion",
   "city": "Velsen-Zuid",

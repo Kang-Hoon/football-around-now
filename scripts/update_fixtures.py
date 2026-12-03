@@ -183,9 +183,9 @@ def scrape_kleague():
     return out
 
 
-ESPN_LEAGUES = [("eng.1", "E1"), ("eng.2", "E2"), ("eng.3", "E3"), ("eng.4", "E4"), ("sco.1", "SC1"), ("fra.1", "FR1"), ("fra.2", "FR2"), ("esp.1", "ES1"), ("esp.2", "ES2"), ("ita.1", "IT1"), ("ita.2", "IT2"), ("ned.1", "NL1"), ("ned.2", "NL2"), ("bel.1", "BE1"), ("tur.1", "TR1"),
+ESPN_LEAGUES = [("eng.1", "E1"), ("eng.2", "E2"), ("eng.3", "E3"), ("eng.4", "E4"), ("sco.1", "SC1"), ("fra.1", "FR1"), ("fra.2", "FR2"), ("esp.1", "ES1"), ("esp.2", "ES2"), ("ita.1", "IT1"), ("ita.2", "IT2"), ("ned.1", "NL1"), ("ned.2", "NL2"), ("bel.1", "BE1"), ("tur.1", "TR1"), ("mex.1", "MX1"), ("mex.2", "MX2"),
                 ("afc.champions", "ACLE"), ("afc.cup", "ACL2")]
-ESPN_VENUES = {"SC1": ("sc:", "sc_home"), "FR1": ("fr:", "fr_home"), "FR2": ("fr:", "fr_home"), "ES1": ("es:", "es_home"), "ES2": ("es:", "es_home"), "IT1": ("it:", "it_home"), "IT2": ("it:", "it_home"), "NL1": ("nl:", "nl_home"), "NL2": ("nl:", "nl_home"), "BE1": ("be:", "be_home"), "TR1": ("tr:", "tr_home")}  # default: ("en:", "en_home")
+ESPN_VENUES = {"SC1": ("sc:", "sc_home"), "FR1": ("fr:", "fr_home"), "FR2": ("fr:", "fr_home"), "ES1": ("es:", "es_home"), "ES2": ("es:", "es_home"), "IT1": ("it:", "it_home"), "IT2": ("it:", "it_home"), "NL1": ("nl:", "nl_home"), "NL2": ("nl:", "nl_home"), "BE1": ("be:", "be_home"), "TR1": ("tr:", "tr_home"), "MX1": ("mx:", "mx_home"), "MX2": ("mx:", "mx_home")}  # default: ("en:", "en_home")
 ESPN_TZ = {"FR1": "Europe/Paris", "FR2": "Europe/Paris", "ES1": "Europe/Madrid", "ES2": "Europe/Madrid", "IT1": "Europe/Rome", "IT2": "Europe/Rome", "NL1": "Europe/Amsterdam", "NL2": "Europe/Amsterdam", "BE1": "Europe/Brussels", "TR1": "Europe/Istanbul"}  # default Europe/London; AFC uses each venue's tz
 ESPN_ROUND = {"ACLE": "리그 스테이지", "ACL2": "조별리그"}
 ENG_DAYS = 200  # ESPN's scoreboard only answers one date per request
@@ -200,6 +200,18 @@ def espn_day(slug, day):
         except Exception as e:  # transient network errors
             last = e
     raise RuntimeError(f"{slug} {day}: {last}")
+
+
+NOTE_KO = [(r"\b1st Leg\b", "1차전"), (r"\b2nd Leg\b", "2차전"), (r"Tied on aggregate", "합계 동점"),
+           (r"(.+?) win (\d+-\d+) on aggregate", r"합계 \2로 \1 진출"), (r"(.+?) win on away goals", r"원정 다득점으로 \1 진출"),
+           (r"(.+?) win (\d+-\d+) on penalties", r"승부차기 \2로 \1 승리"), (r"\bFinal\b", "결승"), (r"Semifinals?", "준결승"),
+           (r"Quarterfinals?", "8강"), (r"Round of 16", "16강")]
+
+
+def note_ko(text):
+    for pat, rep_ in NOTE_KO:
+        text = re.sub(pat, rep_, text)
+    return text
 
 
 def scrape_espn():
@@ -244,7 +256,7 @@ def scrape_espn():
             if local.date() < TODAY:
                 continue
             out.append(dict(lg=lg, d=local.date().isoformat(), t=local.strftime("%H:%M"), h=home, a=away,
-                            v=vid, r=(comp.get("notes") or [{}])[0].get("headline") or ESPN_ROUND.get(lg, "정규리그"), vt=tbd,
+                            v=vid, r=note_ko((comp.get("notes") or [{}])[0].get("headline") or "") or ESPN_ROUND.get(lg, "정규리그"), vt=tbd,
                             utc=utc.strftime("%Y-%m-%dT%H:%MZ")))
     if not out:
         raise RuntimeError("ESPN: no fixtures parsed")
@@ -464,7 +476,7 @@ def main():
 
     matches = []
     for leagues, fn in [(("J1", "J2", "J3"), scrape_jleague), (("JFL",), scrape_jfl), (("K1", "K2"), scrape_kleague),
-                       (("E1", "E2", "E3", "E4", "SC1", "FR1", "FR2", "ES1", "ES2", "IT1", "IT2", "NL1", "NL2", "BE1", "TR1", "ACLE", "ACL2"), scrape_espn),
+                       (("E1", "E2", "E3", "E4", "SC1", "FR1", "FR2", "ES1", "ES2", "IT1", "IT2", "NL1", "NL2", "BE1", "TR1", "MX1", "MX2", "ACLE", "ACL2"), scrape_espn),
                        (("WA1",), scrape_wales),
                        (("DE1", "DE2", "DE3"), scrape_germany),
                        (("FR3",), scrape_ligue3),

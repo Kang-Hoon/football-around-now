@@ -186,15 +186,16 @@ def scrape_kleague():
 
 ESPN_LEAGUES = [("eng.1", "E1"), ("eng.2", "E2"), ("eng.3", "E3"), ("eng.4", "E4"), ("sco.1", "SC1"), ("fra.1", "FR1"), ("fra.2", "FR2"), ("esp.1", "ES1"), ("esp.2", "ES2"), ("ita.1", "IT1"), ("ita.2", "IT2"), ("ned.1", "NL1"), ("ned.2", "NL2"), ("bel.1", "BE1"), ("tur.1", "TR1"), ("mex.1", "MX1"), ("mex.2", "MX2"),
                 ("usa.1", "US1"), ("usa.usl.1", "US2"), ("usa.usl.l1", "US3"),
+                ("usa.ncaa.m.1", "NCM"), ("usa.ncaa.w.1", "NCW"),
                 ("afc.champions", "ACLE"), ("afc.cup", "ACL2")]
-ESPN_VENUES = {"SC1": ("sc:", "sc_home"), "FR1": ("fr:", "fr_home"), "FR2": ("fr:", "fr_home"), "ES1": ("es:", "es_home"), "ES2": ("es:", "es_home"), "IT1": ("it:", "it_home"), "IT2": ("it:", "it_home"), "NL1": ("nl:", "nl_home"), "NL2": ("nl:", "nl_home"), "BE1": ("be:", "be_home"), "TR1": ("tr:", "tr_home"), "MX1": ("mx:", "mx_home"), "MX2": ("mx:", "mx_home"), "US1": ("us:", "us_home"), "US2": ("us:", "us_home"), "US3": ("us:", "us_home")}  # default: ("en:", "en_home")
+ESPN_VENUES = {"SC1": ("sc:", "sc_home"), "FR1": ("fr:", "fr_home"), "FR2": ("fr:", "fr_home"), "ES1": ("es:", "es_home"), "ES2": ("es:", "es_home"), "IT1": ("it:", "it_home"), "IT2": ("it:", "it_home"), "NL1": ("nl:", "nl_home"), "NL2": ("nl:", "nl_home"), "BE1": ("be:", "be_home"), "TR1": ("tr:", "tr_home"), "MX1": ("mx:", "mx_home"), "MX2": ("mx:", "mx_home"), "US1": ("us:", "us_home"), "US2": ("us:", "us_home"), "US3": ("us:", "us_home"), "NCM": ("nc:", "ncm_home"), "NCW": ("nc:", "ncw_home")}  # default: ("en:", "en_home")
 ESPN_TZ = {"FR1": "Europe/Paris", "FR2": "Europe/Paris", "ES1": "Europe/Madrid", "ES2": "Europe/Madrid", "IT1": "Europe/Rome", "IT2": "Europe/Rome", "NL1": "Europe/Amsterdam", "NL2": "Europe/Amsterdam", "BE1": "Europe/Brussels", "TR1": "Europe/Istanbul"}  # default Europe/London; AFC uses each venue's tz
 ESPN_ROUND = {"ACLE": "리그 스테이지", "ACL2": "조별리그"}
 ENG_DAYS = 200  # ESPN's scoreboard only answers one date per request
 
 
 def espn_day(slug, day):
-    url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={day:%Y%m%d}"
+    url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={day:%Y%m%d}&limit=500"
     last = None
     for _ in range(3):
         try:
@@ -212,6 +213,12 @@ NOTE_KO = [(r"\b1st Leg\b", "1차전"), (r"\b2nd Leg\b", "2차전"), (r"Tied on 
 
 
 def season_label(e):
+    if (e.get("season") or {}).get("slug", "").startswith("college-cup") or "ncaa-division" in (e.get("season") or {}).get("slug", ""):
+        slug = e["season"]["slug"]
+        if slug.startswith("college-cup"):
+            return "칼리지컵 준결승" if "semi" in slug else "칼리지컵 결승"
+        md = e["date"][5:10]
+        return "NCAA 토너먼트" if md >= "11-20" or md < "01-15" else "정규시즌"
     """ESPN season slugs such as 'eastern-conference-playoffs---semifinals' -> Korean label."""
     slug = (e.get("season") or {}).get("slug") or ""
     if "playoff" not in slug and "final" not in slug:
@@ -260,6 +267,8 @@ def scrape_espn():
             else:
                 prefix, home_key = ESPN_VENUES.get(lg, ("en:", "en_home"))
                 vid = prefix + vname
+                if lg in ("NCM", "NCW") and side["home"] in TEAMS["nc_team_venue"]:
+                    vid = TEAMS["nc_team_venue"][side["home"]]  # schools sharing a generic venue name
                 if vid not in VENUES:
                     vid, tbd = TEAMS[home_key].get(side["home"]), True
                     if vname or not vid:  # a missing venue (schedule just published) is normal; an unknown one is not
@@ -493,7 +502,7 @@ def main():
 
     matches = []
     for leagues, fn in [(("J1", "J2", "J3"), scrape_jleague), (("JFL",), scrape_jfl), (("K1", "K2"), scrape_kleague),
-                       (("E1", "E2", "E3", "E4", "SC1", "FR1", "FR2", "ES1", "ES2", "IT1", "IT2", "NL1", "NL2", "BE1", "TR1", "MX1", "MX2", "US1", "US2", "US3", "ACLE", "ACL2"), scrape_espn),
+                       (("E1", "E2", "E3", "E4", "SC1", "FR1", "FR2", "ES1", "ES2", "IT1", "IT2", "NL1", "NL2", "BE1", "TR1", "MX1", "MX2", "US1", "US2", "US3", "NCM", "NCW", "ACLE", "ACL2"), scrape_espn),
                        (("WA1",), scrape_wales),
                        (("DE1", "DE2", "DE3"), scrape_germany),
                        (("FR3",), scrape_ligue3),
